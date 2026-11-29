@@ -3,6 +3,64 @@
   "updated": "2026-11-30",
   "issues": [
     {
+      "id": "set57_driving_licence",
+      "no": 41,
+      "series": "TRABBIT WEEKLY",
+      "title": "Driving in Korea: bring both licences",
+      "summary": "A permit on its own can get you turned away.",
+      "published": "2026-11-30",
+      "footer": "Sources: Road Traffic Act · KoROAD · Lotte · SK Rent-a-Car · Visit Jeju",
+      "cards": [
+        {
+          "file": "set57_driving_licence/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 68150,
+          "alt": "Driving in Korea: bring both licences"
+        },
+        {
+          "file": "set57_driving_licence/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 151100,
+          "alt": "Which permit counts"
+        },
+        {
+          "file": "set57_driving_licence/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 97620,
+          "alt": "Permit plus home licence"
+        },
+        {
+          "file": "set57_driving_licence/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 170018,
+          "alt": "Age 21, a year driving"
+        },
+        {
+          "file": "set57_driving_licence/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 103178,
+          "alt": "Jeju by car, Seoul by subway"
+        },
+        {
+          "file": "set57_driving_licence/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 62896,
+          "alt": "Sort the licence before you fly"
+        }
+      ],
+      "bytes_total": 652962,
+      "weekly": {
+        "no": 12,
+        "week": "Week of November 30, 2026"
+      }
+    },
+    {
       "id": "set56_incheon_christmas_market",
       "no": 40,
       "series": "TRABBIT WEEKLY",
