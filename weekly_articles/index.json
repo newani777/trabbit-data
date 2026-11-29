@@ -2,6 +2,51 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-11-30_year_end_holidays",
+      "no": 7,
+      "kind": "seasonal",
+      "published": "2026-11-30",
+      "week": "2026-11-30",
+      "fresh_until": "2026-12-31",
+      "issue_id": "set55_year_end_holidays",
+      "hero": {
+        "file": "hero.webp",
+        "w": 1080,
+        "h": 720
+      },
+      "title": {
+        "ko": "연말연시 한국, 사흘 연휴가 두 번이에요",
+        "en": "Year-end in Korea: two three-day weekends",
+        "ja": "年末年始の韓国は、3連休が2回あります",
+        "de": "Jahreswechsel in Korea: zwei lange Wochenenden mit je drei freien Tagen",
+        "es": "Fin de año en Corea: dos fines de semana largos de tres días",
+        "fr": "Fin d'année en Corée : deux week-ends de trois jours",
+        "id": "Akhir tahun di Korea: dua kali libur akhir pekan tiga hari",
+        "pt_br": "Fim de ano na Coreia: dois feriadões de três dias",
+        "ru": "Конец года в Корее: два трёхдневных уикенда",
+        "th": "ปลายปีในเกาหลี วันหยุดยาว 3 วันถึงสองครั้ง",
+        "vi": "Cuối năm ở Hàn Quốc: hai kỳ nghỉ cuối tuần ba ngày",
+        "zh_cn": "年末年初的韩国，有两个三天小长假",
+        "zh_tw": "年末年初的韓國，有兩個三天連假"
+      },
+      "summary": {
+        "ko": "크리스마스와 새해 첫날이 모두 금요일이에요. 쉬는 곳과 여는 곳, 보신각 제야의 종, 2027년 설 연휴 날짜를 정리했어요.",
+        "en": "Christmas Day and New Year's Day both fall on a Friday. What closes and what stays open, the Bosingak bell ceremony, and the 2027 Seollal dates.",
+        "ja": "クリスマスと元日がどちらも金曜日です。休みの所と開いている所、普信閣（ポシンガク）の除夜の鐘、2027年のソルラル（旧正月）連休の日付をまとめました。",
+        "de": "Weihnachten und Neujahr fallen beide auf einen Freitag. Was geschlossen und was geöffnet ist, die Glockenzeremonie am Bosingak und die Termine für Seollal 2027.",
+        "es": "La Navidad y el Año Nuevo caen en viernes. Qué cierra y qué abre, la ceremonia de la campana de Bosingak y las fechas del Seollal de 2027.",
+        "fr": "Noël et le Jour de l'An tombent tous deux un vendredi. Ce qui ferme et ce qui reste ouvert, la cérémonie de la cloche de Bosingak et les dates du Seollal 2027.",
+        "id": "Hari Natal dan Tahun Baru sama-sama jatuh pada hari Jumat. Berikut tempat yang tutup dan yang buka, upacara lonceng Bosingak, serta tanggal libur Seollal 2027.",
+        "pt_br": "O Natal e o Ano-Novo caem os dois numa sexta-feira. O que fecha e o que abre, a cerimônia do sino em Bosingak e as datas do Seollal de 2027.",
+        "ru": "Рождество и Новый год приходятся на пятницу. Что закрыто, а что открыто, церемония колокола в Босингак и даты праздника Сольналь в 2027 году.",
+        "th": "วันคริสต์มาสและวันขึ้นปีใหม่ตรงกับวันศุกร์ทั้งคู่ สรุปที่ปิดและที่เปิด พิธีตีระฆัง Bosingak และวันหยุดซอลลัลปี 2027",
+        "vi": "Giáng sinh và Tết Dương lịch đều rơi vào thứ Sáu. Tổng hợp nơi đóng cửa và nơi mở cửa, lễ đánh chuông Bosingak, cùng ngày nghỉ Seollal năm 2027.",
+        "zh_cn": "圣诞节和元旦都是星期五。整理了哪些地方休息、哪些地方开放，普信阁除夕敲钟，以及2027年春节假期的日期。",
+        "zh_tw": "聖誕節和元旦都是星期五。整理了哪些地方休息、哪些地方開放，普信閣除夕敲鐘，以及2027年春節連假的日期。"
+      },
+      "bytes": 566635
+    },
+    {
       "id": "2026-11-23_december_weather",
       "no": 6,
       "kind": "seasonal",
@@ -272,5 +317,5 @@
       "bytes": 928745
     }
   ],
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }

@@ -1,0 +1,1291 @@
+{
+  "id": "2026-11-30_year_end_holidays",
+  "no": 7,
+  "kind": "seasonal",
+  "published": "2026-11-30",
+  "week": "2026-11-30",
+  "fresh_until": "2026-12-31",
+  "issue_id": "set55_year_end_holidays",
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "dates": {
+      "file": "dates.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kogl1"
+    },
+    "what-closes": {
+      "file": "what-closes.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "bell": {
+      "file": "bell.webp",
+      "w": 1080,
+      "h": 628,
+      "credit": "cc-by-sa"
+    },
+    "seollal": {
+      "file": "seollal.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156768474",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://mediahub.seoul.go.kr/archives/2019920",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.seoul.go.kr/story/bell/pc.html",
+      "date": "2026-11-09"
+    }
+  ],
+  "langs": {
+    "ko": {
+      "title": "연말연시 한국, 사흘 연휴가 두 번이에요",
+      "summary": "크리스마스와 새해 첫날이 모두 금요일이에요. 쉬는 곳과 여는 곳, 보신각 제야의 종, 2027년 설 연휴 날짜를 정리했어요.",
+      "hero_caption": "연말 거리를 밝힌 하트 장식",
+      "lead": [
+        "올해 연말연시에 한국을 찾는다면 달력부터 한번 보세요. 12월 25일 크리스마스와 2027년 1월 1일 새해 첫날이 모두 금요일이라, 금요일부터 일요일까지 이어지는 사흘 연휴가 두 번 생겨요.",
+        "연휴에는 도로와 기차, 이름난 관광지가 평소보다 붐벼요. 어디가 쉬고 어디가 여는지, 새해를 맞는 보신각 행사는 어떻게 되는지, 그리고 그다음 큰 연휴인 설은 언제인지 차례로 정리했어요."
+      ],
+      "sections": [
+        {
+          "h": "금·토·일 사흘 연휴가 두 번",
+          "p": [
+            "한국에서 12월 25일 기독탄신일과 1월 1일은 공휴일이에요. 올해는 둘 다 금요일이라 12월 25일부터 27일까지, 그리고 1월 1일부터 3일까지 사흘씩 쉬는 주말이 돼요. 우주항공청이 발표한 2027년 월력요항에도 1월 1일부터 3일까지가 연휴로 적혀 있어요.",
+            "한국 사람들도 이 기간에 여행을 많이 떠나요. 고속도로와 기차, 공항이 평소 주말보다 붐빌 수 있으니, 연휴에 다른 도시로 옮겨 간다면 표를 일찍 잡아 두는 편이 마음 편해요.",
+            "서울 안에서도 연말 분위기가 나는 곳에는 사람이 몰려요. 붐비는 곳은 이른 시간이나 평일로 옮기고, 연휴에는 숙소 가까운 곳 위주로 일정을 짜 보세요."
+          ],
+          "photo": "dates",
+          "caption": "종로의 보신각"
+        },
+        {
+          "h": "은행은 쉬고, 궁궐은 열어요",
+          "p": [
+            "은행 창구와 관공서는 공휴일에 대체로 쉬어요. 환전이나 은행 일이 필요하다면 연휴가 시작되기 전 평일에 끝내 두세요.",
+            "궁궐은 쉬는 요일이 따로 있어요. 국가유산청 궁능유적본부 안내를 보면 창덕궁·덕수궁·창경궁은 월요일, 경복궁과 종묘는 화요일에 쉬어요. 쉬는 날이 공휴일과 겹치면 문을 열고 그다음 평일에 쉬어요. 12월 25일과 1월 1일은 금요일이라 쉬는 요일과 겹치지 않으니, 궁궐은 평소처럼 열어요.",
+            "겨울에는 문 닫는 시간이 이르니 함께 기억해 두세요. 경복궁은 11월부터 2월까지 오전 9시부터 오후 5시까지 열고, 입장은 오후 4시에 마감해요. 덕수궁과 창경궁은 밤 9시까지 열어요. 국립중앙박물관은 해마다 1월 1일에 쉬어 왔으니, 박물관 일정은 누리집에서 미리 확인하세요."
+          ],
+          "photo": "what-closes",
+          "caption": "경복궁의 문"
+        },
+        {
+          "h": "보신각 제야의 종",
+          "p": [
+            "서울에서는 해마다 12월 31일 밤, 종로의 보신각에서 제야의 종 타종 행사가 열려요. 서울시는 올해도 12월 31일 보신각에서 행사를 연다고 알리고, 종을 함께 칠 시민 대표를 11월 30일까지 추천받고 있어요.",
+            "올해 행사 시각은 아직 발표되지 않았어요. 지난해에는 자정에 맞춰 종을 33번 쳤어요. 서울시가 자세한 일정을 내면 보신각 주변 교통 안내도 함께 확인하세요.",
+            "보신각 일대는 새해를 맞으려는 사람들로 아주 붐벼요. 가까이서 보고 싶다면 일찍 도착하고, 돌아갈 때 탈 지하철과 버스를 미리 정해 두면 좋아요."
+          ],
+          "photo": "bell",
+          "caption": "밤의 보신각"
+        },
+        {
+          "h": "설 연휴는 2027년 2월 6일부터 9일까지",
+          "p": [
+            "새해 다음 큰 연휴는 음력 설이에요. 2027년 설날은 2월 7일 일요일이고, 2월 6일 토요일부터 2월 9일 화요일까지 나흘을 쉬어요. 설날이 일요일과 겹쳐 2월 9일이 대체공휴일이 됐어요.",
+            "설에는 고향에 가는 사람이 많아 기차와 고속버스 표가 빨리 팔려요. 11월 29일 현재 코레일은 설 승차권 예매 일정을 아직 발표하지 않았으니, 그 무렵 한국에서 기차를 탈 계획이라면 코레일 공지를 지켜보세요.",
+            "설 연휴에는 문을 닫는 가게와 식당도 있어요. 이 기간에 여행한다면 가고 싶은 곳의 연휴 운영 여부를 미리 확인해 두세요."
+          ],
+          "photo": "seollal",
+          "caption": "서울역 KTX 승강장"
+        }
+      ],
+      "box": [
+        {
+          "k": "사흘 연휴",
+          "v": [
+            "2026년 12월 25일(금)~27일(일)",
+            "2027년 1월 1일(금)~3일(일)"
+          ]
+        },
+        {
+          "k": "궁궐",
+          "v": [
+            "월요일 휴궁: 창덕궁·덕수궁·창경궁 · 화요일 휴궁: 경복궁·종묘",
+            "경복궁 겨울 09:00~17:00(입장 16:00까지)"
+          ]
+        },
+        {
+          "k": "제야의 종",
+          "v": [
+            "12월 31일 보신각, 올해 시각은 발표 전(지난해 자정 33번 타종)"
+          ]
+        },
+        {
+          "k": "설 연휴",
+          "v": [
+            "2027년 2월 6일(토)~9일(화), 설날은 2월 7일(일)"
+          ]
+        },
+        {
+          "k": "트래빗에서",
+          "v": [
+            "「언제 가세요?」에 여행 날짜를 넣으면 그 기간의 공휴일이 달력에 표시돼요. 연휴 이동은 「지하철 노선도」로 길과 막차를 확인하세요. 둘 다 무료예요."
+          ]
+        }
+      ],
+      "outro": "사흘 연휴 두 번과 설 날짜만 알아 두면, 연말연시 한국 여행 계획이 훨씬 쉬워져요.",
+      "sources": [
+        "우주항공청 「2027년도 월력요항」 보도자료(2026년 6월 29일, 2026년 11월 29일 확인)",
+        "한국천문연구원 특일 정보 2026·2027년(2026년 11월 29일 확인)",
+        "국가유산청 궁능유적본부 관람 안내(2026년 11월 29일 확인)",
+        "국립중앙박물관 관람 안내(2026년 11월 29일 확인)",
+        "서울시 미디어허브 제야의 종 시민대표 추천 안내(2026년 11월 3일, 2026년 11월 29일 확인)"
+      ],
+      "credit": "사진: 한국관광공사 · 서울관광재단(공공누리 제1유형) · Steve46814(CC BY-SA 3.0)"
+    },
+    "en": {
+      "title": "Year-end in Korea: two three-day weekends",
+      "summary": "Christmas Day and New Year's Day both fall on a Friday. What closes and what stays open, the Bosingak bell ceremony, and the 2027 Seollal dates.",
+      "hero_caption": "A heart-shaped light hung over a year-end street",
+      "lead": [
+        "If you're coming to Korea over the holidays, take a look at the calendar first. Christmas Day on 25 December and New Year's Day on 1 January 2027 both fall on a Friday, which gives you two three-day weekends running Friday to Sunday.",
+        "Roads, trains and well-known sights get busier than usual over long weekends. Here's what closes and what stays open, how the Bosingak New Year ceremony works, and when the next big holiday, Seollal, falls."
+      ],
+      "sections": [
+        {
+          "h": "Two Friday-to-Sunday weekends",
+          "p": [
+            "Christmas Day (25 December) and 1 January are public holidays in Korea. This year both fall on a Friday, so 25–27 December and 1–3 January become three-day weekends. Korea's official 2027 calendar, announced by the Korea AeroSpace Administration, also lists 1–3 January as a holiday break.",
+            "Many people in Korea travel during these breaks too. Expressways, trains and airports can be busier than on a normal weekend, so if you're moving to another city over the holidays, booking early will make things easier.",
+            "In Seoul, spots with a festive feel draw crowds as well. Move the busiest places to early hours or weekdays, and keep holiday plans close to where you're staying."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak in Jongno"
+        },
+        {
+          "h": "Banks close, palaces stay open",
+          "p": [
+            "Bank branches and government offices generally close on public holidays. If you need to change money or deal with a bank, get it done on a weekday before the break.",
+            "Palaces have their own closing days. According to the Royal Palaces and Tombs Center, Changdeokgung, Deoksugung and Changgyeonggung close on Mondays, and Gyeongbokgung and Jongmyo on Tuesdays. When a closing day falls on a public holiday, they open and close on the next weekday instead. 25 December and 1 January are Fridays, so they don't clash with closing days and the palaces open as usual.",
+            "Closing times come early in winter. From November to February, Gyeongbokgung opens from 9am to 5pm, with last entry at 4pm. Deoksugung and Changgyeonggung stay open until 9pm. The National Museum of Korea has closed on 1 January each year, so check its website before you plan a museum day."
+          ],
+          "photo": "what-closes",
+          "caption": "A gate at Gyeongbokgung"
+        },
+        {
+          "h": "The Bosingak bell ceremony",
+          "p": [
+            "Every year on the night of 31 December, Seoul holds a bell-ringing ceremony at Bosingak in Jongno. The city has announced this year's ceremony for 31 December at Bosingak, and it is taking nominations until 30 November for citizens to ring the bell.",
+            "This year's times haven't been announced yet. Last year, the bell was struck 33 times at midnight. When Seoul publishes the full schedule, check the transport notices around Bosingak as well.",
+            "The area around Bosingak gets very crowded with people waiting for the new year. If you want to watch up close, arrive early and decide in advance which subway or bus you'll take home."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak at night"
+        },
+        {
+          "h": "Seollal: 6 to 9 February 2027",
+          "p": [
+            "After New Year, the next big holiday is the Lunar New Year, Seollal. In 2027 Seollal falls on Sunday 7 February, and the holiday runs four days, from Saturday 6 to Tuesday 9 February. Because Seollal lands on a Sunday, 9 February becomes a substitute holiday.",
+            "Many people head home for Seollal, so train and express bus tickets sell out fast. As of 29 November, Korail hasn't announced when Seollal tickets go on sale, so if you plan to ride trains in Korea around then, keep an eye on Korail's notices.",
+            "Some shops and restaurants close over Seollal. If you're travelling during the break, check ahead whether the places you want to visit are open."
+          ],
+          "photo": "seollal",
+          "caption": "A KTX platform at Seoul Station"
+        }
+      ],
+      "box": [
+        {
+          "k": "Three-day weekends",
+          "v": [
+            "Fri 25 – Sun 27 December 2026",
+            "Fri 1 – Sun 3 January 2027"
+          ]
+        },
+        {
+          "k": "Palaces",
+          "v": [
+            "Closed Mondays: Changdeokgung, Deoksugung, Changgyeonggung · Closed Tuesdays: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung in winter 9am–5pm (last entry 4pm)"
+          ]
+        },
+        {
+          "k": "Bell ceremony",
+          "v": [
+            "31 December at Bosingak, this year's times not yet announced (last year: 33 strokes at midnight)"
+          ]
+        },
+        {
+          "k": "Seollal",
+          "v": [
+            "Sat 6 – Tue 9 February 2027, Seollal itself on Sun 7 February"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Enter your trip dates in \"When are you going?\" to see the public holidays on the calendar. For getting around over the holidays, check routes and last trains on the Subway Map. Both are free."
+          ]
+        }
+      ],
+      "outro": "Know the two long weekends and the Seollal dates, and planning a year-end trip to Korea gets much easier.",
+      "sources": [
+        "Korea AeroSpace Administration, 2027 calendar press release (29 June 2026, checked 29 November 2026)",
+        "Korea Astronomy and Space Science Institute, public holiday data 2026 and 2027 (checked 29 November 2026)",
+        "Royal Palaces and Tombs Center, Korea Heritage Service, visitor information (checked 29 November 2026)",
+        "National Museum of Korea, visitor information (checked 29 November 2026)",
+        "Seoul Metropolitan Government media hub, New Year's Eve bell ceremony nominations (3 November 2026, checked 29 November 2026)"
+      ],
+      "credit": "Photos: Korea Tourism Organization · Seoul Tourism Organization (KOGL Type 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "ja": {
+      "title": "年末年始の韓国は、3連休が2回あります",
+      "summary": "クリスマスと元日がどちらも金曜日です。休みの所と開いている所、普信閣（ポシンガク）の除夜の鐘、2027年のソルラル（旧正月）連休の日付をまとめました。",
+      "hero_caption": "年末の通りを明るく照らすハート形の飾り",
+      "lead": [
+        "今年の年末年始に韓国を訪れるなら、まずカレンダーを見てみましょう。12月25日のクリスマスと2027年1月1日の元日がどちらも金曜日なので、金曜日から日曜日まで続く3連休が2回できます。",
+        "連休中は、道路や鉄道、有名な観光地がふだんより混み合います。どこが休みでどこが開いているのか、新年を迎える普信閣の行事はどうなるのか、そしてその次の大型連休であるソルラルはいつなのかを順にまとめました。"
+      ],
+      "sections": [
+        {
+          "h": "金・土・日の3連休が2回",
+          "p": [
+            "韓国では12月25日の聖誕節と1月1日が祝日です。今年はどちらも金曜日なので、12月25日から27日まで、そして1月1日から3日までが3日ずつの連休になります。宇宙航空庁が発表した2027年の暦要項にも、1月1日から3日までが連休と記されています。",
+            "韓国の人たちもこの期間によく旅行に出かけます。高速道路や鉄道、空港がふだんの週末より混み合うことがあるので、連休中に別の都市へ移動するなら、チケットを早めに押さえておくと安心です。",
+            "ソウル市内でも、年末の雰囲気がある場所には人が集まります。混み合う場所は早い時間か平日に回し、連休中は宿の近くを中心に予定を組んでみてください。"
+          ],
+          "photo": "dates",
+          "caption": "鍾路（チョンノ）の普信閣（ポシンガク）"
+        },
+        {
+          "h": "銀行は休み、宮殿は開いています",
+          "p": [
+            "銀行の窓口や役所は、祝日はたいてい休みです。両替や銀行での用事があるなら、連休が始まる前の平日に済ませておきましょう。",
+            "宮殿には決まった休みの曜日があります。国家遺産庁 宮陵遺跡本部の案内によると、昌徳宮（チャンドックン）・徳寿宮（トクスグン）・昌慶宮（チャンギョングン）は月曜日、景福宮（キョンボックン）と宗廟（チョンミョ）は火曜日が休みです。休みの日が祝日と重なる場合は開き、その次の平日が休みになります。12月25日と1月1日は金曜日で休みの曜日と重ならないため、宮殿はふだんどおり開いています。",
+            "冬は閉まる時間が早いので、あわせて覚えておいてください。景福宮は11月から2月まで午前9時から午後5時まで開いていて、入場は午後4時で締め切ります。徳寿宮と昌慶宮は夜9時まで開いています。国立中央博物館は毎年1月1日が休みだったので、博物館の予定はウェブサイトで事前に確認してください。"
+          ],
+          "photo": "what-closes",
+          "caption": "景福宮（キョンボックン）の門"
+        },
+        {
+          "h": "普信閣（ポシンガク）の除夜の鐘",
+          "p": [
+            "ソウルでは毎年12月31日の夜、鍾路（チョンノ）の普信閣で除夜の鐘をつく行事が開かれます。ソウル市は今年も12月31日に普信閣で行事を開くと発表し、いっしょに鐘をつく市民代表を11月30日まで推薦で募っています。",
+            "今年の行事の時刻はまだ発表されていません。昨年は真夜中に合わせて鐘を33回つきました。ソウル市が詳しい日程を出したら、普信閣周辺の交通案内もあわせて確認してください。",
+            "普信閣の一帯は、新年を迎えようとする人たちでとても混み合います。近くで見たいなら早めに着いて、帰りに乗る地下鉄やバスをあらかじめ決めておくとよいでしょう。"
+          ],
+          "photo": "bell",
+          "caption": "夜の普信閣（ポシンガク）"
+        },
+        {
+          "h": "ソルラル連休は2027年2月6日から9日まで",
+          "p": [
+            "新年の次の大型連休は旧暦の正月、ソルラル（旧正月）です。2027年のソルラルは2月7日の日曜日で、2月6日の土曜日から2月9日の火曜日まで4日間が休みです。ソルラルが日曜日と重なったため、2月9日が振替休日になりました。",
+            "ソルラルは故郷へ帰る人が多く、鉄道や高速バスのチケットがすぐに売り切れます。11月29日現在、KORAILはソルラルの乗車券の予約日程をまだ発表していません。その時期に韓国で鉄道に乗る予定なら、KORAILのお知らせに注目してください。",
+            "ソルラル連休には、休みになるお店や食堂もあります。この期間に旅行するなら、行きたい場所が連休中も営業しているかをあらかじめ確認しておきましょう。"
+          ],
+          "photo": "seollal",
+          "caption": "ソウル駅のKTXホーム"
+        }
+      ],
+      "box": [
+        {
+          "k": "3連休",
+          "v": [
+            "2026年12月25日(金)〜27日(日)",
+            "2027年1月1日(金)〜3日(日)"
+          ]
+        },
+        {
+          "k": "宮殿",
+          "v": [
+            "月曜休み：昌徳宮・徳寿宮・昌慶宮 · 火曜休み：景福宮・宗廟",
+            "景福宮の冬の開館時間 09:00〜17:00（入場は16:00まで）"
+          ]
+        },
+        {
+          "k": "除夜の鐘",
+          "v": [
+            "12月31日 普信閣、今年の時刻は発表前（昨年は真夜中に33回）"
+          ]
+        },
+        {
+          "k": "ソルラル連休",
+          "v": [
+            "2027年2月6日(土)〜9日(火)、ソルラルは2月7日(日)"
+          ]
+        },
+        {
+          "k": "トラビットでは",
+          "v": [
+            "「いつ行きますか？」に旅行の日付を入れると、その期間の祝日がカレンダーに表示されます。連休中の移動は「地下鉄路線図」で経路と終電を確認しましょう。どちらも無料です。"
+          ]
+        }
+      ],
+      "outro": "3連休が2回あることとソルラルの日付だけ知っておけば、年末年始の韓国旅行の計画がぐっと楽になります。",
+      "sources": [
+        "宇宙航空庁「2027年度暦要項」報道資料（2026年6月29日、2026年11月29日確認）",
+        "韓国天文研究院 特日情報 2026・2027年（2026年11月29日確認）",
+        "国家遺産庁 宮陵遺跡本部 観覧案内（2026年11月29日確認）",
+        "国立中央博物館 観覧案内（2026年11月29日確認）",
+        "ソウル市メディアハブ 除夜の鐘 市民代表推薦の案内（2026年11月3日、2026年11月29日確認）"
+      ],
+      "credit": "写真：韓国観光公社 · ソウル観光財団（公共ヌリ第1類型）· Steve46814（CC BY-SA 3.0）"
+    },
+    "de": {
+      "title": "Jahreswechsel in Korea: zwei lange Wochenenden mit je drei freien Tagen",
+      "summary": "Weihnachten und Neujahr fallen beide auf einen Freitag. Was geschlossen und was geöffnet ist, die Glockenzeremonie am Bosingak und die Termine für Seollal 2027.",
+      "hero_caption": "Ein herzförmiger Lichterschmuck über einer Straße zum Jahresende",
+      "lead": [
+        "Wenn Sie über den Jahreswechsel nach Korea reisen, werfen Sie zuerst einen Blick in den Kalender. Weihnachten am 25. Dezember und Neujahr am 1. Januar 2027 fallen beide auf einen Freitag. So entstehen zwei lange Wochenenden von Freitag bis Sonntag.",
+        "An langen Wochenenden sind Straßen, Züge und bekannte Sehenswürdigkeiten voller als sonst. Hier finden Sie der Reihe nach, was geschlossen und was geöffnet ist, wie die Neujahrszeremonie am Bosingak abläuft und wann der nächste große Feiertag, Seollal, stattfindet."
+      ],
+      "sections": [
+        {
+          "h": "Zwei Wochenenden von Freitag bis Sonntag",
+          "p": [
+            "In Korea sind der 25. Dezember (Weihnachten) und der 1. Januar gesetzliche Feiertage. Dieses Jahr fallen beide auf einen Freitag, sodass vom 25. bis 27. Dezember und vom 1. bis 3. Januar jeweils ein freies Wochenende von drei Tagen entsteht. Auch im amtlichen Kalender für 2027, den die Korea AeroSpace Administration veröffentlicht hat, ist der 1. bis 3. Januar als Feiertagsblock eingetragen.",
+            "Auch viele Koreaner verreisen in dieser Zeit. Autobahnen, Züge und Flughäfen können voller sein als an einem gewöhnlichen Wochenende. Wenn Sie über die Feiertage in eine andere Stadt fahren, ist es daher entspannter, früh zu buchen.",
+            "Auch in Seoul sind Orte mit festlicher Stimmung gut besucht. Verlegen Sie die überfüllten Orte auf frühe Stunden oder auf Werktage und planen Sie über die Feiertage vor allem in der Nähe Ihrer Unterkunft."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak in Jongno"
+        },
+        {
+          "h": "Banken geschlossen, Paläste geöffnet",
+          "p": [
+            "Bankschalter und Behörden sind an Feiertagen im Allgemeinen geschlossen. Wenn Sie Geld wechseln oder etwas bei einer Bank erledigen müssen, tun Sie das an einem Werktag vor Beginn der Feiertage.",
+            "Die Paläste haben eigene Ruhetage. Laut dem Royal Palaces and Tombs Center sind Changdeokgung, Deoksugung und Changgyeonggung montags geschlossen, Gyeongbokgung und Jongmyo dienstags. Fällt ein Ruhetag auf einen Feiertag, sind die Paläste an diesem Tag geöffnet und bleiben stattdessen am nächsten Werktag geschlossen. Der 25. Dezember und der 1. Januar sind Freitage und kollidieren daher nicht mit den Ruhetagen, die Paläste sind also wie gewohnt geöffnet.",
+            "Im Winter schließen die Paläste früh, merken Sie sich das ebenfalls. Gyeongbokgung ist von November bis Februar von 9:00 bis 17:00 Uhr geöffnet, der letzte Einlass ist um 16:00 Uhr. Deoksugung und Changgyeonggung haben bis 21:00 Uhr geöffnet. Das National Museum of Korea war in den vergangenen Jahren jeweils am 1. Januar geschlossen. Prüfen Sie den Museumsbesuch daher vorab auf der Website."
+          ],
+          "photo": "what-closes",
+          "caption": "Ein Tor des Gyeongbokgung"
+        },
+        {
+          "h": "Die Glockenzeremonie am Bosingak",
+          "p": [
+            "In Seoul findet jedes Jahr in der Nacht zum 31. Dezember am Bosingak in Jongno die Glockenzeremonie zum Jahreswechsel statt. Die Stadt Seoul hat angekündigt, die Veranstaltung auch dieses Jahr am 31. Dezember am Bosingak abzuhalten, und nimmt noch bis zum 30. November Vorschläge für Bürgervertreter entgegen, die gemeinsam die Glocke schlagen.",
+            "Die Uhrzeit der diesjährigen Veranstaltung ist noch nicht bekannt gegeben. Im vergangenen Jahr wurde die Glocke um Mitternacht 33-mal geschlagen. Sobald die Stadt Seoul den genauen Ablauf bekannt gibt, prüfen Sie auch die Verkehrshinweise rund um den Bosingak.",
+            "Rund um den Bosingak drängen sich sehr viele Menschen, die das neue Jahr begrüßen wollen. Wenn Sie aus der Nähe zusehen möchten, kommen Sie früh und legen Sie vorher fest, mit welcher U-Bahn oder welchem Bus Sie zurückfahren."
+          ],
+          "photo": "bell",
+          "caption": "Der Bosingak bei Nacht"
+        },
+        {
+          "h": "Seollal: vom 6. bis 9. Februar 2027",
+          "p": [
+            "Der nächste große Feiertag nach Neujahr ist das Mondneujahr Seollal. Im Jahr 2027 fällt Seollal auf Sonntag, den 7. Februar, und die Feiertage dauern vier Tage, von Samstag, dem 6. Februar, bis Dienstag, dem 9. Februar. Weil Seollal auf einen Sonntag fällt, ist der 9. Februar ein Ersatzfeiertag.",
+            "Zu Seollal fahren viele Menschen in ihre Heimatorte, daher sind Tickets für Züge und Fernbusse schnell ausverkauft. Stand 29. November hat Korail den Termin für den Vorverkauf der Seollal-Tickets noch nicht bekannt gegeben. Wenn Sie um diese Zeit in Korea Zug fahren möchten, behalten Sie die Mitteilungen von Korail im Blick.",
+            "Während Seollal schließen auch einige Geschäfte und Restaurants. Wenn Sie in dieser Zeit reisen, prüfen Sie vorab, ob die Orte, die Sie besuchen möchten, über die Feiertage geöffnet sind."
+          ],
+          "photo": "seollal",
+          "caption": "Ein KTX-Bahnsteig im Bahnhof Seoul (Seoul Station)"
+        }
+      ],
+      "box": [
+        {
+          "k": "Drei freie Tage",
+          "v": [
+            "Fr. 25. Dezember 2026 – So. 27. Dezember 2026",
+            "Fr. 1. Januar 2027 – So. 3. Januar 2027"
+          ]
+        },
+        {
+          "k": "Paläste",
+          "v": [
+            "Montags geschlossen: Changdeokgung, Deoksugung, Changgyeonggung · Dienstags geschlossen: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung im Winter 9:00–17:00 Uhr (letzter Einlass 16:00 Uhr)"
+          ]
+        },
+        {
+          "k": "Glockenzeremonie",
+          "v": [
+            "31. Dezember am Bosingak, Uhrzeit dieses Jahr noch nicht bekannt gegeben (im Vorjahr 33 Glockenschläge um Mitternacht)"
+          ]
+        },
+        {
+          "k": "Seollal",
+          "v": [
+            "Sa. 6. Februar – Di. 9. Februar 2027, Seollal selbst am So. 7. Februar"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Wenn Sie unter „Wann reisen Sie?“ Ihre Reisedaten eingeben, werden die Feiertage dieses Zeitraums im Kalender angezeigt. Für Fahrten über die Feiertage prüfen Sie Strecken und letzte Züge im „U-Bahn-Plan“. Beides ist kostenlos."
+          ]
+        }
+      ],
+      "outro": "Wenn Sie die beiden langen Wochenenden und die Termine von Seollal kennen, wird die Planung einer Korea-Reise zum Jahreswechsel deutlich einfacher.",
+      "sources": [
+        "Korea AeroSpace Administration, Pressemitteilung zum Kalender 2027 (29. Juni 2026, abgerufen am 29. November 2026)",
+        "Korea Astronomy and Space Science Institute, Daten zu Feiertagen 2026 und 2027 (abgerufen am 29. November 2026)",
+        "Royal Palaces and Tombs Center, Korea Heritage Service, Besucherinformationen (abgerufen am 29. November 2026)",
+        "National Museum of Korea, Besucherinformationen (abgerufen am 29. November 2026)",
+        "Seoul Metropolitan Government, Media Hub, Hinweis zur Nominierung von Bürgervertretern für die Glockenzeremonie zum Jahreswechsel (3. November 2026, abgerufen am 29. November 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Seoul Tourism Organization (KOGL Type 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "es": {
+      "title": "Fin de año en Corea: dos fines de semana largos de tres días",
+      "summary": "La Navidad y el Año Nuevo caen en viernes. Qué cierra y qué abre, la ceremonia de la campana de Bosingak y las fechas del Seollal de 2027.",
+      "hero_caption": "Un adorno de luces en forma de corazón sobre una calle a final de año",
+      "lead": [
+        "Si viaja a Corea por las fiestas de fin de año, mire primero el calendario. La Navidad, el 25 de diciembre, y el Año Nuevo, el 1 de enero de 2027, caen en viernes, así que se forman dos fines de semana largos de tres días, de viernes a domingo.",
+        "En los fines de semana largos, las carreteras, los trenes y los lugares turísticos conocidos están más llenos que de costumbre. Aquí encontrará, por orden, qué cierra y qué abre, cómo es la ceremonia de Año Nuevo en Bosingak y cuándo cae el siguiente gran festivo, el Seollal."
+      ],
+      "sections": [
+        {
+          "h": "Dos fines de semana de viernes a domingo",
+          "p": [
+            "En Corea, el 25 de diciembre (Navidad) y el 1 de enero son festivos. Este año ambos caen en viernes, por lo que del 25 al 27 de diciembre y del 1 al 3 de enero hay dos fines de semana de tres días libres. El calendario oficial de 2027 que publicó la Korea AeroSpace Administration también recoge del 1 al 3 de enero como días festivos seguidos.",
+            "Mucha gente en Corea también viaja en estas fechas. Las autopistas, los trenes y los aeropuertos pueden estar más llenos que en un fin de semana normal, así que, si va a desplazarse a otra ciudad durante las fiestas, conviene reservar con tiempo.",
+            "Dentro de Seúl, los lugares con ambiente navideño también se llenan de gente. Deje los sitios más concurridos para primeras horas o días laborables y, durante las fiestas, organice el plan sobre todo cerca de su alojamiento."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak, en Jongno"
+        },
+        {
+          "h": "Los bancos cierran, los palacios abren",
+          "p": [
+            "Las oficinas bancarias y las administraciones públicas suelen cerrar en los días festivos. Si necesita cambiar dinero o hacer gestiones en un banco, déjelo resuelto en un día laborable antes de que empiecen las fiestas.",
+            "Los palacios tienen su propio día de cierre. Según el Royal Palaces and Tombs Center, Changdeokgung, Deoksugung y Changgyeonggung cierran los lunes, y Gyeongbokgung y Jongmyo, los martes. Si el día de cierre coincide con un festivo, abren ese día y cierran el siguiente día laborable. El 25 de diciembre y el 1 de enero son viernes y no coinciden con ningún día de cierre, así que los palacios abren como de costumbre.",
+            "En invierno cierran temprano, tenga también esto presente. Gyeongbokgung abre de 9:00 a 17:00 de noviembre a febrero, con última entrada a las 16:00. Deoksugung y Changgyeonggung abren hasta las 21:00. El National Museum of Korea ha cerrado cada año el 1 de enero, así que consulte su sitio web con antelación para planificar la visita al museo."
+          ],
+          "photo": "what-closes",
+          "caption": "Una puerta de Gyeongbokgung"
+        },
+        {
+          "h": "La ceremonia de la campana de Bosingak",
+          "p": [
+            "Cada año, en la noche del 31 de diciembre, Seúl celebra la ceremonia de la campana de fin de año en Bosingak, en Jongno. El Ayuntamiento de Seúl ha anunciado que este año también la celebrará el 31 de diciembre en Bosingak y recibe hasta el 30 de noviembre propuestas de ciudadanos representantes que tocarán la campana.",
+            "Todavía no se ha anunciado la hora del acto de este año. El año pasado la campana sonó 33 veces a medianoche. Cuando el Ayuntamiento de Seúl publique el programa detallado, consulte también los avisos de transporte de los alrededores de Bosingak.",
+            "La zona de Bosingak se llena de gente que quiere recibir el nuevo año. Si quiere verlo de cerca, llegue temprano y decida de antemano qué metro o autobús tomará para volver."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak de noche"
+        },
+        {
+          "h": "Seollal: del 6 al 9 de febrero de 2027",
+          "p": [
+            "El siguiente gran festivo después del Año Nuevo es el Año Nuevo lunar, el Seollal. En 2027, el Seollal cae en domingo, 7 de febrero, y las vacaciones duran cuatro días, desde el sábado 6 hasta el martes 9 de febrero. Como el Seollal coincide con un domingo, el 9 de febrero pasa a ser festivo sustitutivo.",
+            "Por el Seollal mucha gente vuelve a su ciudad natal, así que los billetes de tren y de autobús interurbano se agotan rápido. A 29 de noviembre, Korail aún no ha anunciado cuándo se abre la venta de billetes para el Seollal. Si piensa viajar en tren por Corea en esas fechas, esté atento a los avisos de Korail.",
+            "Durante el Seollal también cierran algunas tiendas y restaurantes. Si viaja en esas fechas, compruebe antes si los lugares que quiere visitar abren durante las fiestas."
+          ],
+          "photo": "seollal",
+          "caption": "Un andén del KTX en la estación de Seúl (Seoul Station)"
+        }
+      ],
+      "box": [
+        {
+          "k": "Fines de semana de tres días",
+          "v": [
+            "Del viernes 25 al domingo 27 de diciembre de 2026",
+            "Del viernes 1 al domingo 3 de enero de 2027"
+          ]
+        },
+        {
+          "k": "Palacios",
+          "v": [
+            "Cierran los lunes: Changdeokgung, Deoksugung, Changgyeonggung · Cierran los martes: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung en invierno, de 9:00 a 17:00 (última entrada a las 16:00)"
+          ]
+        },
+        {
+          "k": "Ceremonia de la campana",
+          "v": [
+            "31 de diciembre en Bosingak, hora de este año aún sin anunciar (el año pasado, 33 campanadas a medianoche)"
+          ]
+        },
+        {
+          "k": "Seollal",
+          "v": [
+            "Del sábado 6 al martes 9 de febrero de 2027, con el Seollal el domingo 7 de febrero"
+          ]
+        },
+        {
+          "k": "En Trabbit",
+          "v": [
+            "Si introduce las fechas de su viaje en «¿Cuándo viaja?», los festivos de ese periodo aparecen marcados en el calendario. Para desplazarse durante las fiestas, consulte rutas y últimos trenes en el «Mapa del metro». Ambas funciones son gratuitas."
+          ]
+        }
+      ],
+      "outro": "Si conoce los dos fines de semana largos y las fechas del Seollal, planificar un viaje a Corea a final de año resulta mucho más fácil.",
+      "sources": [
+        "Korea AeroSpace Administration, nota de prensa sobre el calendario de 2027 (29 de junio de 2026, consultada el 29 de noviembre de 2026)",
+        "Korea Astronomy and Space Science Institute, datos de festivos de 2026 y 2027 (consultados el 29 de noviembre de 2026)",
+        "Royal Palaces and Tombs Center, Korea Heritage Service, información para visitantes (consultada el 29 de noviembre de 2026)",
+        "National Museum of Korea, información para visitantes (consultada el 29 de noviembre de 2026)",
+        "Seoul Metropolitan Government, Media Hub, aviso de propuestas de ciudadanos representantes para la ceremonia de la campana de fin de año (3 de noviembre de 2026, consultado el 29 de noviembre de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Seoul Tourism Organization (KOGL Type 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "fr": {
+      "title": "Fin d'année en Corée : deux week-ends de trois jours",
+      "summary": "Noël et le Jour de l'An tombent tous deux un vendredi. Ce qui ferme et ce qui reste ouvert, la cérémonie de la cloche de Bosingak et les dates du Seollal 2027.",
+      "hero_caption": "Une décoration lumineuse en forme de cœur au-dessus d'une rue en fin d'année",
+      "lead": [
+        "Si vous venez en Corée pour les fêtes de fin d'année, commencez par regarder le calendrier. Noël, le 25 décembre, et le Jour de l'An, le 1er janvier 2027, tombent tous deux un vendredi : cela donne deux week-ends de trois jours, du vendredi au dimanche.",
+        "Pendant les week-ends prolongés, les routes, les trains et les sites touristiques connus sont plus fréquentés que d'habitude. Voici, dans l'ordre, ce qui ferme et ce qui reste ouvert, comment se déroule la cérémonie du Nouvel An à Bosingak et quand tombe le prochain grand congé, le Seollal."
+      ],
+      "sections": [
+        {
+          "h": "Deux week-ends du vendredi au dimanche",
+          "p": [
+            "En Corée, le 25 décembre (Noël) et le 1er janvier sont des jours fériés. Cette année, les deux tombent un vendredi : du 25 au 27 décembre, puis du 1er au 3 janvier, vous avez donc deux week-ends de trois jours de repos. Le calendrier officiel de 2027 publié par la Korea AeroSpace Administration indique lui aussi le 1er au 3 janvier comme une période de congé.",
+            "Beaucoup de Coréens voyagent aussi à cette période. Les autoroutes, les trains et les aéroports peuvent être plus fréquentés qu'un week-end ordinaire ; si vous changez de ville pendant les fêtes, mieux vaut donc réserver tôt.",
+            "À Séoul aussi, les lieux à l'ambiance de fête attirent la foule. Réservez les endroits les plus fréquentés aux premières heures de la journée ou aux jours de semaine, et organisez plutôt votre programme près de votre hébergement pendant les fêtes."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak, à Jongno"
+        },
+        {
+          "h": "Les banques ferment, les palais ouvrent",
+          "p": [
+            "Les agences bancaires et les administrations sont en général fermées les jours fériés. Si vous devez changer de l'argent ou faire une démarche bancaire, faites-le un jour de semaine avant le début des congés.",
+            "Les palais ont leur propre jour de fermeture. Selon le Royal Palaces and Tombs Center, Changdeokgung, Deoksugung et Changgyeonggung sont fermés le lundi, Gyeongbokgung et Jongmyo le mardi. Lorsque le jour de fermeture tombe un jour férié, ils ouvrent ce jour-là et ferment le jour de semaine suivant. Le 25 décembre et le 1er janvier sont des vendredis et ne coïncident pas avec un jour de fermeture : les palais sont donc ouverts comme d'habitude.",
+            "En hiver, la fermeture est précoce, gardez-le aussi en tête. De novembre à février, Gyeongbokgung ouvre de 9 h à 17 h, avec dernière entrée à 16 h. Deoksugung et Changgyeonggung restent ouverts jusqu'à 21 h. Le National Museum of Korea a fermé le 1er janvier chaque année : vérifiez donc son site web à l'avance pour votre visite du musée."
+          ],
+          "photo": "what-closes",
+          "caption": "Une porte de Gyeongbokgung"
+        },
+        {
+          "h": "La cérémonie de la cloche de Bosingak",
+          "p": [
+            "Chaque année, dans la nuit du 31 décembre, Séoul organise la cérémonie de la cloche du réveillon à Bosingak, à Jongno. La Ville de Séoul a annoncé que la cérémonie aurait de nouveau lieu cette année le 31 décembre à Bosingak, et elle recueille jusqu'au 30 novembre des candidatures de représentants citoyens qui sonneront la cloche.",
+            "L'heure de la cérémonie de cette année n'a pas encore été annoncée. L'an dernier, la cloche a été frappée 33 fois à minuit. Lorsque la Ville de Séoul publiera le programme détaillé, consultez aussi les informations de transport autour de Bosingak.",
+            "Les abords de Bosingak sont noirs de monde le soir du réveillon. Si vous voulez voir la cérémonie de près, arrivez tôt et décidez à l'avance quel métro ou quel bus vous prendrez pour rentrer."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak de nuit"
+        },
+        {
+          "h": "Seollal : du 6 au 9 février 2027",
+          "p": [
+            "Après le Nouvel An, le prochain grand congé est le Nouvel An lunaire, le Seollal. En 2027, le Seollal tombe le dimanche 7 février, et le congé dure quatre jours, du samedi 6 au mardi 9 février. Comme le Seollal tombe un dimanche, le 9 février devient un jour férié de remplacement.",
+            "Pour le Seollal, beaucoup de gens rentrent dans leur ville d'origine : les billets de train et de bus interurbain partent vite. Au 29 novembre, Korail n'a pas encore annoncé le calendrier de réservation des billets du Seollal. Si vous comptez prendre le train en Corée à cette période, suivez les annonces de Korail.",
+            "Pendant le Seollal, certains commerces et restaurants ferment aussi. Si vous voyagez à cette période, vérifiez à l'avance que les lieux que vous souhaitez visiter sont ouverts pendant le congé."
+          ],
+          "photo": "seollal",
+          "caption": "Un quai du KTX à la gare de Séoul (Seoul Station)"
+        }
+      ],
+      "box": [
+        {
+          "k": "Week-ends de trois jours",
+          "v": [
+            "Du vendredi 25 au dimanche 27 décembre 2026",
+            "Du vendredi 1er au dimanche 3 janvier 2027"
+          ]
+        },
+        {
+          "k": "Palais",
+          "v": [
+            "Fermés le lundi : Changdeokgung, Deoksugung, Changgyeonggung · Fermés le mardi : Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung en hiver : 9 h–17 h (dernière entrée à 16 h)"
+          ]
+        },
+        {
+          "k": "Cérémonie de la cloche",
+          "v": [
+            "31 décembre à Bosingak, heure de cette année pas encore annoncée (l'an dernier : 33 coups de cloche à minuit)"
+          ]
+        },
+        {
+          "k": "Seollal",
+          "v": [
+            "Du samedi 6 au mardi 9 février 2027, le Seollal lui-même le dimanche 7 février"
+          ]
+        },
+        {
+          "k": "Dans Trabbit",
+          "v": [
+            "Si vous saisissez vos dates de voyage dans « Quand partez-vous ? », les jours fériés de la période s'affichent dans le calendrier. Pour vos déplacements pendant les congés, vérifiez les itinéraires et les derniers trains avec le « Plan du métro ». Les deux sont gratuits."
+          ]
+        }
+      ],
+      "outro": "Il suffit de connaître les deux week-ends de trois jours et les dates du Seollal pour que l'organisation d'un voyage en Corée en fin d'année devienne beaucoup plus simple.",
+      "sources": [
+        "Korea AeroSpace Administration, communiqué sur le calendrier 2027 (29 juin 2026, consulté le 29 novembre 2026)",
+        "Korea Astronomy and Space Science Institute, données sur les jours fériés 2026 et 2027 (consulté le 29 novembre 2026)",
+        "Royal Palaces and Tombs Center, Korea Heritage Service, informations aux visiteurs (consulté le 29 novembre 2026)",
+        "National Museum of Korea, informations aux visiteurs (consulté le 29 novembre 2026)",
+        "Seoul Metropolitan Government, Media Hub, appel à candidatures de représentants citoyens pour la cérémonie de la cloche du réveillon (3 novembre 2026, consulté le 29 novembre 2026)"
+      ],
+      "credit": "Photos : Korea Tourism Organization · Seoul Tourism Organization (KOGL Type 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "id": {
+      "title": "Akhir tahun di Korea: dua kali libur akhir pekan tiga hari",
+      "summary": "Hari Natal dan Tahun Baru sama-sama jatuh pada hari Jumat. Berikut tempat yang tutup dan yang buka, upacara lonceng Bosingak, serta tanggal libur Seollal 2027.",
+      "hero_caption": "Hiasan berbentuk hati menerangi jalanan akhir tahun",
+      "lead": [
+        "Jika Anda berkunjung ke Korea pada akhir tahun ini, lihat kalender terlebih dahulu. Natal pada 25 Desember dan Tahun Baru pada 1 Januari 2027 sama-sama jatuh pada hari Jumat, sehingga ada dua kali libur tiga hari berturut-turut dari Jumat sampai Minggu.",
+        "Selama libur, jalan raya, kereta, dan tempat wisata terkenal lebih ramai daripada biasanya. Berikut rangkuman tempat yang tutup dan yang buka, bagaimana acara menyambut tahun baru di Bosingak, dan kapan libur besar berikutnya, Seollal."
+      ],
+      "sections": [
+        {
+          "h": "Dua kali libur tiga hari, Jumat sampai Minggu",
+          "p": [
+            "Di Korea, Natal pada 25 Desember dan 1 Januari adalah hari libur nasional. Tahun ini keduanya jatuh pada hari Jumat, sehingga tanggal 25 sampai 27 Desember, dan 1 sampai 3 Januari, menjadi akhir pekan libur tiga hari. Dalam kalender resmi 2027 yang diumumkan Badan Penerbangan dan Antariksa Korea (Korea AeroSpace Administration), tanggal 1 sampai 3 Januari juga tercatat sebagai libur.",
+            "Orang Korea pun banyak bepergian pada masa ini. Jalan tol, kereta, dan bandara bisa lebih ramai daripada akhir pekan biasa, jadi jika Anda berpindah ke kota lain saat libur, lebih tenang jika memesan tiket sejak awal.",
+            "Di dalam Seoul pun, tempat-tempat yang bernuansa akhir tahun dipadati orang. Pindahkan kunjungan ke tempat yang ramai ke pagi hari atau hari kerja, dan saat libur susunlah jadwal di sekitar penginapan Anda."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak di Jongno"
+        },
+        {
+          "h": "Bank tutup, istana buka",
+          "p": [
+            "Loket bank dan kantor pemerintah pada umumnya tutup pada hari libur nasional. Jika Anda perlu menukar uang atau mengurus urusan bank, selesaikan pada hari kerja sebelum libur dimulai.",
+            "Istana memiliki hari tutup tersendiri. Menurut keterangan Pusat Istana dan Makam Kerajaan (Royal Palaces and Tombs Center) di bawah Dinas Warisan Nasional Korea, Changdeokgung, Deoksugung, dan Changgyeonggung tutup pada hari Senin, sedangkan Gyeongbokgung dan Jongmyo tutup pada hari Selasa. Jika hari tutup bertepatan dengan hari libur nasional, istana buka dan tutup pada hari kerja berikutnya. Tanggal 25 Desember dan 1 Januari jatuh pada hari Jumat sehingga tidak bertepatan dengan hari tutup, dan istana buka seperti biasa.",
+            "Pada musim dingin, jam tutup lebih awal, jadi ingat hal ini juga. Gyeongbokgung buka dari pukul 09.00 sampai 17.00 pada bulan November sampai Februari, dengan masuk terakhir pukul 16.00. Deoksugung dan Changgyeonggung buka sampai pukul 21.00. National Museum of Korea tutup pada 1 Januari setiap tahun sejauh ini, jadi periksa jadwal museum di situs webnya terlebih dahulu."
+          ],
+          "photo": "what-closes",
+          "caption": "Sebuah gerbang Gyeongbokgung"
+        },
+        {
+          "h": "Upacara lonceng Bosingak",
+          "p": [
+            "Setiap tahun pada malam 31 Desember, upacara membunyikan lonceng pergantian tahun diadakan di Bosingak, Jongno, Seoul. Pemerintah Kota Seoul mengumumkan bahwa tahun ini pun acara diadakan di Bosingak pada 31 Desember, dan menerima rekomendasi perwakilan warga yang akan ikut membunyikan lonceng sampai 30 November.",
+            "Jam acara tahun ini belum diumumkan. Tahun lalu, lonceng dibunyikan 33 kali tepat tengah malam. Setelah Pemerintah Kota Seoul mengumumkan jadwal lengkapnya, periksa juga pemberitahuan lalu lintas di sekitar Bosingak.",
+            "Kawasan sekitar Bosingak sangat ramai oleh orang yang ingin menyambut tahun baru. Jika Anda ingin menonton dari dekat, datanglah lebih awal, dan tentukan lebih dulu kereta bawah tanah atau bus yang akan Anda naiki untuk pulang."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak pada malam hari"
+        },
+        {
+          "h": "Libur Seollal: 6 sampai 9 Februari 2027",
+          "p": [
+            "Libur besar berikutnya setelah tahun baru adalah Seollal, Tahun Baru Imlek. Pada 2027, Seollal jatuh pada hari Minggu, 7 Februari, dan liburnya empat hari, dari Sabtu 6 Februari sampai Selasa 9 Februari. Karena Seollal bertepatan dengan hari Minggu, tanggal 9 Februari menjadi libur pengganti.",
+            "Saat Seollal banyak orang pulang kampung, sehingga tiket kereta dan bus antarkota cepat habis. Per 29 November, Korail belum mengumumkan jadwal pemesanan tiket kereta Seollal, jadi jika Anda berencana naik kereta di Korea pada masa itu, pantau pengumuman Korail.",
+            "Pada libur Seollal ada pula toko dan restoran yang tutup. Jika Anda bepergian pada masa ini, periksa lebih dulu apakah tempat yang ingin Anda kunjungi buka selama libur."
+          ],
+          "photo": "seollal",
+          "caption": "Peron KTX di Seoul Station"
+        }
+      ],
+      "box": [
+        {
+          "k": "Libur tiga hari",
+          "v": [
+            "Jumat 25 Desember sampai Minggu 27 Desember 2026",
+            "Jumat 1 Januari sampai Minggu 3 Januari 2027"
+          ]
+        },
+        {
+          "k": "Istana",
+          "v": [
+            "Tutup hari Senin: Changdeokgung, Deoksugung, Changgyeonggung · Tutup hari Selasa: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung pada musim dingin 09.00–17.00 (masuk terakhir pukul 16.00)"
+          ]
+        },
+        {
+          "k": "Lonceng pergantian tahun",
+          "v": [
+            "31 Desember di Bosingak, jam tahun ini belum diumumkan (tahun lalu: 33 kali tepat tengah malam)"
+          ]
+        },
+        {
+          "k": "Libur Seollal",
+          "v": [
+            "Sabtu 6 Februari sampai Selasa 9 Februari 2027, hari Seollal jatuh pada Minggu 7 Februari"
+          ]
+        },
+        {
+          "k": "Di Trabbit",
+          "v": [
+            "Jika Anda memasukkan tanggal perjalanan di “Kapan Anda berangkat?”, hari libur nasional pada periode itu akan ditandai di kalender. Untuk bepergian saat libur, periksa rute dan kereta terakhir di “Peta Jalur Kereta Bawah Tanah”. Keduanya gratis."
+          ]
+        }
+      ],
+      "outro": "Cukup ketahui dua kali libur tiga hari dan tanggal Seollal, maka merencanakan perjalanan akhir tahun ke Korea akan jauh lebih mudah.",
+      "sources": [
+        "Badan Penerbangan dan Antariksa Korea (Korea AeroSpace Administration), siaran pers kalender 2027 (29 Juni 2026, diperiksa 29 November 2026)",
+        "Institut Riset Astronomi dan Antariksa Korea (Korea Astronomy and Space Science Institute), data hari khusus 2026 dan 2027 (diperiksa 29 November 2026)",
+        "Pusat Istana dan Makam Kerajaan, Dinas Warisan Nasional Korea (Royal Palaces and Tombs Center, Korea Heritage Service), informasi kunjungan (diperiksa 29 November 2026)",
+        "National Museum of Korea, informasi kunjungan (diperiksa 29 November 2026)",
+        "Media Hub Pemerintah Kota Seoul, pengumuman rekomendasi perwakilan warga untuk lonceng pergantian tahun (3 November 2026, diperiksa 29 November 2026)"
+      ],
+      "credit": "Foto: Organisasi Pariwisata Korea · Organisasi Pariwisata Seoul (KOGL Tipe 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "pt_br": {
+      "title": "Fim de ano na Coreia: dois feriadões de três dias",
+      "summary": "O Natal e o Ano-Novo caem os dois numa sexta-feira. O que fecha e o que abre, a cerimônia do sino em Bosingak e as datas do Seollal de 2027.",
+      "hero_caption": "Uma decoração de luzes em forma de coração sobre uma rua no fim do ano",
+      "lead": [
+        "Se você vai à Coreia nas festas de fim de ano, comece olhando o calendário. O Natal, em 25 de dezembro, e o Ano-Novo, em 1º de janeiro de 2027, caem os dois numa sexta-feira, o que forma dois feriadões de três dias, de sexta a domingo.",
+        "Nos feriadões, as estradas, os trens e os pontos turísticos conhecidos ficam mais cheios do que o normal. Aqui você vê, em ordem, o que fecha e o que abre, como é a cerimônia de Ano-Novo em Bosingak e quando cai o próximo grande feriado, o Seollal."
+      ],
+      "sections": [
+        {
+          "h": "Dois feriadões de sexta a domingo",
+          "p": [
+            "Na Coreia, 25 de dezembro (Natal) e 1º de janeiro são feriados nacionais. Neste ano os dois caem numa sexta-feira, então de 25 a 27 de dezembro e de 1º a 3 de janeiro há dois fins de semana de três dias de folga. O calendário oficial de 2027, divulgado pela Korea AeroSpace Administration, também registra de 1º a 3 de janeiro como período de feriado.",
+            "Muitos coreanos também viajam nesse período. Rodovias, trens e aeroportos podem ficar mais cheios que num fim de semana comum, então, se você for mudar de cidade durante as festas, é mais tranquilo reservar com antecedência.",
+            "Em Seul, os lugares com clima de fim de ano também ficam lotados. Deixe os pontos mais cheios para o início da manhã ou para dias úteis e, durante as festas, planeje o roteiro principalmente perto da sua hospedagem."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak, em Jongno"
+        },
+        {
+          "h": "Bancos fecham, palácios abrem",
+          "p": [
+            "Agências bancárias e repartições públicas costumam fechar nos feriados. Se precisar trocar dinheiro ou resolver algo no banco, faça isso num dia útil antes de o feriadão começar.",
+            "Os palácios têm um dia próprio de folga. Segundo o Royal Palaces and Tombs Center, Changdeokgung, Deoksugung e Changgyeonggung fecham às segundas-feiras, e Gyeongbokgung e Jongmyo, às terças-feiras. Quando o dia de folga cai num feriado, eles abrem nesse dia e fecham no dia útil seguinte. Como 25 de dezembro e 1º de janeiro são sextas-feiras e não coincidem com os dias de folga, os palácios abrem normalmente.",
+            "No inverno eles fecham cedo, então guarde isso também. De novembro a fevereiro, Gyeongbokgung abre das 9h às 17h, com última entrada às 16h. Deoksugung e Changgyeonggung ficam abertos até as 21h. O National Museum of Korea fechou em 1º de janeiro todos os anos, por isso confira o site do museu antes de planejar a visita."
+          ],
+          "photo": "what-closes",
+          "caption": "Um portão de Gyeongbokgung"
+        },
+        {
+          "h": "A cerimônia do sino em Bosingak",
+          "p": [
+            "Todos os anos, na noite de 31 de dezembro, Seul realiza a cerimônia do sino de fim de ano em Bosingak, em Jongno. A Prefeitura de Seul anunciou que também neste ano a cerimônia será em 31 de dezembro, em Bosingak, e recebe até 30 de novembro indicações de cidadãos representantes que tocarão o sino juntos.",
+            "O horário da cerimônia deste ano ainda não foi anunciado. No ano passado, o sino foi tocado 33 vezes à meia-noite. Quando a Prefeitura de Seul divulgar a programação detalhada, confira também os avisos de transporte no entorno de Bosingak.",
+            "A região de Bosingak fica muito lotada de gente querendo receber o novo ano. Se quiser ver de perto, chegue cedo e decida antes qual metrô ou ônibus vai pegar na volta."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak à noite"
+        },
+        {
+          "h": "Seollal: de 6 a 9 de fevereiro de 2027",
+          "p": [
+            "Depois do Ano-Novo, o próximo grande feriado é o Ano-Novo Lunar, o Seollal. Em 2027, o Seollal cai no domingo, 7 de fevereiro, e o feriado dura quatro dias, de sábado, 6, a terça-feira, 9 de fevereiro. Como o Seollal coincide com um domingo, o dia 9 de fevereiro vira feriado substituto.",
+            "No Seollal, muita gente volta à cidade natal, e as passagens de trem e de ônibus rodoviário esgotam rápido. Em 29 de novembro, a Korail ainda não tinha anunciado o cronograma de venda das passagens do Seollal. Se você pretende andar de trem na Coreia nessa época, acompanhe os avisos da Korail.",
+            "Durante o Seollal, algumas lojas e restaurantes também fecham. Se for viajar nesse período, confirme antes se os lugares que quer visitar funcionam durante o feriado."
+          ],
+          "photo": "seollal",
+          "caption": "Uma plataforma do KTX na Estação de Seul (Seoul Station)"
+        }
+      ],
+      "box": [
+        {
+          "k": "Feriadões de três dias",
+          "v": [
+            "De sexta, 25, a domingo, 27 de dezembro de 2026",
+            "De sexta, 1º, a domingo, 3 de janeiro de 2027"
+          ]
+        },
+        {
+          "k": "Palácios",
+          "v": [
+            "Fecham às segundas: Changdeokgung, Deoksugung, Changgyeonggung · Fecham às terças: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung no inverno: 9h–17h (última entrada às 16h)"
+          ]
+        },
+        {
+          "k": "Cerimônia do sino",
+          "v": [
+            "31 de dezembro em Bosingak, horário deste ano ainda não anunciado (no ano passado, 33 badaladas à meia-noite)"
+          ]
+        },
+        {
+          "k": "Seollal",
+          "v": [
+            "De sábado, 6, a terça-feira, 9 de fevereiro de 2027, com o Seollal em si no domingo, 7 de fevereiro"
+          ]
+        },
+        {
+          "k": "No Trabbit",
+          "v": [
+            "Se você colocar as datas da viagem em «Quando você vai?», os feriados do período aparecem marcados no calendário. Para se deslocar nos feriadões, confira trajetos e últimos trens no «Mapa do metrô». Os dois são gratuitos."
+          ]
+        }
+      ],
+      "outro": "Se você souber dos dois feriadões e das datas do Seollal, planejar uma viagem à Coreia no fim de ano fica bem mais fácil.",
+      "sources": [
+        "Korea AeroSpace Administration, comunicado sobre o calendário de 2027 (29 de junho de 2026, consultado em 29 de novembro de 2026)",
+        "Korea Astronomy and Space Science Institute, dados de feriados de 2026 e 2027 (consultado em 29 de novembro de 2026)",
+        "Royal Palaces and Tombs Center, Korea Heritage Service, informações para visitantes (consultado em 29 de novembro de 2026)",
+        "National Museum of Korea, informações para visitantes (consultado em 29 de novembro de 2026)",
+        "Seoul Metropolitan Government, Media Hub, aviso de indicação de cidadãos representantes para a cerimônia do sino de fim de ano (3 de novembro de 2026, consultado em 29 de novembro de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Seoul Tourism Organization (KOGL Type 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "ru": {
+      "title": "Конец года в Корее: два трёхдневных уикенда",
+      "summary": "Рождество и Новый год приходятся на пятницу. Что закрыто, а что открыто, церемония колокола в Босингак и даты праздника Сольналь в 2027 году.",
+      "hero_caption": "Светящееся сердце над улицей в конце года",
+      "lead": [
+        "Если вы приедете в Корею на новогодние праздники, сначала взгляните на календарь. Рождество, 25 декабря, и Новый год, 1 января 2027 года, приходятся на пятницу, поэтому получается два трёхдневных уикенда подряд с пятницы по воскресенье.",
+        "В праздники дороги, поезда и известные достопримечательности заполнены сильнее обычного. Ниже по порядку: что закрыто и что открыто, как пройдёт встреча Нового года в Босингак и когда следующий большой праздник, Сольналь."
+      ],
+      "sections": [
+        {
+          "h": "Два уикенда с пятницы по воскресенье",
+          "p": [
+            "В Корее 25 декабря (Рождество) и 1 января — официальные выходные. В этом году оба дня выпадают на пятницу, так что 25–27 декабря и 1–3 января получаются трёхдневными выходными. В официальном календаре на 2027 год, который объявило Космическое агентство Кореи (Korea AeroSpace Administration), 1–3 января тоже указаны как праздничные дни.",
+            "Корейцы в эти дни тоже много путешествуют. Скоростные трассы, поезда и аэропорты могут быть загружены сильнее, чем в обычные выходные, поэтому если вы поедете в другой город в праздники, спокойнее купить билеты заранее.",
+            "В самом Сеуле люди собираются и в местах с новогодней атмосферой. Многолюдные места лучше посещать рано утром или в будни, а на праздники планируйте дела поближе к тому месту, где вы остановились."
+          ],
+          "photo": "dates",
+          "caption": "Босингак в районе Чонно"
+        },
+        {
+          "h": "Банки закрыты, дворцы открыты",
+          "p": [
+            "Банки и государственные учреждения в праздничные дни, как правило, закрыты. Если вам нужно обменять деньги или решить вопросы в банке, сделайте это в будний день до начала праздников.",
+            "У дворцов свои выходные дни. По информации Центра королевских дворцов и гробниц (Royal Palaces and Tombs Center) при Службе национального наследия Кореи, Чхандоккун (Changdeokgung), Токсугун (Deoksugung) и Чхангёнгун (Changgyeonggung) закрыты по понедельникам, а Кёнбоккун (Gyeongbokgung) и Чонмё (Jongmyo) — по вторникам. Если выходной дворца совпадает с государственным праздником, дворец открыт, а выходным становится следующий будний день. 25 декабря и 1 января — пятницы, они не совпадают с выходными днями дворцов, поэтому дворцы работают как обычно.",
+            "Зимой закрываются рано, имейте это в виду. Кёнбоккун с ноября по февраль открыт с 9:00 до 17:00, вход закрывается в 16:00. Токсугун и Чхангёнгун открыты до 21:00. Национальный музей Кореи (National Museum of Korea) в прошлые годы был закрыт 1 января, поэтому расписание музея заранее проверьте на сайте."
+          ],
+          "photo": "what-closes",
+          "caption": "Ворота Кёнбоккун"
+        },
+        {
+          "h": "Церемония колокола в Босингак",
+          "p": [
+            "Каждый год в ночь на 31 декабря в Босингак в районе Чонно проходит церемония удара в колокол. Власти Сеула сообщили, что и в этом году церемония пройдёт 31 декабря в Босингак, и до 30 ноября принимают рекомендации кандидатов из горожан, которые вместе ударят в колокол.",
+            "Время церемонии в этом году ещё не объявлено. В прошлом году в колокол ударили 33 раза в полночь. Когда Сеул опубликует подробную программу, проверьте и сообщения о транспорте вокруг Босингак.",
+            "Район Босингак очень многолюден: все хотят встретить Новый год. Если хотите посмотреть вблизи, приезжайте пораньше и заранее решите, на каком метро или автобусе поедете обратно."
+          ],
+          "photo": "bell",
+          "caption": "Босингак ночью"
+        },
+        {
+          "h": "Праздник Сольналь: с 6 по 9 февраля 2027 года",
+          "p": [
+            "Следующий большой праздник после Нового года — Сольналь, Новый год по лунному календарю. В 2027 году Сольналь приходится на воскресенье, 7 февраля, а выходные длятся четыре дня: с субботы, 6 февраля, по вторник, 9 февраля. Поскольку Сольналь выпадает на воскресенье, 9 февраля становится дополнительным выходным днём.",
+            "На Сольналь многие едут домой, и билеты на поезда и междугородние автобусы раскупают быстро. По состоянию на 29 ноября Korail ещё не объявила график продажи билетов на Сольналь, поэтому если вы планируете ехать на поезде по Корее в это время, следите за объявлениями Korail.",
+            "В праздники Сольналь часть магазинов и ресторанов закрыта. Если вы путешествуете в эти дни, заранее проверьте, работают ли места, которые хотите посетить."
+          ],
+          "photo": "seollal",
+          "caption": "Платформа KTX на вокзале Сеул (Seoul Station)"
+        }
+      ],
+      "box": [
+        {
+          "k": "Трёхдневные выходные",
+          "v": [
+            "25 декабря (пт) – 27 декабря (вс) 2026 года",
+            "1 января (пт) – 3 января (вс) 2027 года"
+          ]
+        },
+        {
+          "k": "Дворцы",
+          "v": [
+            "Закрыты по понедельникам: Чхандоккун, Токсугун, Чхангёнгун · Закрыты по вторникам: Кёнбоккун, Чонмё",
+            "Кёнбоккун зимой 09:00–17:00 (вход до 16:00)"
+          ]
+        },
+        {
+          "k": "Колокол в канун Нового года",
+          "v": [
+            "31 декабря в Босингак, время в этом году пока не объявлено (в прошлом году: 33 удара в полночь)"
+          ]
+        },
+        {
+          "k": "Праздник Сольналь",
+          "v": [
+            "6 февраля (сб) – 9 февраля (вт) 2027 года, сам Сольналь — 7 февраля (вс)"
+          ]
+        },
+        {
+          "k": "В Trabbit",
+          "v": [
+            "Если указать даты поездки в разделе «Когда вы едете?», государственные праздники этого периода отметятся в календаре. Для поездок в праздники проверьте маршрут и последние поезда по «Схеме метро». Оба раздела бесплатны."
+          ]
+        }
+      ],
+      "outro": "Достаточно знать про два трёхдневных уикенда и даты Сольналь, и планировать новогоднюю поездку в Корею станет намного проще.",
+      "sources": [
+        "Космическое агентство Кореи (Korea AeroSpace Administration), пресс-релиз о календаре на 2027 год (29 июня 2026 года, проверено 29 ноября 2026 года)",
+        "Корейский институт астрономии и космической науки (Korea Astronomy and Space Science Institute), данные об особых днях 2026 и 2027 годов (проверено 29 ноября 2026 года)",
+        "Центр королевских дворцов и гробниц, Служба национального наследия Кореи (Royal Palaces and Tombs Center, Korea Heritage Service), информация для посетителей (проверено 29 ноября 2026 года)",
+        "Национальный музей Кореи (National Museum of Korea), информация для посетителей (проверено 29 ноября 2026 года)",
+        "Медиахаб мэрии Сеула, объявление о рекомендации горожан для церемонии колокола в канун Нового года (3 ноября 2026 года, проверено 29 ноября 2026 года)"
+      ],
+      "credit": "Фото: Корейская туристическая организация · Сеульская туристическая организация (KOGL, тип 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "th": {
+      "title": "ปลายปีในเกาหลี วันหยุดยาว 3 วันถึงสองครั้ง",
+      "summary": "วันคริสต์มาสและวันขึ้นปีใหม่ตรงกับวันศุกร์ทั้งคู่ สรุปที่ปิดและที่เปิด พิธีตีระฆัง Bosingak และวันหยุดซอลลัลปี 2027",
+      "hero_caption": "ไฟประดับรูปหัวใจส่องสว่างริมถนนช่วงปลายปี",
+      "lead": [
+        "หากคุณมาเที่ยวเกาหลีช่วงปลายปีนี้ ลองดูปฏิทินก่อน วันคริสต์มาส 25 ธันวาคม และวันขึ้นปีใหม่ 1 มกราคม 2027 ตรงกับวันศุกร์ทั้งคู่ จึงมีวันหยุดยาว 3 วันตั้งแต่วันศุกร์ถึงวันอาทิตย์ถึงสองครั้ง",
+        "ช่วงวันหยุด ถนน รถไฟ และสถานที่ท่องเที่ยวชื่อดังจะคับคั่งกว่าปกติ ต่อไปนี้คือสรุปตามลำดับว่าที่ไหนปิด ที่ไหนเปิด งานต้อนรับปีใหม่ที่ Bosingak เป็นอย่างไร และวันหยุดใหญ่ถัดไปอย่างซอลลัลคือเมื่อไหร่"
+      ],
+      "sections": [
+        {
+          "h": "วันหยุดยาว 3 วัน ศุกร์ ถึง อาทิตย์ สองครั้ง",
+          "p": [
+            "ในเกาหลี วันที่ 25 ธันวาคม (วันคริสต์มาส) และวันที่ 1 มกราคมเป็นวันหยุดราชการ ปีนี้ตรงกับวันศุกร์ทั้งคู่ จึงหยุดยาว 3 วันในวันที่ 25 ถึง 27 ธันวาคม และ 1 ถึง 3 มกราคม ในปฏิทินทางการปี 2027 ที่สำนักงานการบินและอวกาศเกาหลี (Korea AeroSpace Administration) ประกาศ ก็ระบุว่าวันที่ 1 ถึง 3 มกราคมเป็นวันหยุดต่อเนื่องเช่นกัน",
+            "คนเกาหลีก็เดินทางท่องเที่ยวกันมากในช่วงนี้ ทางด่วน รถไฟ และสนามบินอาจแน่นกว่าสุดสัปดาห์ปกติ ดังนั้นหากจะย้ายไปอีกเมืองในช่วงวันหยุด การจองตั๋วไว้ล่วงหน้าจะสบายใจกว่า",
+            "ในโซลเอง สถานที่ที่มีบรรยากาศปลายปีก็มีคนแน่น ควรย้ายที่ที่คนมากไปเที่ยวช่วงเช้าหรือวันธรรมดา และช่วงวันหยุดควรจัดแผนใกล้ที่พักเป็นหลัก"
+          ],
+          "photo": "dates",
+          "caption": "Bosingak ในย่านจงโน (Jongno)"
+        },
+        {
+          "h": "ธนาคารปิด พระราชวังเปิด",
+          "p": [
+            "เคาน์เตอร์ธนาคารและหน่วยงานราชการโดยทั่วไปปิดในวันหยุดราชการ หากต้องแลกเงินหรือทำธุระที่ธนาคาร ให้ทำเสร็จในวันธรรมดาก่อนวันหยุดจะเริ่ม",
+            "พระราชวังมีวันหยุดประจำของตัวเอง ตามข้อมูลของศูนย์พระราชวังและสุสานหลวง (Royal Palaces and Tombs Center) สำนักงานมรดกแห่งชาติเกาหลี พระราชวังชังด็อกกุง (Changdeokgung) ท็อกซูกุง (Deoksugung) และชังกยองกุง (Changgyeonggung) ปิดวันจันทร์ ส่วนพระราชวังคย็องบกกุง (Gyeongbokgung) และศาลบรรพกษัตริย์จงมโย (Jongmyo) ปิดวันอังคาร หากวันปิดตรงกับวันหยุดราชการ จะเปิดทำการ และไปปิดในวันธรรมดาถัดไปแทน วันที่ 25 ธันวาคมและ 1 มกราคมเป็นวันศุกร์ จึงไม่ตรงกับวันปิด พระราชวังเปิดตามปกติ",
+            "ฤดูหนาวปิดเร็ว โปรดจำไว้ด้วย คย็องบกกุงเปิดตั้งแต่ 09:00 ถึง 17:00 น. ตั้งแต่เดือนพฤศจิกายนถึงกุมภาพันธ์ และปิดรับผู้เข้าชมเวลา 16:00 น. ท็อกซูกุงและชังกยองกุงเปิดถึง 21:00 น. พิพิธภัณฑ์แห่งชาติเกาหลี (National Museum of Korea) ปิดในวันที่ 1 มกราคมของทุกปีที่ผ่านมา จึงควรตรวจสอบตารางของพิพิธภัณฑ์ที่เว็บไซต์ล่วงหน้า"
+          ],
+          "photo": "what-closes",
+          "caption": "ประตูของคย็องบกกุง"
+        },
+        {
+          "h": "พิธีตีระฆังที่ Bosingak",
+          "p": [
+            "ทุกปีในคืนวันที่ 31 ธันวาคม จะมีพิธีตีระฆังส่งท้ายปีที่ Bosingak ย่านจงโน กรุงโซลประกาศว่าปีนี้ก็จัดงานที่ Bosingak ในวันที่ 31 ธันวาคม และรับการเสนอชื่อตัวแทนประชาชนที่จะร่วมตีระฆังถึงวันที่ 30 พฤศจิกายน",
+            "ยังไม่ประกาศเวลาของงานในปีนี้ ปีที่แล้วตีระฆัง 33 ครั้งตอนเที่ยงคืน เมื่อกรุงโซลประกาศกำหนดการโดยละเอียด ให้ตรวจสอบประกาศการเดินทางรอบ Bosingak ด้วย",
+            "บริเวณ Bosingak แน่นมากเพราะผู้คนมารอต้อนรับปีใหม่ หากอยากชมใกล้ ๆ ควรไปถึงแต่เนิ่น ๆ และวางแผนไว้ก่อนว่าขากลับจะนั่งรถไฟใต้ดินหรือรถเมล์สายใด"
+          ],
+          "photo": "bell",
+          "caption": "Bosingak ยามค่ำคืน"
+        },
+        {
+          "h": "วันหยุดซอลลัล ตั้งแต่ 6 ถึง 9 กุมภาพันธ์ 2027",
+          "p": [
+            "วันหยุดใหญ่ถัดจากปีใหม่คือซอลลัล หรือตรุษจีนตามปฏิทินจันทรคติ ปี 2027 วันซอลลัลตรงกับวันอาทิตย์ที่ 7 กุมภาพันธ์ และหยุด 4 วัน ตั้งแต่วันเสาร์ที่ 6 ถึงวันอังคารที่ 9 กุมภาพันธ์ เพราะซอลลัลตรงกับวันอาทิตย์ จึงมีวันหยุดชดเชยในวันที่ 9 กุมภาพันธ์",
+            "ช่วงซอลลัลมีคนกลับบ้านเกิดมาก ตั๋วรถไฟและรถบัสทางไกลจึงหมดเร็ว ณ วันที่ 29 พฤศจิกายน Korail ยังไม่ประกาศกำหนดการจองตั๋วรถไฟช่วงซอลลัล หากคุณวางแผนจะนั่งรถไฟในเกาหลีช่วงนั้น ให้ติดตามประกาศของ Korail",
+            "ช่วงวันหยุดซอลลัลมีร้านค้าและร้านอาหารที่ปิดด้วย หากเดินทางในช่วงนี้ ควรตรวจสอบล่วงหน้าว่าสถานที่ที่อยากไปเปิดทำการในวันหยุดหรือไม่"
+          ],
+          "photo": "seollal",
+          "caption": "ชานชาลา KTX ที่สถานี Seoul Station"
+        }
+      ],
+      "box": [
+        {
+          "k": "วันหยุดยาว 3 วัน",
+          "v": [
+            "ศุกร์ที่ 25 ธันวาคม ถึง อาทิตย์ที่ 27 ธันวาคม 2026",
+            "ศุกร์ที่ 1 มกราคม ถึง อาทิตย์ที่ 3 มกราคม 2027"
+          ]
+        },
+        {
+          "k": "พระราชวัง",
+          "v": [
+            "ปิดวันจันทร์: ชังด็อกกุง ท็อกซูกุง ชังกยองกุง · ปิดวันอังคาร: คย็องบกกุง จงมโย",
+            "คย็องบกกุงช่วงฤดูหนาว 09:00–17:00 น. (รับเข้าชมถึง 16:00 น.)"
+          ]
+        },
+        {
+          "k": "พิธีตีระฆังส่งท้ายปี",
+          "v": [
+            "31 ธันวาคม ที่ Bosingak ปีนี้ยังไม่ประกาศเวลา (ปีที่แล้วตี 33 ครั้งตอนเที่ยงคืน)"
+          ]
+        },
+        {
+          "k": "วันหยุดซอลลัล",
+          "v": [
+            "เสาร์ที่ 6 ถึง อังคารที่ 9 กุมภาพันธ์ 2027 วันซอลลัลตรงกับอาทิตย์ที่ 7 กุมภาพันธ์"
+          ]
+        },
+        {
+          "k": "ใน Trabbit",
+          "v": [
+            "หากใส่วันเดินทางใน “คุณจะไปเมื่อไหร่?” วันหยุดราชการในช่วงนั้นจะแสดงบนปฏิทิน ส่วนการเดินทางช่วงวันหยุด ให้ตรวจเส้นทางและขบวนสุดท้ายใน “แผนที่รถไฟฟ้าใต้ดิน” ใช้ฟรีทั้งสองอย่าง"
+          ]
+        }
+      ],
+      "outro": "รู้แค่วันหยุดยาว 3 วันสองครั้งกับวันซอลลัล การวางแผนเที่ยวเกาหลีช่วงปลายปีก็ง่ายขึ้นมาก",
+      "sources": [
+        "สำนักงานการบินและอวกาศเกาหลี (Korea AeroSpace Administration) เอกสารเผยแพร่ปฏิทินปี 2027 (29 มิถุนายน 2026 ตรวจสอบเมื่อ 29 พฤศจิกายน 2026)",
+        "สถาบันวิจัยดาราศาสตร์และอวกาศเกาหลี (Korea Astronomy and Space Science Institute) ข้อมูลวันสำคัญปี 2026 และ 2027 (ตรวจสอบเมื่อ 29 พฤศจิกายน 2026)",
+        "ศูนย์พระราชวังและสุสานหลวง สำนักงานมรดกแห่งชาติเกาหลี (Royal Palaces and Tombs Center, Korea Heritage Service) ข้อมูลการเข้าชม (ตรวจสอบเมื่อ 29 พฤศจิกายน 2026)",
+        "พิพิธภัณฑ์แห่งชาติเกาหลี (National Museum of Korea) ข้อมูลการเข้าชม (ตรวจสอบเมื่อ 29 พฤศจิกายน 2026)",
+        "ศูนย์สื่อกรุงโซล ประกาศรับการเสนอชื่อตัวแทนประชาชนสำหรับพิธีตีระฆังส่งท้ายปี (3 พฤศจิกายน 2026 ตรวจสอบเมื่อ 29 พฤศจิกายน 2026)"
+      ],
+      "credit": "ภาพ: องค์การการท่องเที่ยวเกาหลี · องค์การการท่องเที่ยวกรุงโซล (KOGL ประเภทที่ 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "vi": {
+      "title": "Cuối năm ở Hàn Quốc: hai kỳ nghỉ cuối tuần ba ngày",
+      "summary": "Giáng sinh và Tết Dương lịch đều rơi vào thứ Sáu. Tổng hợp nơi đóng cửa và nơi mở cửa, lễ đánh chuông Bosingak, cùng ngày nghỉ Seollal năm 2027.",
+      "hero_caption": "Đèn trang trí hình trái tim thắp sáng con phố cuối năm",
+      "lead": [
+        "Nếu bạn đến Hàn Quốc dịp cuối năm nay, hãy xem lịch trước. Giáng sinh ngày 25 tháng 12 và Tết Dương lịch ngày 1 tháng 1 năm 2027 đều rơi vào thứ Sáu, nên có hai kỳ nghỉ ba ngày liên tiếp từ thứ Sáu đến Chủ nhật.",
+        "Trong kỳ nghỉ, đường xá, tàu hỏa và các điểm tham quan nổi tiếng đông hơn bình thường. Dưới đây lần lượt là nơi đóng cửa và nơi mở cửa, lễ đón năm mới ở Bosingak diễn ra thế nào, và kỳ nghỉ lớn tiếp theo là Seollal vào khi nào."
+      ],
+      "sections": [
+        {
+          "h": "Hai kỳ nghỉ ba ngày từ thứ Sáu đến Chủ nhật",
+          "p": [
+            "Ở Hàn Quốc, ngày 25 tháng 12 (Giáng sinh) và ngày 1 tháng 1 là ngày nghỉ lễ. Năm nay cả hai đều rơi vào thứ Sáu, nên từ ngày 25 đến 27 tháng 12 và từ ngày 1 đến 3 tháng 1 trở thành các kỳ nghỉ cuối tuần ba ngày. Lịch chính thức năm 2027 do Cơ quan Hàng không Vũ trụ Hàn Quốc (Korea AeroSpace Administration) công bố cũng ghi ngày 1 đến 3 tháng 1 là kỳ nghỉ liên tục.",
+            "Người Hàn Quốc cũng đi du lịch nhiều trong khoảng thời gian này. Đường cao tốc, tàu hỏa và sân bay có thể đông hơn cuối tuần thường, nên nếu bạn di chuyển sang thành phố khác trong kỳ nghỉ, đặt vé sớm sẽ yên tâm hơn.",
+            "Ngay trong Seoul, những nơi mang không khí cuối năm cũng đông người. Hãy dời những nơi đông đúc sang giờ sớm hoặc ngày thường, và trong kỳ nghỉ nên xếp lịch trình quanh khu vực gần chỗ ở."
+          ],
+          "photo": "dates",
+          "caption": "Bosingak ở Jongno"
+        },
+        {
+          "h": "Ngân hàng nghỉ, cung điện vẫn mở cửa",
+          "p": [
+            "Quầy ngân hàng và cơ quan nhà nước nhìn chung nghỉ vào ngày lễ. Nếu cần đổi tiền hoặc làm việc ở ngân hàng, hãy làm xong vào ngày thường trước khi kỳ nghỉ bắt đầu.",
+            "Các cung điện có ngày nghỉ riêng. Theo hướng dẫn của Trung tâm Cung điện và Lăng tẩm Hoàng gia (Royal Palaces and Tombs Center) thuộc Cục Di sản Quốc gia Hàn Quốc, Changdeokgung, Deoksugung và Changgyeonggung nghỉ thứ Hai, còn Gyeongbokgung và Jongmyo nghỉ thứ Ba. Nếu ngày nghỉ trùng với ngày lễ, cung điện sẽ mở cửa và nghỉ vào ngày thường kế tiếp. Ngày 25 tháng 12 và ngày 1 tháng 1 là thứ Sáu nên không trùng với ngày nghỉ, cung điện mở cửa như bình thường.",
+            "Mùa đông đóng cửa sớm nên bạn cũng cần nhớ điều này. Gyeongbokgung mở cửa từ 9 giờ sáng đến 5 giờ chiều trong các tháng từ tháng 11 đến tháng 2, và ngừng cho vào lúc 4 giờ chiều. Deoksugung và Changgyeonggung mở cửa đến 9 giờ tối. National Museum of Korea những năm trước đều nghỉ vào ngày 1 tháng 1, nên hãy kiểm tra lịch của bảo tàng trên trang web từ trước."
+          ],
+          "photo": "what-closes",
+          "caption": "Một cổng của Gyeongbokgung"
+        },
+        {
+          "h": "Lễ đánh chuông Bosingak",
+          "p": [
+            "Hằng năm vào đêm 31 tháng 12, lễ đánh chuông giao thừa được tổ chức tại Bosingak ở Jongno. Chính quyền Seoul thông báo năm nay cũng tổ chức sự kiện tại Bosingak vào ngày 31 tháng 12, và đang nhận đề cử đại diện người dân cùng đánh chuông đến hết ngày 30 tháng 11.",
+            "Giờ tổ chức năm nay vẫn chưa được công bố. Năm ngoái, chuông được đánh 33 tiếng vào đúng nửa đêm. Khi Seoul công bố lịch trình chi tiết, hãy kiểm tra cả thông báo giao thông quanh Bosingak.",
+            "Khu vực quanh Bosingak rất đông người chờ đón năm mới. Nếu muốn xem gần, hãy đến sớm và chọn trước chuyến tàu điện ngầm hoặc xe buýt sẽ đi về."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak về đêm"
+        },
+        {
+          "h": "Kỳ nghỉ Seollal: từ 6 đến 9 tháng 2 năm 2027",
+          "p": [
+            "Kỳ nghỉ lớn tiếp theo sau năm mới là Seollal, Tết Âm lịch. Năm 2027, Seollal rơi vào Chủ nhật ngày 7 tháng 2, và kỳ nghỉ kéo dài bốn ngày, từ thứ Bảy ngày 6 đến thứ Ba ngày 9 tháng 2. Vì Seollal trùng với Chủ nhật nên ngày 9 tháng 2 trở thành ngày nghỉ bù.",
+            "Dịp Seollal nhiều người về quê nên vé tàu và xe buýt đường dài bán hết rất nhanh. Tính đến ngày 29 tháng 11, Korail vẫn chưa công bố lịch mở bán vé tàu dịp Seollal, nên nếu bạn định đi tàu ở Hàn Quốc vào khoảng thời gian đó, hãy theo dõi thông báo của Korail.",
+            "Trong kỳ nghỉ Seollal cũng có cửa hàng và nhà hàng đóng cửa. Nếu đi du lịch dịp này, hãy kiểm tra trước xem nơi bạn muốn đến có mở cửa trong kỳ nghỉ không."
+          ],
+          "photo": "seollal",
+          "caption": "Sân ga KTX ở Seoul Station"
+        }
+      ],
+      "box": [
+        {
+          "k": "Kỳ nghỉ ba ngày",
+          "v": [
+            "Thứ Sáu 25 – Chủ nhật 27 tháng 12 năm 2026",
+            "Thứ Sáu 1 – Chủ nhật 3 tháng 1 năm 2027"
+          ]
+        },
+        {
+          "k": "Cung điện",
+          "v": [
+            "Nghỉ thứ Hai: Changdeokgung, Deoksugung, Changgyeonggung · Nghỉ thứ Ba: Gyeongbokgung, Jongmyo",
+            "Gyeongbokgung mùa đông 09:00–17:00 (cho vào đến 16:00)"
+          ]
+        },
+        {
+          "k": "Chuông giao thừa",
+          "v": [
+            "Ngày 31 tháng 12 tại Bosingak, năm nay chưa công bố giờ (năm ngoái: 33 tiếng chuông vào nửa đêm)"
+          ]
+        },
+        {
+          "k": "Kỳ nghỉ Seollal",
+          "v": [
+            "Thứ Bảy 6 – Thứ Ba 9 tháng 2 năm 2027, ngày Seollal là Chủ nhật 7 tháng 2"
+          ]
+        },
+        {
+          "k": "Trong Trabbit",
+          "v": [
+            "Nếu nhập ngày đi du lịch vào “Bạn đi khi nào?”, các ngày nghỉ lễ trong khoảng đó sẽ hiện trên lịch. Khi di chuyển trong kỳ nghỉ, hãy kiểm tra đường đi và chuyến tàu cuối ở “Sơ đồ tàu điện ngầm”. Cả hai đều miễn phí."
+          ]
+        }
+      ],
+      "outro": "Chỉ cần biết hai kỳ nghỉ ba ngày và ngày Seollal, việc lên kế hoạch du lịch Hàn Quốc dịp cuối năm sẽ dễ hơn nhiều.",
+      "sources": [
+        "Cơ quan Hàng không Vũ trụ Hàn Quốc (Korea AeroSpace Administration), thông cáo báo chí về lịch năm 2027 (29 tháng 6 năm 2026, kiểm tra ngày 29 tháng 11 năm 2026)",
+        "Viện Nghiên cứu Thiên văn và Vũ trụ Hàn Quốc (Korea Astronomy and Space Science Institute), dữ liệu các ngày đặc biệt năm 2026 và 2027 (kiểm tra ngày 29 tháng 11 năm 2026)",
+        "Trung tâm Cung điện và Lăng tẩm Hoàng gia, Cục Di sản Quốc gia Hàn Quốc (Royal Palaces and Tombs Center, Korea Heritage Service), hướng dẫn tham quan (kiểm tra ngày 29 tháng 11 năm 2026)",
+        "National Museum of Korea, hướng dẫn tham quan (kiểm tra ngày 29 tháng 11 năm 2026)",
+        "Trung tâm truyền thông Chính quyền Seoul, thông báo đề cử đại diện người dân cho lễ đánh chuông giao thừa (3 tháng 11 năm 2026, kiểm tra ngày 29 tháng 11 năm 2026)"
+      ],
+      "credit": "Ảnh: Tổng cục Du lịch Hàn Quốc · Tổ chức Du lịch Seoul (KOGL Loại 1) · Steve46814 (CC BY-SA 3.0)"
+    },
+    "zh_cn": {
+      "title": "年末年初的韩国，有两个三天小长假",
+      "summary": "圣诞节和元旦都是星期五。整理了哪些地方休息、哪些地方开放，普信阁除夕敲钟，以及2027年春节假期的日期。",
+      "hero_caption": "点亮年末街头的爱心装饰",
+      "lead": [
+        "今年年末年初要来韩国的话，先看看日历吧。12月25日圣诞节和2027年1月1日元旦都是星期五，所以会出现两个从周五连休到周日的三天小长假。",
+        "假期里，公路、火车和知名景点会比平时更拥挤。下面依次整理了哪里休息、哪里开放，迎接新年的普信阁活动会怎么办，以及再接下来的大假——春节（韩国称“Seollal”）是什么时候。"
+      ],
+      "sections": [
+        {
+          "h": "周五、周六、周日连休，共有两次",
+          "p": [
+            "在韩国，12月25日圣诞节和1月1日都是法定假日。今年两天都是星期五，所以12月25日到27日，以及1月1日到3日，各有一个三天的休息周末。韩国航空航天厅公布的2027年历书要项中，也把1月1日到3日列为连休。",
+            "韩国人在这段时间也会出门旅行。高速公路、火车和机场可能比平常的周末更拥挤，所以假期里要去别的城市的话，提前订好票会更省心。",
+            "在首尔市内，有年末氛围的地方也会人很多。拥挤的地方可以改在清晨或工作日去，假期里的行程尽量安排在住处附近。"
+          ],
+          "photo": "dates",
+          "caption": "钟路的普信阁"
+        },
+        {
+          "h": "银行休息，宫殿开放",
+          "p": [
+            "银行柜台和政府机关在法定假日大多休息。如果需要换钱或办银行业务，请在假期开始前的工作日办完。",
+            "宫殿有固定的休息日。根据国家遗产厅宫陵遗迹本部的介绍，昌德宫、德寿宫、昌庆宫每周一休息，景福宫和宗庙每周二休息。休息日与法定假日重合时会开放，改为之后的下一个非假日休息。12月25日和1月1日是星期五，与休息日不重合，所以宫殿照常开放。",
+            "冬天闭馆时间比较早，请一并记住。景福宫在11月到2月是上午9点到下午5点开放，下午4点停止入场。德寿宫和昌庆宫开放到晚上9点。韩国国立中央博物馆往年1月1日都休馆，所以博物馆的行程请提前在官网确认。"
+          ],
+          "photo": "what-closes",
+          "caption": "景福宫的大门"
+        },
+        {
+          "h": "普信阁除夕敲钟",
+          "p": [
+            "在首尔，每年12月31日夜里，钟路的普信阁都会举行除夕敲钟活动。首尔市宣布今年也将在12月31日于普信阁举办活动，并在11月30日之前征集一起敲钟的市民代表推荐。",
+            "今年活动的时间还没有公布。去年是在午夜敲了33下钟。等首尔市公布详细日程后，也请一并查看普信阁周边的交通通知。",
+            "普信阁一带会挤满迎接新年的人。想近距离观看的话，请早点到，并事先定好回去要坐的地铁和公交车。"
+          ],
+          "photo": "bell",
+          "caption": "夜晚的普信阁"
+        },
+        {
+          "h": "春节假期是2027年2月6日到9日",
+          "p": [
+            "新年之后的下一个大假是农历春节。2027年春节是2月7日星期日，从2月6日星期六到2月9日星期二放假四天。因为春节与星期日重合，2月9日成为补休日。",
+            "春节回老家的人很多，火车和高速大巴的票很快就会售完。截至11月29日，KORAIL还没有公布春节车票的预售日程，如果那段时间打算在韩国坐火车，请留意KORAIL的公告。",
+            "春节假期里，也有一些商店和餐厅会关门。这段时间来旅行的话，请提前确认想去的地方假期是否营业。"
+          ],
+          "photo": "seollal",
+          "caption": "首尔站的KTX站台"
+        }
+      ],
+      "box": [
+        {
+          "k": "三天小长假",
+          "v": [
+            "2026年12月25日(周五)~27日(周日)",
+            "2027年1月1日(周五)~3日(周日)"
+          ]
+        },
+        {
+          "k": "宫殿",
+          "v": [
+            "周一休息：昌德宫、德寿宫、昌庆宫 · 周二休息：景福宫、宗庙",
+            "景福宫冬季 09:00~17:00（16:00前入场）"
+          ]
+        },
+        {
+          "k": "除夕敲钟",
+          "v": [
+            "12月31日 普信阁，今年的时间尚未公布（去年午夜敲钟33下）"
+          ]
+        },
+        {
+          "k": "春节假期",
+          "v": [
+            "2027年2月6日(周六)~9日(周二)，春节当天为2月7日(周日)"
+          ]
+        },
+        {
+          "k": "在Trabbit里",
+          "v": [
+            "在“你什么时候去？”中输入旅行日期，那段时间的法定假日就会显示在日历上。假期出行请用“地铁线路图”查看路线和末班车。两项功能都是免费的。"
+          ]
+        }
+      ],
+      "outro": "只要知道这两个三天小长假和春节的日期，年末年初的韩国旅行计划就会轻松很多。",
+      "sources": [
+        "韩国航空航天厅《2027年度历书要项》新闻稿（2026年6月29日，2026年11月29日查阅）",
+        "韩国天文研究院 特殊日信息 2026、2027年（2026年11月29日查阅）",
+        "国家遗产厅宫陵遗迹本部 参观指南（2026年11月29日查阅）",
+        "韩国国立中央博物馆 参观指南（2026年11月29日查阅）",
+        "首尔市Media Hub 除夕敲钟市民代表推荐通知（2026年11月3日，2026年11月29日查阅）"
+      ],
+      "credit": "照片：韩国观光公社 · 首尔观光财团（公共Nuri第1类型）· Steve46814（CC BY-SA 3.0）"
+    },
+    "zh_tw": {
+      "title": "年末年初的韓國，有兩個三天連假",
+      "summary": "聖誕節和元旦都是星期五。整理了哪些地方休息、哪些地方開放，普信閣除夕敲鐘，以及2027年春節連假的日期。",
+      "hero_caption": "點亮年末街頭的愛心裝飾",
+      "lead": [
+        "今年年末年初要來韓國的話，先看看月曆吧。12月25日聖誕節和2027年1月1日元旦都是星期五，所以會出現兩個從週五連休到週日的三天連假。",
+        "連假期間，公路、火車和知名景點會比平常更擁擠。以下依序整理了哪裡休息、哪裡開放，迎接新年的普信閣活動會如何進行，以及再接下來的大型連假——春節（韓國稱「Seollal」）是什麼時候。"
+      ],
+      "sections": [
+        {
+          "h": "週五、週六、週日連休，共有兩次",
+          "p": [
+            "在韓國，12月25日聖誕節和1月1日都是國定假日。今年兩天都是星期五，所以12月25日到27日，以及1月1日到3日，各有一個三天的休息週末。韓國航空宇宙廳公布的2027年曆書要項中，也把1月1日到3日列為連假。",
+            "韓國人在這段期間也會出門旅行。高速公路、火車和機場可能比平常的週末更擁擠，所以連假期間要去別的城市的話，提早訂好票會比較安心。",
+            "在首爾市內，有年末氣氛的地方也會人潮洶湧。擁擠的地方可以改在清晨或平日去，連假期間的行程盡量安排在住處附近。"
+          ],
+          "photo": "dates",
+          "caption": "鐘路的普信閣"
+        },
+        {
+          "h": "銀行休息，宮殿開放",
+          "p": [
+            "銀行櫃檯和政府機關在國定假日大多休息。如果需要換錢或辦銀行業務，請在連假開始前的平日辦完。",
+            "宮殿有固定的休息日。根據國家遺產廳 宮陵遺蹟本部的介紹，昌德宮、德壽宮、昌慶宮每週一休息，景福宮和宗廟每週二休息。休息日與國定假日重疊時會開放，改為之後的下一個非假日休息。12月25日和1月1日是星期五，與休息日不重疊，所以宮殿照常開放。",
+            "冬天關門時間比較早，請一併記住。景福宮在11月到2月是上午9點到下午5點開放，下午4點截止入場。德壽宮和昌慶宮開放到晚上9點。韓國國立中央博物館往年1月1日都休館，所以博物館的行程請提前在官網確認。"
+          ],
+          "photo": "what-closes",
+          "caption": "景福宮的大門"
+        },
+        {
+          "h": "普信閣除夕敲鐘",
+          "p": [
+            "在首爾，每年12月31日夜裡，鐘路的普信閣都會舉行除夕敲鐘活動。首爾市宣布今年也將在12月31日於普信閣舉辦活動，並在11月30日之前徵求一起敲鐘的市民代表推薦。",
+            "今年活動的時間還沒有公布。去年是在午夜敲了33下鐘。等首爾市公布詳細日程後，也請一併查看普信閣周邊的交通公告。",
+            "普信閣一帶會擠滿迎接新年的人。想近距離觀看的話，請早點到，並事先決定回程要搭的捷運和公車。"
+          ],
+          "photo": "bell",
+          "caption": "夜晚的普信閣"
+        },
+        {
+          "h": "春節連假是2027年2月6日到9日",
+          "p": [
+            "新年之後的下一個大型連假是農曆春節。2027年春節是2月7日星期日，從2月6日星期六到2月9日星期二放假四天。因為春節與星期日重疊，2月9日成為補假日。",
+            "春節回老家的人很多，火車和高速巴士的票很快就會售完。截至11月29日，KORAIL還沒有公布春節車票的預售日程，如果那段時間打算在韓國搭火車，請留意KORAIL的公告。",
+            "春節連假期間，也有一些商店和餐廳會休息。這段期間來旅行的話，請提前確認想去的地方連假期間是否營業。"
+          ],
+          "photo": "seollal",
+          "caption": "首爾站的KTX月台"
+        }
+      ],
+      "box": [
+        {
+          "k": "三天連假",
+          "v": [
+            "2026年12月25日(週五)~27日(週日)",
+            "2027年1月1日(週五)~3日(週日)"
+          ]
+        },
+        {
+          "k": "宮殿",
+          "v": [
+            "週一休息：昌德宮、德壽宮、昌慶宮 · 週二休息：景福宮、宗廟",
+            "景福宮冬季 09:00~17:00（16:00前入場）"
+          ]
+        },
+        {
+          "k": "除夕敲鐘",
+          "v": [
+            "12月31日 普信閣，今年的時間尚未公布（去年午夜敲鐘33下）"
+          ]
+        },
+        {
+          "k": "春節連假",
+          "v": [
+            "2027年2月6日(週六)~9日(週二)，春節當天為2月7日(週日)"
+          ]
+        },
+        {
+          "k": "在Trabbit裡",
+          "v": [
+            "在「你什麼時候去？」中輸入旅行日期，那段期間的國定假日就會顯示在月曆上。連假期間的移動請用「捷運路線圖」查看路線和末班車。兩項功能都是免費的。"
+          ]
+        }
+      ],
+      "outro": "只要知道這兩個三天連假和春節的日期，年末年初的韓國旅行計畫就會輕鬆很多。",
+      "sources": [
+        "韓國航空宇宙廳《2027年度曆書要項》新聞稿（2026年6月29日，2026年11月29日查閱）",
+        "韓國天文研究院 特殊日資訊 2026、2027年（2026年11月29日查閱）",
+        "國家遺產廳 宮陵遺蹟本部 參觀指南（2026年11月29日查閱）",
+        "韓國國立中央博物館 參觀指南（2026年11月29日查閱）",
+        "首爾市Media Hub 除夕敲鐘市民代表推薦公告（2026年11月3日，2026年11月29日查閱）"
+      ],
+      "credit": "照片：韓國觀光公社 · 首爾觀光財團（公共Nuri第1類型）· Steve46814（CC BY-SA 3.0）"
+    }
+  }
+}
