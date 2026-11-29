@@ -1,7 +1,66 @@
 {
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "issues": [
+    {
+      "id": "set55_year_end_holidays",
+      "no": 39,
+      "series": "TRABBIT WEEKLY",
+      "title": "Year-end in Korea: two long weekends",
+      "summary": "What closes, what gets busy, and when Seollal falls.",
+      "published": "2026-11-30",
+      "footer": "Sources: KASA · KASI · Royal Palaces · Seoul Metropolitan Govt.",
+      "cards": [
+        {
+          "file": "set55_year_end_holidays/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 132506,
+          "alt": "Year-end in Korea: two long weekends"
+        },
+        {
+          "file": "set55_year_end_holidays/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 262220,
+          "alt": "Two long weekends"
+        },
+        {
+          "file": "set55_year_end_holidays/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 127042,
+          "alt": "Banks close, palaces open"
+        },
+        {
+          "file": "set55_year_end_holidays/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 177622,
+          "alt": "The Bosingak bell"
+        },
+        {
+          "file": "set55_year_end_holidays/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 119794,
+          "alt": "Seollal: 6–9 Feb 2027"
+        },
+        {
+          "file": "set55_year_end_holidays/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 59542,
+          "alt": "Plan around the holidays"
+        }
+      ],
+      "bytes_total": 878726,
+      "weekly": {
+        "no": 12,
+        "week": "Week of November 30, 2026"
+      },
+      "ends": "2026-12-31"
+    },
     {
       "id": "set54_transit_card_stuck",
       "no": 38,
@@ -411,123 +470,6 @@
         "no": 9,
         "week": "Week of November 9, 2026"
       }
-    },
-    {
-      "id": "set44_eating_alone",
-      "no": 29,
-      "series": "TRABBIT WEEKLY",
-      "title": "Table for one? Here's where it's easy",
-      "summary": "Most food is fine alone. Barbecue is where it gets harder.",
-      "published": "2026-11-02",
-      "footer": "Sources: Korea JoongAng Daily · The Korea Times · Photos: KTO",
-      "cards": [
-        {
-          "file": "set44_eating_alone/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 83864,
-          "alt": "Table for one? Here's where it's easy"
-        },
-        {
-          "file": "set44_eating_alone/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 160346,
-          "alt": "Barbecue is built for two"
-        },
-        {
-          "file": "set44_eating_alone/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 138160,
-          "alt": "Soup, snacks and chains"
-        },
-        {
-          "file": "set44_eating_alone/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 137204,
-          "alt": "Counter seats and one-person sets"
-        },
-        {
-          "file": "set44_eating_alone/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 220516,
-          "alt": "One line to learn"
-        },
-        {
-          "file": "set44_eating_alone/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 52602,
-          "alt": "Eat well, alone"
-        }
-      ],
-      "bytes_total": 792692,
-      "weekly": {
-        "no": 8,
-        "week": "Week of November 2, 2026"
-      }
-    },
-    {
-      "id": "set42_november_seoul",
-      "no": 27,
-      "series": "TRABBIT WEEKLY",
-      "title": "November in Seoul is colder than it looks",
-      "summary": "Sunny afternoons, near-freezing nights.",
-      "published": "2026-11-02",
-      "footer": "Sources: KMA · KASI · Photos: KTO",
-      "cards": [
-        {
-          "file": "set42_november_seoul/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 264974,
-          "alt": "November in Seoul is colder than it looks"
-        },
-        {
-          "file": "set42_november_seoul/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 186840,
-          "alt": "12°C day, 3°C night"
-        },
-        {
-          "file": "set42_november_seoul/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 114066,
-          "alt": "Sunset around 5:30"
-        },
-        {
-          "file": "set42_november_seoul/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 176542,
-          "alt": "Frost late October, first snow 20 November"
-        },
-        {
-          "file": "set42_november_seoul/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 277636,
-          "alt": "Layers and a warm coat"
-        },
-        {
-          "file": "set42_november_seoul/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 64038,
-          "alt": "Dress for the night, not the noon"
-        }
-      ],
-      "bytes_total": 1084096,
-      "weekly": {
-        "no": 8,
-        "week": "Week of November 2, 2026"
-      },
-      "ends": "2026-11-30"
     }
   ]
 }
