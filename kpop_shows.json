@@ -1,486 +1,12 @@
 {
-  "month": "202611",
+  "month": "202612",
   "months": [
-    "202611",
-    "202612"
+    "202612",
+    "202701"
   ],
-  "fetched": "20261130",
+  "fetched": "20261201",
   "source": "KOPIS",
   "shows": [
-    {
-      "id": "PF303776",
-      "name": "SON HO YOUNG 20TH ANNIVERSARY: HORIZON",
-      "venue": "KBS스포츠월드(아레나)",
-      "venue_en": "KBS Arena",
-      "from": "2026.10.31",
-      "to": "2026.11.01",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303776_261019_150345.png",
-      "state": "공연완료",
-      "seats": 2222,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66051"
-        },
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1758292"
-        }
-      ]
-    },
-    {
-      "id": "PF302717",
-      "name": "WOODZ WORLD TOUR Archive. 1: Completed",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.10.31",
-      "to": "2026.11.01",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302717_261007_135330.jpg",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=213923"
-        }
-      ]
-    },
-    {
-      "id": "PF302702",
-      "name": "윤마치 (MRCH) CONCERT, 공생관계: We Live Together",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "venue_en": "YES24 Live Hall",
-      "from": "2026.10.31",
-      "to": "2026.11.01",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302702_261007_132404.jpg",
-      "state": "공연완료",
-      "seats": 1051,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60342"
-        }
-      ]
-    },
-    {
-      "id": "PF303703",
-      "name": "NAM WOOHYUN 10th ANNIVERSARY CONCERT, 식목일 Ⅵ: EVER GREEN",
-      "venue": "KBS스포츠월드(아레나)",
-      "venue_en": "KBS Arena",
-      "from": "2026.11.06",
-      "to": "2026.11.08",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303703_261019_120630.png",
-      "state": "공연완료",
-      "seats": 2222,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66025"
-        }
-      ]
-    },
-    {
-      "id": "PF301501",
-      "name": "MAX CHANGMIN LIVE SESSION: RESONANCE in SEOUL",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "venue_en": "YES24 Live Hall",
-      "from": "2026.11.06",
-      "to": "2026.11.08",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301501_260921_172252.jpg",
-      "state": "공연완료",
-      "seats": 1051,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/59888"
-        }
-      ]
-    },
-    {
-      "id": "PF302622",
-      "name": "박재정 콘서트: 기록",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.11.07",
-      "to": "2026.11.08",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302622_261006_171208.gif",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014081"
-        }
-      ]
-    },
-    {
-      "id": "PF301470",
-      "name": "PARK JINYOUNG 1ST CONCERT TOUR: CODE#",
-      "venue": "장충체육관",
-      "venue_en": "Jangchung Arena",
-      "from": "2026.11.07",
-      "to": "2026.11.08",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301470_260921_153828.png",
-      "state": "공연완료",
-      "seats": 4507,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=213880"
-        }
-      ]
-    },
-    {
-      "id": "PF303780",
-      "name": "충전구역, Daybreak X LUCY",
-      "venue": "연세대학교 대강당",
-      "venue_en": "Yonsei University Grand Auditorium",
-      "from": "2026.11.08",
-      "to": "2026.11.08",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303780_261019_151153.png",
-      "state": "공연완료",
-      "seats": 1641,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66262"
-        }
-      ]
-    },
-    {
-      "id": "PF302337",
-      "name": "TOMORROW X TOGETHER WORLD TOUR: STEAL THE WIND",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.11.13",
-      "to": "2026.11.15",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302337_261002_130537.gif",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013161"
-        }
-      ]
-    },
-    {
-      "id": "PF304116",
-      "name": "코리아 반도네온 페스티벌",
-      "venue": "세종문화회관",
-      "venue_en": "Sejong Center",
-      "from": "2026.11.14",
-      "to": "2026.11.14",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304116_261022_105310.gif",
-      "state": "공연완료",
-      "seats": 3022,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004863"
-        },
-        {
-          "n": "세종문화회관",
-          "u": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37749&menuNo=200320"
-        }
-      ]
-    },
-    {
-      "id": "PF303574",
-      "name": "Jang Wooyoung Concert",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "venue_en": "YES24 Live Hall",
-      "from": "2026.11.14",
-      "to": "2026.11.15",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303574_261016_130824.jpg",
-      "state": "공연완료",
-      "seats": 1051,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60404"
-        }
-      ]
-    },
-    {
-      "id": "PF303069",
-      "name": "Zion.T LIVE",
-      "venue": "GS아트센터",
-      "venue_en": "",
-      "from": "2026.11.14",
-      "to": "2026.11.15",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303069_261012_180104.gif",
-      "state": "공연완료",
-      "seats": 1211,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014286"
-        }
-      ]
-    },
-    {
-      "id": "PF302644",
-      "name": "CRAVITY CONCERT: SONOROUS",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.11.14",
-      "to": "2026.11.15",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302644_261007_100525.jpg",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=213892"
-        }
-      ]
-    },
-    {
-      "id": "PF303488",
-      "name": "SJF at the Theater, 백예린 X 윤석철",
-      "venue": "세종문화회관",
-      "venue_en": "Sejong Center",
-      "from": "2026.11.17",
-      "to": "2026.11.21",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303488_261030_113132.jpg",
-      "state": "공연완료",
-      "seats": 3022,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=214035"
-        },
-        {
-          "n": "세종문화회관",
-          "u": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37730&menuNo=200320"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60530"
-        }
-      ]
-    },
-    {
-      "id": "PF307055",
-      "name": "헬로루키 결선 라이브 공연",
-      "venue": "블루스퀘어",
-      "venue_en": "Blue Square",
-      "from": "2026.11.20",
-      "to": "2026.11.20",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307055_261120_113333.jpg",
-      "state": "공연완료",
-      "seats": 1766,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016899"
-        }
-      ]
-    },
-    {
-      "id": "PF304049",
-      "name": "소란 겨울 콘서트: LAYERING",
-      "venue": "LG아트센터 서울",
-      "venue_en": "LG Arts Center Seoul",
-      "from": "2026.11.21",
-      "to": "2026.11.22",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304049_261021_145805.jpg",
-      "state": "공연완료",
-      "seats": 1335,
-      "book": [
-        {
-          "n": "LG아트센터",
-          "u": "https://lgart.com/product/ko/performance/252986"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60642"
-        }
-      ]
-    },
-    {
-      "id": "PF303485",
-      "name": "HAON 1st Solo Concert: ARK",
-      "venue": "KBS스포츠월드(아레나)",
-      "venue_en": "KBS Arena",
-      "from": "2026.11.21",
-      "to": "2026.11.21",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303485_261015_145257.gif",
-      "state": "공연완료",
-      "seats": 2222,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66275"
-        },
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014595"
-        }
-      ]
-    },
-    {
-      "id": "PF303322",
-      "name": "EVNNE FAN-CONCERT: ONE TAKE",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "venue_en": "YES24 Live Hall",
-      "from": "2026.11.21",
-      "to": "2026.11.22",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303322_261014_144221.jpg",
-      "state": "공연완료",
-      "seats": 1051,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60392"
-        }
-      ]
-    },
-    {
-      "id": "PF302667",
-      "name": "Yuki Kajiura LIVE vol.#22 ~precious pieces~ SPECIAL SETLIST",
-      "venue": "연세대학교 대강당",
-      "venue_en": "Yonsei University Grand Auditorium",
-      "from": "2026.11.22",
-      "to": "2026.11.22",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302667_261007_111501.jpg",
-      "state": "공연완료",
-      "seats": 1641,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66073"
-        }
-      ]
-    },
-    {
-      "id": "PF304690",
-      "name": "CHENLE B-day PARTY: Lele's Show 2",
-      "venue": "예스24 라이브홀 (구. 악스코리아)",
-      "venue_en": "YES24 Live Hall",
-      "from": "2026.11.24",
-      "to": "2026.11.24",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304690_261028_133312.jpg",
-      "state": "공연완료",
-      "seats": 1051,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60596"
-        }
-      ]
-    },
-    {
-      "id": "PF302131",
-      "name": "다이나믹 듀오 단독 콘서트: 가끔씩 오래 보자",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.11.27",
-      "to": "2026.11.29",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302131_260930_140740.gif",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013810"
-        }
-      ]
-    },
-    {
-      "id": "PF301499",
-      "name": "조용필 & 위대한 탄생 전국투어 콘서트",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.11.27",
-      "to": "2026.11.29",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301499_260921_170434.jpg",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1738468"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60153"
-        }
-      ]
-    },
-    {
-      "id": "PF304768",
-      "name": "hrtz.wav 1st CONNECT!ON: TUNE IN",
-      "venue": "장충체육관",
-      "venue_en": "Jangchung Arena",
-      "from": "2026.11.28",
-      "to": "2026.11.28",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304768_261028_165300.jpg",
-      "state": "공연완료",
-      "seats": 4507,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=214161"
-        }
-      ]
-    },
-    {
-      "id": "PF304113",
-      "name": "Awesome Stage X FTISLAND: FaTe PE",
-      "venue": "블루스퀘어",
-      "venue_en": "Blue Square",
-      "from": "2026.11.28",
-      "to": "2026.11.29",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304113_261022_104747.gif",
-      "state": "공연완료",
-      "seats": 1766,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014350"
-        }
-      ]
-    },
-    {
-      "id": "PF303810",
-      "name": "MINHO CONCERT: MEAN: of feral",
-      "venue": "KBS스포츠월드(아레나)",
-      "venue_en": "KBS Arena",
-      "from": "2026.11.28",
-      "to": "2026.11.29",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303810_261019_155712.jpg",
-      "state": "공연완료",
-      "seats": 2222,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/65790"
-        }
-      ]
-    },
-    {
-      "id": "PF302147",
-      "name": "피아졸라를 위하여: 쿠아트로시엔토스",
-      "venue": "예술의전당 [서울]",
-      "venue_en": "Seoul Arts Center",
-      "from": "2026.11.28",
-      "to": "2026.11.28",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302147_260930_144321.gif",
-      "state": "공연완료",
-      "seats": 2505,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013963"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60428"
-        }
-      ]
-    },
     {
       "id": "PF303596",
       "name": "블루노트 도쿄 올스타 재즈 오케스트라 with LISA ONO 내한공연",
@@ -558,6 +84,23 @@
         {
           "n": "예스24",
           "u": "https://ticket.yes24.com/Perf/59533"
+        }
+      ]
+    },
+    {
+      "id": "PF307837",
+      "name": "HIGH-TECH SEOUL, RENE WISE",
+      "venue": "에스팩토리",
+      "venue_en": "",
+      "from": "2026.12.05",
+      "to": "2026.12.06",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307837_261130_161300.png",
+      "state": "공연예정",
+      "seats": 1000,
+      "book": [
+        {
+          "n": "KREAM",
+          "u": "https://kream.co.kr/products/1204179"
         }
       ]
     },
@@ -1741,6 +1284,302 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009886"
+        }
+      ]
+    },
+    {
+      "id": "PF307629",
+      "name": "마마무 WORLD TOUR: 4WARD FINALE in SEOUL",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.02",
+      "to": "2027.01.03",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307629_261127_103127.jpg",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67399"
+        }
+      ]
+    },
+    {
+      "id": "PF307656",
+      "name": "EXO-KASE Fancon Tour: SILENT CITY",
+      "venue": "고려대학교 화정체육관",
+      "venue_en": "Korea University Hwajung Gymnasium",
+      "from": "2027.01.08",
+      "to": "2027.01.10",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307656_261127_125053.jpg",
+      "state": "공연예정",
+      "seats": 8057,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214310"
+        }
+      ]
+    },
+    {
+      "id": "PF307132",
+      "name": "손태진 전국투어 콘서트: Bon Voyage",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.09",
+      "to": "2027.01.10",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307132_261120_162245.gif",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67228"
+        },
+        {
+          "n": "네이버N예약",
+          "u": "https://booking.naver.com/booking/12/bizes/1786289"
+        },
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016461"
+        }
+      ]
+    },
+    {
+      "id": "PF305152",
+      "name": "김종국 콘서트: EDITION 국룰",
+      "venue": "블루스퀘어",
+      "venue_en": "Blue Square",
+      "from": "2027.01.09",
+      "to": "2027.01.10",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305152_261102_163324.gif",
+      "state": "공연예정",
+      "seats": 1766,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015624"
+        }
+      ]
+    },
+    {
+      "id": "PF304681",
+      "name": "사이먼 도미닉 1ST 콘서트 SIMON DOMINIC 1ST CONCERT: SIMON SAYS",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
+      "venue_en": "YES24 Live Hall",
+      "from": "2027.01.09",
+      "to": "2027.01.10",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304681_261030_114343.gif",
+      "state": "공연예정",
+      "seats": 1051,
+      "book": [
+        {
+          "n": "KREAM",
+          "u": "https://kream.co.kr/products/1144983"
+        },
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015319"
+        },
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/60833"
+        }
+      ]
+    },
+    {
+      "id": "PF307504",
+      "name": "Mumiy Troll Live",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
+      "venue_en": "YES24 Live Hall",
+      "from": "2027.01.13",
+      "to": "2027.01.13",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307504_261126_111219.jpg",
+      "state": "공연예정",
+      "seats": 1051,
+      "book": [
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/61295"
+        }
+      ]
+    },
+    {
+      "id": "PF306428",
+      "name": "HYUKOH 33 TOUR",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.15",
+      "to": "2027.01.17",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306428_261126_130016.png",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214266"
+        }
+      ]
+    },
+    {
+      "id": "PF301105",
+      "name": "라흐마니노프 in 뉴욕: 모뉴멘툼",
+      "venue": "예술의전당 [서울]",
+      "venue_en": "Seoul Arts Center",
+      "from": "2027.01.17",
+      "to": "2027.01.17",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301105_260916_153234.gif",
+      "state": "공연예정",
+      "seats": 2505,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012224"
+        },
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/60224"
+        }
+      ]
+    },
+    {
+      "id": "PF302528",
+      "name": "에픽하이 콘서트",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.22",
+      "to": "2027.01.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302528_261006_140550.jpg",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=213943"
+        }
+      ]
+    },
+    {
+      "id": "PF307803",
+      "name": "MC몽 콘서트: 악마의 재능",
+      "venue": "연세대학교 대강당",
+      "venue_en": "Yonsei University Grand Auditorium",
+      "from": "2027.01.23",
+      "to": "2027.01.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307803_261130_150101.png",
+      "state": "공연예정",
+      "seats": 1641,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67268"
+        }
+      ]
+    },
+    {
+      "id": "PF307598",
+      "name": "토시키 소에지마 밴드 최초 내한공연",
+      "venue": "마포아트센터",
+      "venue_en": "Mapo Art Center",
+      "from": "2027.01.23",
+      "to": "2027.01.23",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307598_261126_165327.gif",
+      "state": "공연예정",
+      "seats": 1004,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016824"
+        }
+      ]
+    },
+    {
+      "id": "PF306978",
+      "name": "KIMCHIKURA x ANISAMA",
+      "venue": "블루스퀘어",
+      "venue_en": "Blue Square",
+      "from": "2027.01.23",
+      "to": "2027.01.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306978_261119_140758.gif",
+      "state": "공연예정",
+      "seats": 1766,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016535"
+        }
+      ]
+    },
+    {
+      "id": "PF306096",
+      "name": "터치드 (TOUCHED) 단독 콘서트: HIGHLIGHT Ⅴ",
+      "venue": "고려대학교 화정체육관",
+      "venue_en": "Korea University Hwajung Gymnasium",
+      "from": "2027.01.23",
+      "to": "2027.01.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306096_261111_135653.gif",
+      "state": "공연예정",
+      "seats": 8057,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016043"
+        },
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214231"
+        }
+      ]
+    },
+    {
+      "id": "PF302796",
+      "name": "Hump Back: HELLO ANEW TOUR SEOUL",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
+      "venue_en": "YES24 Live Hall",
+      "from": "2027.01.23",
+      "to": "2027.01.23",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302796_261008_114822.jpg",
+      "state": "공연예정",
+      "seats": 1051,
+      "book": [
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/60207"
+        }
+      ]
+    },
+    {
+      "id": "PF307600",
+      "name": "술탄오브더디스코 단독공연: 풍류고생: 차라리 춤추다 죽겠어",
+      "venue": "블루스퀘어",
+      "venue_en": "Blue Square",
+      "from": "2027.01.30",
+      "to": "2027.01.31",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307600_261126_165645.gif",
+      "state": "공연예정",
+      "seats": 1766,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016837"
+        }
+      ]
+    },
+    {
+      "id": "PF302829",
+      "name": "NANAOAKARI, ALL EYES in Seoul",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
+      "venue_en": "YES24 Live Hall",
+      "from": "2027.01.30",
+      "to": "2027.01.30",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302829_261008_140205.jpg",
+      "state": "공연예정",
+      "seats": 1051,
+      "book": [
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/60411"
         }
       ]
     }
