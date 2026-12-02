@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261202",
+  "fetched": "20261203",
   "source": "KOPIS",
   "shows": [
     {
@@ -1508,6 +1508,40 @@
         {
           "n": "예스24",
           "u": "https://ticket.yes24.com/Perf/61295"
+        }
+      ]
+    },
+    {
+      "id": "PF308030",
+      "name": "TAEYEON CONCERT: F.L.Y.",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.15",
+      "to": "2027.01.17",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308030_261202_143114.jpg",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214353"
+        }
+      ]
+    },
+    {
+      "id": "PF308017",
+      "name": "이준호 팬콘서트: Twilight",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.15",
+      "to": "2027.01.17",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308017_261202_140347.png",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67259"
         }
       ]
     },
