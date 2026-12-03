@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261203",
+  "fetched": "20261204",
   "source": "KOPIS",
   "shows": [
     {
@@ -15,7 +15,7 @@
       "from": "2026.12.02",
       "to": "2026.12.03",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303596_261016_135100.jpg",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 2036,
       "book": [
         {
@@ -32,7 +32,7 @@
       "from": "2026.12.04",
       "to": "2026.12.04",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305465_261104_142137.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1004,
       "book": [
         {
@@ -57,12 +57,29 @@
       "from": "2026.12.04",
       "to": "2026.12.06",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304905_261030_113508.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 10000,
       "book": [
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015465"
+        }
+      ]
+    },
+    {
+      "id": "PF304139",
+      "name": "AND2BLE FAN-CON: W!nter inside",
+      "venue": "고려대학교 화정체육관",
+      "venue_en": "Korea University Hwajung Gymnasium",
+      "from": "2026.12.04",
+      "to": "2026.12.06",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304139_261203_095817.jpeg",
+      "state": "공연중",
+      "seats": 8057,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214098"
         }
       ]
     },
@@ -74,7 +91,7 @@
       "from": "2026.12.04",
       "to": "2026.12.06",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF297746_260805_132158.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 15000,
       "book": [
         {
@@ -139,23 +156,6 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014585"
-        }
-      ]
-    },
-    {
-      "id": "PF304139",
-      "name": "AND2BLE FAN-CON: W!nter inside",
-      "venue": "고려대학교 화정체육관",
-      "venue_en": "Korea University Hwajung Gymnasium",
-      "from": "2026.12.05",
-      "to": "2026.12.06",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304139_261022_120733.jpg",
-      "state": "공연예정",
-      "seats": 8057,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=214098"
         }
       ]
     },
