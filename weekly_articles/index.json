@@ -2,6 +2,51 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-07_seoul_winter_festivals",
+      "no": 8,
+      "kind": "seasonal",
+      "published": "2026-12-07",
+      "week": "2026-12-07",
+      "fresh_until": "2027-01-31",
+      "issue_id": "set58_seoul_winter_festivals",
+      "hero": {
+        "file": "hero.webp",
+        "w": 1080,
+        "h": 721
+      },
+      "title": {
+        "ko": "서울 도심 겨울 축제, 12월 11일에 불이 켜져요",
+        "en": "Seoul's winter festivals switch on December 11",
+        "ja": "ソウル都心の冬のお祭りが、12月11日に点灯します",
+        "de": "Winterfestivals in Seoul: Ab dem 11. Dezember gehen die Lichter an",
+        "es": "Los festivales de invierno de Seúl encienden sus luces el 11 de diciembre",
+        "fr": "Les festivals d'hiver de Séoul s'illuminent le 11 décembre",
+        "id": "Festival musim dingin di pusat Seoul menyala mulai 11 Desember",
+        "pt_br": "Os festivais de inverno de Seul acendem as luzes em 11 de dezembro",
+        "ru": "Зимние фестивали в центре Сеула зажгутся 11 декабря",
+        "th": "เทศกาลฤดูหนาวใจกลางโซล เปิดไฟวันที่ 11 ธันวาคม",
+        "vi": "Lễ hội mùa đông ở trung tâm Seoul sẽ thắp sáng từ ngày 11 tháng 12",
+        "zh_cn": "首尔市中心的冬季庆典，12月11日亮灯",
+        "zh_tw": "首爾市中心的冬季慶典，12月11日點燈"
+      },
+      "summary": {
+        "ko": "광화문 마켓, 청계천 서울빛초롱축제, 1,000원 서울광장 스케이트장, 보신각 제야의 종까지. 날짜와 운영 시간을 정리했어요.",
+        "en": "Gwanghwamun Market, the Seoul Lantern Festival on Cheonggyecheon, a 1,000-won ice rink at Seoul Plaza and the New Year's Eve bell at Bosingak. Here are the dates and hours.",
+        "ja": "光化門マーケット、清渓川のソウル光ランタンフェスティバル、1,000ウォンのソウル広場スケートリンク、普信閣の除夜の鐘まで。日付と運営時間をまとめました。",
+        "de": "Gwanghwamun-Markt, Seoul Lantern Festival am Cheonggyecheon, die Eisbahn auf dem Seoul Plaza für 1.000 Won und die Glockenzeremonie am Bosingak. Hier finden Sie Termine und Öffnungszeiten.",
+        "es": "El mercado de Gwanghwamun, el Seoul Lantern Festival en Cheonggyecheon, la pista de patinaje de Seoul Plaza por 1.000 wones y la campanada de fin de año en Bosingak. Aquí tiene las fechas y los horarios.",
+        "fr": "Le marché de Gwanghwamun, le Seoul Lantern Festival le long du Cheonggyecheon, la patinoire de Seoul Plaza à 1 000 wons et la cérémonie de la cloche à Bosingak. Voici les dates et les horaires.",
+        "id": "Pasar Gwanghwamun, Festival Lentera Seoul di Cheonggyecheon, arena seluncur es Seoul Plaza seharga 1.000 won, hingga lonceng malam tahun baru di Bosingak. Berikut tanggal dan jam bukanya.",
+        "pt_br": "O mercado de Gwanghwamun, o Seoul Lantern Festival em Cheonggyecheon, a pista de patinação de Seoul Plaza por 1.000 wones e o sino de fim de ano em Bosingak. Veja as datas e os horários.",
+        "ru": "Рынок Кванхвамун, Сеульский фестиваль фонарей на Чхонгечхон, каток на площади Сеул-плаза за 1000 вон и колокол в новогоднюю ночь в Босингак. Собрали даты и часы работы.",
+        "th": "ตลาดกวางฮวามุน เทศกาลโคมไฟโซลริมคลองชองกเยชอน ลานสเก็ตน้ำแข็งโซลพลาซ่าราคา 1,000 วอน และพิธีตีระฆังส่งท้ายปีเก่าที่โพชินกัก รวบรวมวันและเวลาเปิดให้แล้ว",
+        "vi": "Chợ Gwanghwamun, Lễ hội đèn lồng Seoul bên suối Cheonggyecheon, sân trượt băng Seoul Plaza giá 1.000 won và lễ đánh chuông giao thừa ở Bosingak. Dưới đây là ngày và giờ hoạt động.",
+        "zh_cn": "光化门市集、清溪川首尔灯笼节、1,000韩元的首尔广场滑冰场，还有普信阁除夕敲钟。日期和运营时间都整理好了。",
+        "zh_tw": "光化門市集、清溪川首爾燈籠節、1,000韓元的首爾廣場溜冰場，還有普信閣跨年敲鐘。日期和營運時間都整理好了。"
+      },
+      "bytes": 561864
+    },
+    {
       "id": "2026-11-30_year_end_holidays",
       "no": 7,
       "kind": "seasonal",
@@ -317,5 +362,5 @@
       "bytes": 928745
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

@@ -1,0 +1,1326 @@
+{
+  "id": "2026-12-07_seoul_winter_festivals",
+  "no": 8,
+  "kind": "seasonal",
+  "published": "2026-12-07",
+  "week": "2026-12-07",
+  "fresh_until": "2027-01-31",
+  "issue_id": "set58_seoul_winter_festivals",
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "w": 1080,
+      "h": 721,
+      "credit": "kto"
+    },
+    "gwanghwamun": {
+      "file": "gwanghwamun.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "lanterns": {
+      "file": "lanterns.webp",
+      "w": 1080,
+      "h": 721,
+      "credit": "kto"
+    },
+    "rink": {
+      "file": "rink.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "bell": {
+      "file": "bell.webp",
+      "w": 1080,
+      "h": 628,
+      "credit": "cc-by-sa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.winta.co.kr/program-festivals",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.winta.co.kr/event-news-view?idx=11",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://plaza.seoul.go.kr/archives/262",
+      "date": "2026-12-06"
+    },
+    {
+      "url": "https://www.seoul.go.kr/story/bell/pc.html",
+      "date": "2026-11-09"
+    },
+    {
+      "url": "https://mediahub.seoul.go.kr/archives/2016628",
+      "date": "2026-11-09"
+    }
+  ],
+  "langs": {
+    "ko": {
+      "title": "서울 도심 겨울 축제, 12월 11일에 불이 켜져요",
+      "summary": "광화문 마켓, 청계천 서울빛초롱축제, 1,000원 서울광장 스케이트장, 보신각 제야의 종까지. 날짜와 운영 시간을 정리했어요.",
+      "hero_caption": "청계천을 따라 놓인 빛초롱",
+      "lead": [
+        "12월 11일 금요일부터 서울 도심에 겨울 축제가 시작돼요. 서울시가 여는 서울윈터페스티벌은 2027년 1월 31일까지 이어지고, 광화문광장과 청계천, 서울광장이 그 무대예요.",
+        "세 곳은 걸어서 오갈 수 있을 만큼 가까워요. 저녁 한나절이면 마켓과 불빛, 스케이트장을 함께 둘러볼 수 있어요. 행사별 날짜와 시간을 차례로 정리했어요."
+      ],
+      "sections": [
+        {
+          "h": "광화문 마켓과 서울라이트 광화문",
+          "p": [
+            "광화문 마켓은 12월 11일부터 2027년 1월 10일까지 광화문광장 남측과 세종로공원 일대에서 열려요. 일요일부터 목요일까지는 오후 5시 30분부터 밤 10시까지, 금요일과 토요일은 밤 10시 30분까지 열어요.",
+            "같은 기간 광화문과 광장 북측에서는 서울라이트 광화문이 열려요. 일요일부터 목요일까지는 오후 5시 30분부터 9시 30분까지, 금요일과 토요일은 밤 10시까지예요. 11월에 알려진 시간보다 끝나는 시간이 당겨졌으니, 늦은 시간에 간다면 시간을 꼭 확인하세요.",
+            "원래 12월 11일이던 개막식은 12월 12일 토요일로 옮겨졌어요. 마켓과 서울라이트 광화문, 서울빛초롱축제는 예정대로 12월 11일부터 운영해요."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "밤의 광화문"
+        },
+        {
+          "h": "청계천을 따라 걷는 서울빛초롱축제",
+          "p": [
+            "서울빛초롱축제는 12월 11일부터 2027년 1월 31일까지 청계천 일대에서 열려요. 불이 켜지는 시간은 매일 오후 6시부터 밤 11시까지예요.",
+            "물길을 따라 걸으며 등불 작품을 보는 축제라 해가 진 뒤에 가는 편이 좋아요. 물가는 바람이 차니 장갑과 목도리를 챙기세요.",
+            "마켓과 빛초롱축제의 입장료는 주최 측 누리집에 따로 적혀 있지 않아요. 요금이 필요한 프로그램이 있는지는 현장 안내를 확인하세요."
+          ],
+          "photo": "lanterns",
+          "caption": "청계천의 등불 작품"
+        },
+        {
+          "h": "1,000원으로 타는 서울광장 스케이트장",
+          "p": [
+            "서울광장 스케이트장은 12월 18일부터 2027년 2월 9일까지 열어요. 일요일부터 목요일까지는 오전 10시부터 밤 9시 30분까지, 금요일과 토요일은 다음 날 0시 30분까지예요. 성탄 전야와 12월 31일 밤에는 새벽 1시까지 연장해요.",
+            "이용료는 1,000원이고 스케이트화와 헬멧, 무릎 보호대 대여가 포함돼요. 온라인으로 미리 예약할 수도 있고, 현장에서 발권할 수도 있어요.",
+            "서울광장은 지하철 1호선 시청역 5번 출구 바로 앞이에요. 2호선 을지로입구역 1-1번 출구에서는 약 200m 걸어요."
+          ],
+          "photo": "rink",
+          "caption": "밤의 서울광장 스케이트장"
+        },
+        {
+          "h": "새해를 맞는 보신각 제야의 종",
+          "p": [
+            "12월 31일 밤에는 종로 보신각 일대에서 제야의 종 타종 행사가 열려요. 주최 측 안내에 따르면 밤 11시 15분부터 다음 날 0시 25분까지 사전 공연과 신년 인사, 33번의 타종, 축하 공연이 이어져요.",
+            "지난해에는 12월 31일 밤 11시부터 새벽 1시까지 지하철이 종각역에 서지 않았고, 시청역 같은 가까운 역을 이용하라는 안내가 있었어요. 올해 교통 대책은 아직 발표되지 않았으니 가기 전에 서울시 안내를 확인하세요.",
+            "보신각 주변은 새해를 맞으려는 사람들로 아주 붐벼요. 일찍 도착하고, 돌아갈 길을 미리 정해 두면 마음이 편해요."
+          ],
+          "photo": "bell",
+          "caption": "밤의 보신각"
+        }
+      ],
+      "box": [
+        {
+          "k": "언제",
+          "v": [
+            "광화문 마켓·서울라이트 광화문 12월 11일~2027년 1월 10일",
+            "서울빛초롱축제 12월 11일~2027년 1월 31일",
+            "서울광장 스케이트장 12월 18일~2027년 2월 9일",
+            "제야의 종 12월 31일 23:15~0:25"
+          ]
+        },
+        {
+          "k": "시간",
+          "v": [
+            "광화문 마켓 17:30~22:00(금·토 22:30까지)",
+            "서울라이트 광화문 17:30~21:30(금·토 22:00까지)",
+            "서울빛초롱축제 18:00~23:00",
+            "스케이트장 10:00~21:30(금·토 다음 날 0:30까지)"
+          ]
+        },
+        {
+          "k": "요금",
+          "v": [
+            "서울광장 스케이트장 1,000원(스케이트화·헬멧·무릎 보호대 대여 포함)"
+          ]
+        },
+        {
+          "k": "가는 법",
+          "v": [
+            "서울광장: 1호선 시청역 5번 출구 앞"
+          ]
+        },
+        {
+          "k": "트래빗에서",
+          "v": [
+            "「지하철 노선도」에서 길과 요금, 막차 시간을 확인할 수 있어요. 무료예요."
+          ]
+        }
+      ],
+      "outro": "해가 진 뒤에, 따뜻하게 입고 나서 보세요. 서울의 겨울 저녁이 가장 밝은 때예요.",
+      "sources": [
+        "서울윈터페스티벌 공식 누리집 세부 축제 안내(2026년 12월 6일 확인)",
+        "서울윈터페스티벌 개막식 일정 변경 안내(2026년 11월 5일, 2026년 12월 6일 확인)",
+        "서울광장 오시는 길(2026년 12월 6일 확인)",
+        "서울시 제야의 종 안내·미디어허브(2025년 행사 기준, 2026년 11월 9일 확인)"
+      ],
+      "credit": "사진: 한국관광공사 · Steve46814(CC BY-SA 3.0)"
+    },
+    "en": {
+      "title": "Seoul's winter festivals switch on December 11",
+      "summary": "Gwanghwamun Market, the Seoul Lantern Festival on Cheonggyecheon, a 1,000-won ice rink at Seoul Plaza and the New Year's Eve bell at Bosingak. Here are the dates and hours.",
+      "hero_caption": "Lanterns along Cheonggyecheon",
+      "lead": [
+        "From Friday, 11 December, winter festivals light up central Seoul. The city's Seoul Winter Festival runs until 31 January 2027, with Gwanghwamun Square, Cheonggyecheon and Seoul Plaza as its stages.",
+        "The three spots are close enough to walk between, so one evening can cover the market, the lights and the ice rink. Here are the dates and hours for each event."
+      ],
+      "sections": [
+        {
+          "h": "Gwanghwamun Market and Seoul Light Gwanghwamun",
+          "p": [
+            "Gwanghwamun Market runs from 11 December to 10 January 2027 on the south side of Gwanghwamun Square and around Sejongno Park. It opens 17:30–22:00 from Sunday to Thursday, and until 22:30 on Fridays and Saturdays.",
+            "Over the same dates, Seoul Light Gwanghwamun lights up the gate and the north side of the square, 17:30–21:30 from Sunday to Thursday and until 22:00 on Fridays and Saturdays. It now ends earlier than the times announced in November, so check the hours if you plan to go late.",
+            "The opening ceremony, first set for 11 December, has moved to Saturday, 12 December. The market, Seoul Light Gwanghwamun and the Seoul Lantern Festival still start on 11 December as planned."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "Gwanghwamun Gate at night"
+        },
+        {
+          "h": "The Seoul Lantern Festival along Cheonggyecheon",
+          "p": [
+            "The Seoul Lantern Festival runs along Cheonggyecheon from 11 December to 31 January 2027. The lanterns are lit every day from 18:00 to 23:00.",
+            "It's a walk along the stream past lantern sculptures, so it's best after dark. The wind by the water is cold, so bring gloves and a scarf.",
+            "The organizer's site doesn't list an entry fee for the market or the lantern festival. Check the signs on site for any programs that charge."
+          ],
+          "photo": "lanterns",
+          "caption": "Lantern sculptures on Cheonggyecheon"
+        },
+        {
+          "h": "Skating at Seoul Plaza for 1,000 won",
+          "p": [
+            "The Seoul Plaza ice rink is open from 18 December to 9 February 2027. Hours are 10:00–21:30 from Sunday to Thursday, and until 00:30 the next day on Fridays and Saturdays. On Christmas Eve and 31 December it stays open until 01:00.",
+            "A ticket costs 1,000 won and includes skates, a helmet and knee pads. You can book online in advance or buy a ticket on site.",
+            "Seoul Plaza is right outside Exit 5 of City Hall Station on Line 1. From Exit 1-1 of Euljiro 1-ga Station on Line 2, it's about 200 m on foot."
+          ],
+          "photo": "rink",
+          "caption": "Seoul Plaza ice rink at night"
+        },
+        {
+          "h": "The New Year's Eve bell at Bosingak",
+          "p": [
+            "On the night of 31 December, the bell-ringing ceremony takes place around Bosingak in Jongno. According to the organizer, it runs from 23:15 to 00:25, with a pre-show, New Year greetings, 33 strikes of the bell and a celebration performance.",
+            "Last year, trains did not stop at Jonggak Station from 23:00 on 31 December to 01:00, and people were directed to nearby stations such as City Hall. This year's transport plan hasn't been announced yet, so check the Seoul city notice before you go.",
+            "The area around Bosingak gets very crowded with people welcoming the new year. Arrive early and plan your way back in advance."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak at night"
+        }
+      ],
+      "box": [
+        {
+          "k": "When",
+          "v": [
+            "Gwanghwamun Market and Seoul Light Gwanghwamun: 11 Dec – 10 Jan 2027",
+            "Seoul Lantern Festival: 11 Dec – 31 Jan 2027",
+            "Seoul Plaza ice rink: 18 Dec – 9 Feb 2027",
+            "New Year's Eve bell: 31 Dec, 23:15–00:25"
+          ]
+        },
+        {
+          "k": "Hours",
+          "v": [
+            "Gwanghwamun Market 17:30–22:00 (until 22:30 Fri–Sat)",
+            "Seoul Light Gwanghwamun 17:30–21:30 (until 22:00 Fri–Sat)",
+            "Seoul Lantern Festival 18:00–23:00",
+            "Ice rink 10:00–21:30 (until 00:30 next day Fri–Sat)"
+          ]
+        },
+        {
+          "k": "Price",
+          "v": [
+            "Seoul Plaza ice rink 1,000 won (skates, helmet and knee pads included)"
+          ]
+        },
+        {
+          "k": "Getting there",
+          "v": [
+            "Seoul Plaza: right outside Exit 5, City Hall Station, Line 1"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Check routes, fares and last trains on the Subway map. It's free."
+          ]
+        }
+      ],
+      "outro": "Go after dark and dress warmly. This is when Seoul's winter evenings are at their brightest.",
+      "sources": [
+        "Seoul Winter Festival official site, festival programs (checked 6 December 2026)",
+        "Seoul Winter Festival opening ceremony schedule change notice (5 November 2026, checked 6 December 2026)",
+        "Seoul Plaza directions (checked 6 December 2026)",
+        "Seoul Metropolitan Government Bosingak bell guide and Media Hub (2025 event, checked 9 November 2026)"
+      ],
+      "credit": "Photos: Korea Tourism Organization · Steve46814 (CC BY-SA 3.0)"
+    },
+    "ja": {
+      "title": "ソウル都心の冬のお祭りが、12月11日に点灯します",
+      "summary": "光化門マーケット、清渓川のソウル光ランタンフェスティバル、1,000ウォンのソウル広場スケートリンク、普信閣の除夜の鐘まで。日付と運営時間をまとめました。",
+      "hero_caption": "清渓川（チョンゲチョン）沿いに並ぶ光のランタン",
+      "lead": [
+        "12月11日（金）から、ソウルの都心で冬のお祭りが始まります。ソウル市が開くソウルウィンターフェスティバルは2027年1月31日まで続き、光化門広場と清渓川、ソウル広場が会場です。",
+        "3か所は歩いて行き来できるほど近い距離にあります。夕方のひとときで、マーケットと明かり、スケートリンクをまとめて回れます。イベントごとの日付と時間を順にまとめました。"
+      ],
+      "sections": [
+        {
+          "h": "光化門マーケットとソウルライト光化門",
+          "p": [
+            "光化門マーケットは12月11日から2027年1月10日まで、光化門広場の南側と世宗路公園一帯で開かれます。日曜日から木曜日は午後5時30分から夜10時まで、金曜日と土曜日は夜10時30分まで開いています。",
+            "同じ期間、光化門と広場の北側ではソウルライト光化門が開かれます。日曜日から木曜日は午後5時30分から9時30分まで、金曜日と土曜日は夜10時までです。11月に案内された時間より終了時刻が早まっているので、遅い時間に行く場合は時間を必ず確認してください。",
+            "もともと12月11日だった開幕式は、12月12日（土）に変更されました。マーケットとソウルライト光化門、ソウル光ランタンフェスティバルは、予定どおり12月11日から運営します。"
+          ],
+          "photo": "gwanghwamun",
+          "caption": "夜の光化門（クァンファムン）"
+        },
+        {
+          "h": "清渓川沿いを歩くソウル光ランタンフェスティバル",
+          "p": [
+            "ソウル光ランタンフェスティバルは12月11日から2027年1月31日まで、清渓川一帯で開かれます。点灯時間は毎日午後6時から夜11時までです。",
+            "水辺を歩きながらランタン作品を見るお祭りなので、日が暮れてから訪れるのがおすすめです。水辺は風が冷たいので、手袋とマフラーを用意してください。",
+            "マーケットとランタンフェスティバルの入場料は、主催者のウェブサイトに別途記載されていません。料金が必要なプログラムがあるかどうかは、現場の案内で確認してください。"
+          ],
+          "photo": "lanterns",
+          "caption": "清渓川（チョンゲチョン）のランタン作品"
+        },
+        {
+          "h": "1,000ウォンで滑れるソウル広場スケートリンク",
+          "p": [
+            "ソウル広場スケートリンクは12月18日から2027年2月9日まで開いています。日曜日から木曜日は午前10時から夜9時30分まで、金曜日と土曜日は翌日の0時30分までです。クリスマスイブと12月31日の夜は午前1時まで延長します。",
+            "利用料は1,000ウォンで、スケート靴とヘルメット、ひざ当ての貸し出しが含まれます。オンラインで事前に予約することも、現場でチケットを買うこともできます。",
+            "ソウル広場は、地下鉄1号線の市庁（シチョン）駅5番出口のすぐ前です。2号線の乙支路入口（ウルチロイックク）駅1-1番出口からは約200m歩きます。"
+          ],
+          "photo": "rink",
+          "caption": "夜のソウル広場スケートリンク"
+        },
+        {
+          "h": "新年を迎える普信閣の除夜の鐘",
+          "p": [
+            "12月31日の夜は、鍾路（チョンノ）の普信閣（ポシンガク）一帯で除夜の鐘の行事が開かれます。主催者の案内によると、夜11時15分から翌日の0時25分まで、事前公演と新年のあいさつ、33回の打鐘、祝賀公演が続きます。",
+            "昨年は12月31日の夜11時から午前1時まで、地下鉄が鍾閣（チョンガク）駅に停車せず、市庁駅など近くの駅を利用するよう案内がありました。今年の交通対策はまだ発表されていないので、行く前にソウル市の案内を確認してください。",
+            "普信閣の周辺は、新年を迎えようとする人たちでとても混み合います。早めに着いて、帰り道をあらかじめ決めておくと安心です。"
+          ],
+          "photo": "bell",
+          "caption": "夜の普信閣（ポシンガク）"
+        }
+      ],
+      "box": [
+        {
+          "k": "いつ",
+          "v": [
+            "光化門マーケット・ソウルライト光化門 12月11日〜2027年1月10日",
+            "ソウル光ランタンフェスティバル 12月11日〜2027年1月31日",
+            "ソウル広場スケートリンク 12月18日〜2027年2月9日",
+            "除夜の鐘 12月31日 23:15〜0:25"
+          ]
+        },
+        {
+          "k": "時間",
+          "v": [
+            "光化門マーケット 17:30〜22:00（金・土は22:30まで）",
+            "ソウルライト光化門 17:30〜21:30（金・土は22:00まで）",
+            "ソウル光ランタンフェスティバル 18:00〜23:00",
+            "スケートリンク 10:00〜21:30（金・土は翌日0:30まで）"
+          ]
+        },
+        {
+          "k": "料金",
+          "v": [
+            "ソウル広場スケートリンク 1,000ウォン（スケート靴・ヘルメット・ひざ当ての貸し出し込み）"
+          ]
+        },
+        {
+          "k": "行き方",
+          "v": [
+            "ソウル広場：1号線 市庁駅5番出口の前"
+          ]
+        },
+        {
+          "k": "トラビットでは",
+          "v": [
+            "「地下鉄路線図」で経路と運賃、終電の時間を確認できます。無料です。"
+          ]
+        }
+      ],
+      "outro": "日が暮れてから、暖かい服装で訪れてみてください。ソウルの冬の夕方が、いちばん明るくなる時間です。",
+      "sources": [
+        "ソウルウィンターフェスティバル公式ウェブサイト 各フェスティバル案内（2026年12月6日確認）",
+        "ソウルウィンターフェスティバル 開幕式日程変更のお知らせ（2026年11月5日、2026年12月6日確認）",
+        "ソウル広場 アクセス案内（2026年12月6日確認）",
+        "ソウル市 除夜の鐘案内・メディアハブ（2025年の行事基準、2026年11月9日確認）"
+      ],
+      "credit": "写真：韓国観光公社 · Steve46814（CC BY-SA 3.0）"
+    },
+    "de": {
+      "title": "Winterfestivals in Seoul: Ab dem 11. Dezember gehen die Lichter an",
+      "summary": "Gwanghwamun-Markt, Seoul Lantern Festival am Cheonggyecheon, die Eisbahn auf dem Seoul Plaza für 1.000 Won und die Glockenzeremonie am Bosingak. Hier finden Sie Termine und Öffnungszeiten.",
+      "hero_caption": "Laternen entlang des Cheonggyecheon",
+      "lead": [
+        "Ab Freitag, dem 11. Dezember, beginnen in der Seouler Innenstadt die Winterfestivals. Das Seoul Winter Festival der Stadt Seoul dauert bis zum 31. Januar 2027, Schauplätze sind der Gwanghwamun-Platz, der Cheonggyecheon und das Seoul Plaza.",
+        "Die drei Orte liegen so nah beieinander, dass Sie zu Fuß zwischen ihnen wechseln können. An einem Abend lassen sich Markt, Lichter und Eisbahn gemeinsam besuchen. Hier finden Sie Termine und Zeiten der einzelnen Veranstaltungen der Reihe nach."
+      ],
+      "sections": [
+        {
+          "h": "Gwanghwamun-Markt und Seoul Light Gwanghwamun",
+          "p": [
+            "Der Gwanghwamun-Markt findet vom 11. Dezember bis zum 10. Januar 2027 auf der Südseite des Gwanghwamun-Platzes und rund um den Sejongno-Park statt. Von Sonntag bis Donnerstag ist er von 17:30 bis 22:00 Uhr geöffnet, freitags und samstags bis 22:30 Uhr.",
+            "Im selben Zeitraum läuft am Gwanghwamun-Tor und auf der Nordseite des Platzes Seoul Light Gwanghwamun. Es ist von Sonntag bis Donnerstag von 17:30 bis 21:30 Uhr zu sehen, freitags und samstags bis 22:00 Uhr. Die Veranstaltung endet früher als die im November bekannt gegebenen Zeiten. Wenn Sie spät dorthin möchten, prüfen Sie daher unbedingt die Zeiten.",
+            "Die Eröffnungszeremonie, die ursprünglich am 11. Dezember stattfinden sollte, wurde auf Samstag, den 12. Dezember, verschoben. Der Markt, Seoul Light Gwanghwamun und das Seoul Lantern Festival beginnen wie geplant am 11. Dezember."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "Das Gwanghwamun-Tor bei Nacht"
+        },
+        {
+          "h": "Seoul Lantern Festival entlang des Cheonggyecheon",
+          "p": [
+            "Das Seoul Lantern Festival findet vom 11. Dezember bis zum 31. Januar 2027 am Cheonggyecheon statt. Die Laternen leuchten täglich von 18:00 bis 23:00 Uhr.",
+            "Bei diesem Festival gehen Sie am Wasser entlang und sehen Laternenkunstwerke, deshalb ist es nach Sonnenuntergang am schönsten. Am Wasser weht ein kalter Wind, nehmen Sie also Handschuhe und einen Schal mit.",
+            "Eintrittspreise für den Markt und das Laternenfestival sind auf der Website der Veranstalter nicht gesondert aufgeführt. Ob es Programme mit Gebühr gibt, erfahren Sie über die Hinweise vor Ort."
+          ],
+          "photo": "lanterns",
+          "caption": "Laternenkunstwerke am Cheonggyecheon"
+        },
+        {
+          "h": "Eislaufen auf dem Seoul Plaza für 1.000 Won",
+          "p": [
+            "Die Eisbahn auf dem Seoul Plaza ist vom 18. Dezember bis zum 9. Februar 2027 geöffnet. Von Sonntag bis Donnerstag gilt 10:00 bis 21:30 Uhr, freitags und samstags bis 0:30 Uhr am nächsten Tag. Am Heiligabend und am Abend des 31. Dezember ist bis 1:00 Uhr geöffnet.",
+            "Die Gebühr beträgt 1.000 Won und umfasst den Verleih von Schlittschuhen, Helm und Knieschonern. Sie können vorab online reservieren oder das Ticket vor Ort kaufen.",
+            "Das Seoul Plaza liegt direkt vor Ausgang 5 der Station City Hall (Linie 1). Vom Ausgang 1-1 der Station Euljiro 1-ga (Linie 2) sind es zu Fuß etwa 200 m."
+          ],
+          "photo": "rink",
+          "caption": "Die Eisbahn auf dem Seoul Plaza bei Nacht"
+        },
+        {
+          "h": "Die Glockenzeremonie am Bosingak zum neuen Jahr",
+          "p": [
+            "Am Abend des 31. Dezember findet rund um den Bosingak in Jongno die Glockenzeremonie zum Jahreswechsel statt. Laut den Veranstaltern folgen von 23:15 Uhr bis 0:25 Uhr am nächsten Tag ein Vorprogramm, Neujahrsgrüße, 33 Glockenschläge und ein Festprogramm.",
+            "Im vergangenen Jahr hielt die U-Bahn am 31. Dezember von 23:00 bis 1:00 Uhr nicht an der Station Jonggak, und es wurde empfohlen, nahe Stationen wie City Hall zu nutzen. Die Verkehrsmaßnahmen für dieses Jahr sind noch nicht bekannt gegeben, prüfen Sie daher vor dem Besuch die Hinweise der Stadt Seoul.",
+            "Rund um den Bosingak drängen sich sehr viele Menschen, die das neue Jahr begrüßen wollen. Wenn Sie früh ankommen und den Rückweg vorher festlegen, wird der Abend entspannter."
+          ],
+          "photo": "bell",
+          "caption": "Der Bosingak bei Nacht"
+        }
+      ],
+      "box": [
+        {
+          "k": "Wann",
+          "v": [
+            "Gwanghwamun-Markt und Seoul Light Gwanghwamun: 11. Dezember – 10. Januar 2027",
+            "Seoul Lantern Festival: 11. Dezember – 31. Januar 2027",
+            "Eisbahn Seoul Plaza: 18. Dezember – 9. Februar 2027",
+            "Glockenzeremonie: 31. Dezember, 23:15–0:25 Uhr"
+          ]
+        },
+        {
+          "k": "Zeiten",
+          "v": [
+            "Gwanghwamun-Markt 17:30–22:00 Uhr (Fr. und Sa. bis 22:30 Uhr)",
+            "Seoul Light Gwanghwamun 17:30–21:30 Uhr (Fr. und Sa. bis 22:00 Uhr)",
+            "Seoul Lantern Festival 18:00–23:00 Uhr",
+            "Eisbahn 10:00–21:30 Uhr (Fr. und Sa. bis 0:30 Uhr am nächsten Tag)"
+          ]
+        },
+        {
+          "k": "Preis",
+          "v": [
+            "Eisbahn Seoul Plaza 1.000 Won (Verleih von Schlittschuhen, Helm und Knieschonern inklusive)"
+          ]
+        },
+        {
+          "k": "Anfahrt",
+          "v": [
+            "Seoul Plaza: direkt vor Ausgang 5 der Station City Hall, Linie 1"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Im „U-Bahn-Plan“ sehen Sie Strecken, Preise und die Zeiten der letzten Züge. Er ist kostenlos."
+          ]
+        }
+      ],
+      "outro": "Gehen Sie nach Einbruch der Dunkelheit und kleiden Sie sich warm. Dann sind die Winterabende in Seoul am hellsten.",
+      "sources": [
+        "Offizielle Website des Seoul Winter Festival, Informationen zu den einzelnen Festivals (abgerufen am 6. Dezember 2026)",
+        "Hinweis zur Terminänderung der Eröffnungszeremonie des Seoul Winter Festival (5. November 2026, abgerufen am 6. Dezember 2026)",
+        "Anfahrt zum Seoul Plaza (abgerufen am 6. Dezember 2026)",
+        "Seoul Metropolitan Government, Informationen zur Glockenzeremonie und Media Hub (Veranstaltung 2025, abgerufen am 9. November 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Steve46814 (CC BY-SA 3.0)"
+    },
+    "es": {
+      "title": "Los festivales de invierno de Seúl encienden sus luces el 11 de diciembre",
+      "summary": "El mercado de Gwanghwamun, el Seoul Lantern Festival en Cheonggyecheon, la pista de patinaje de Seoul Plaza por 1.000 wones y la campanada de fin de año en Bosingak. Aquí tiene las fechas y los horarios.",
+      "hero_caption": "Faroles a lo largo de Cheonggyecheon",
+      "lead": [
+        "Desde el viernes 11 de diciembre empiezan los festivales de invierno en el centro de Seúl. El Seoul Winter Festival, organizado por el Ayuntamiento de Seúl, se prolonga hasta el 31 de enero de 2027 y tiene como escenarios la plaza de Gwanghwamun, Cheonggyecheon y Seoul Plaza.",
+        "Los tres lugares están tan cerca que se pueden recorrer a pie. En una sola tarde puede ver el mercado, las luces y la pista de patinaje. A continuación encontrará las fechas y los horarios de cada evento."
+      ],
+      "sections": [
+        {
+          "h": "Mercado de Gwanghwamun y Seoul Light Gwanghwamun",
+          "p": [
+            "El mercado de Gwanghwamun se celebra del 11 de diciembre al 10 de enero de 2027 en el lado sur de la plaza de Gwanghwamun y en los alrededores del parque Sejongno. De domingo a jueves abre de 17:30 a 22:00 y los viernes y sábados hasta las 22:30.",
+            "Durante las mismas fechas, Seoul Light Gwanghwamun ilumina la puerta de Gwanghwamun y el lado norte de la plaza. Es de 17:30 a 21:30 de domingo a jueves y hasta las 22:00 los viernes y sábados. Termina antes que el horario anunciado en noviembre, así que si piensa ir tarde, compruebe el horario.",
+            "La ceremonia de inauguración, prevista en un principio para el 11 de diciembre, se ha trasladado al sábado 12 de diciembre. El mercado, Seoul Light Gwanghwamun y el Seoul Lantern Festival empiezan el 11 de diciembre, tal como estaba previsto."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "La puerta de Gwanghwamun de noche"
+        },
+        {
+          "h": "Seoul Lantern Festival a lo largo de Cheonggyecheon",
+          "p": [
+            "El Seoul Lantern Festival se celebra en Cheonggyecheon del 11 de diciembre al 31 de enero de 2027. Los faroles se encienden todos los días de 18:00 a 23:00.",
+            "Es un festival para pasear junto al agua y ver obras de faroles, por lo que conviene ir después de la puesta de sol. Junto al agua hace viento frío, así que lleve guantes y bufanda.",
+            "El sitio web de los organizadores no indica un precio de entrada para el mercado ni para el festival de faroles. Para saber si algún programa tiene coste, consulte los carteles informativos en el lugar."
+          ],
+          "photo": "lanterns",
+          "caption": "Obras de faroles en Cheonggyecheon"
+        },
+        {
+          "h": "Patinar en Seoul Plaza por 1.000 wones",
+          "p": [
+            "La pista de patinaje de Seoul Plaza abre del 18 de diciembre al 9 de febrero de 2027. De domingo a jueves el horario es de 10:00 a 21:30 y los viernes y sábados hasta las 0:30 del día siguiente. En Nochebuena y la noche del 31 de diciembre se prolonga hasta la 1:00.",
+            "La entrada cuesta 1.000 wones e incluye el alquiler de patines, casco y rodilleras. Puede reservar por internet con antelación o sacar la entrada en el lugar.",
+            "Seoul Plaza está justo frente a la salida 5 de la estación City Hall (línea 1). Desde la salida 1-1 de la estación Euljiro 1-ga (línea 2) hay unos 200 m a pie."
+          ],
+          "photo": "rink",
+          "caption": "La pista de patinaje de Seoul Plaza de noche"
+        },
+        {
+          "h": "La campanada de fin de año en Bosingak",
+          "p": [
+            "La noche del 31 de diciembre se celebra la ceremonia de la campana de fin de año en los alrededores de Bosingak, en Jongno. Según los organizadores, de las 23:15 a las 0:25 del día siguiente habrá un espectáculo previo, felicitaciones de Año Nuevo, 33 campanadas y un espectáculo de celebración.",
+            "El año pasado, entre las 23:00 del 31 de diciembre y la 1:00, el metro no se detuvo en la estación Jonggak y se recomendó usar estaciones cercanas como City Hall. Las medidas de transporte de este año aún no se han anunciado, así que antes de ir consulte los avisos del Ayuntamiento de Seúl.",
+            "Los alrededores de Bosingak se llenan de gente que quiere recibir el nuevo año. Si llega temprano y decide de antemano cómo volverá, estará más tranquilo."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak de noche"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cuándo",
+          "v": [
+            "Mercado de Gwanghwamun y Seoul Light Gwanghwamun: del 11 de diciembre al 10 de enero de 2027",
+            "Seoul Lantern Festival: del 11 de diciembre al 31 de enero de 2027",
+            "Pista de patinaje de Seoul Plaza: del 18 de diciembre al 9 de febrero de 2027",
+            "Campanada de fin de año: 31 de diciembre, 23:15–0:25"
+          ]
+        },
+        {
+          "k": "Horarios",
+          "v": [
+            "Mercado de Gwanghwamun 17:30–22:00 (viernes y sábados hasta las 22:30)",
+            "Seoul Light Gwanghwamun 17:30–21:30 (viernes y sábados hasta las 22:00)",
+            "Seoul Lantern Festival 18:00–23:00",
+            "Pista de patinaje 10:00–21:30 (viernes y sábados hasta las 0:30 del día siguiente)"
+          ]
+        },
+        {
+          "k": "Precio",
+          "v": [
+            "Pista de patinaje de Seoul Plaza 1.000 wones (alquiler de patines, casco y rodilleras incluido)"
+          ]
+        },
+        {
+          "k": "Cómo llegar",
+          "v": [
+            "Seoul Plaza: justo frente a la salida 5 de la estación City Hall, línea 1"
+          ]
+        },
+        {
+          "k": "En Trabbit",
+          "v": [
+            "En el «Mapa del metro» puede consultar rutas, tarifas y horarios del último tren. Es gratuito."
+          ]
+        }
+      ],
+      "outro": "Vaya cuando haya anochecido y abríguese bien. Es el momento en que las tardes de invierno de Seúl brillan más.",
+      "sources": [
+        "Sitio web oficial del Seoul Winter Festival, información de cada festival (consultado el 6 de diciembre de 2026)",
+        "Aviso de cambio en el programa de la ceremonia de inauguración del Seoul Winter Festival (5 de noviembre de 2026, consultado el 6 de diciembre de 2026)",
+        "Cómo llegar a Seoul Plaza (consultado el 6 de diciembre de 2026)",
+        "Ayuntamiento de Seúl, información sobre la campanada de fin de año y Media Hub (evento de 2025, consultado el 9 de noviembre de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Steve46814 (CC BY-SA 3.0)"
+    },
+    "fr": {
+      "title": "Les festivals d'hiver de Séoul s'illuminent le 11 décembre",
+      "summary": "Le marché de Gwanghwamun, le Seoul Lantern Festival le long du Cheonggyecheon, la patinoire de Seoul Plaza à 1 000 wons et la cérémonie de la cloche à Bosingak. Voici les dates et les horaires.",
+      "hero_caption": "Des lanternes le long du Cheonggyecheon",
+      "lead": [
+        "À partir du vendredi 11 décembre, des festivals d'hiver animent le centre de Séoul. Le Seoul Winter Festival, organisé par la ville de Séoul, se poursuit jusqu'au 31 janvier 2027 et a pour scènes la place de Gwanghwamun, le Cheonggyecheon et Seoul Plaza.",
+        "Ces trois lieux sont assez proches pour passer de l'un à l'autre à pied. En une soirée, vous pouvez voir le marché, les lumières et la patinoire. Voici, l'un après l'autre, les dates et les horaires de chaque événement."
+      ],
+      "sections": [
+        {
+          "h": "Marché de Gwanghwamun et Seoul Light Gwanghwamun",
+          "p": [
+            "Le marché de Gwanghwamun a lieu du 11 décembre au 10 janvier 2027 sur le côté sud de la place de Gwanghwamun et autour du parc Sejongno. Il est ouvert de 17 h 30 à 22 h du dimanche au jeudi, et jusqu'à 22 h 30 le vendredi et le samedi.",
+            "Aux mêmes dates, Seoul Light Gwanghwamun illumine la porte de Gwanghwamun et le côté nord de la place, de 17 h 30 à 21 h 30 du dimanche au jeudi, et jusqu'à 22 h le vendredi et le samedi. L'horaire de fin est plus précoce que celui annoncé en novembre ; si vous comptez y aller tard, vérifiez bien les horaires.",
+            "La cérémonie d'ouverture, d'abord prévue le 11 décembre, a été reportée au samedi 12 décembre. Le marché, Seoul Light Gwanghwamun et le Seoul Lantern Festival commencent le 11 décembre comme prévu."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "La porte de Gwanghwamun de nuit"
+        },
+        {
+          "h": "Le Seoul Lantern Festival le long du Cheonggyecheon",
+          "p": [
+            "Le Seoul Lantern Festival se tient le long du Cheonggyecheon du 11 décembre au 31 janvier 2027. Les lanternes sont allumées tous les jours de 18 h à 23 h.",
+            "C'est un festival où l'on marche au bord de l'eau pour voir des créations lumineuses en lanternes ; il vaut mieux y aller après la tombée de la nuit. Le vent est froid près de l'eau, pensez à prendre des gants et une écharpe.",
+            "Le site des organisateurs n'indique pas de droit d'entrée pour le marché ni pour le festival de lanternes. Pour savoir si certains programmes sont payants, consultez les panneaux d'information sur place."
+          ],
+          "photo": "lanterns",
+          "caption": "Créations de lanternes sur le Cheonggyecheon"
+        },
+        {
+          "h": "Patiner à Seoul Plaza pour 1 000 wons",
+          "p": [
+            "La patinoire de Seoul Plaza est ouverte du 18 décembre au 9 février 2027. Les horaires sont de 10 h à 21 h 30 du dimanche au jeudi, et jusqu'à 0 h 30 le lendemain le vendredi et le samedi. La veille de Noël et la nuit du 31 décembre, elle reste ouverte jusqu'à 1 h.",
+            "Le tarif est de 1 000 wons et comprend la location des patins, du casque et des genouillères. Vous pouvez réserver en ligne à l'avance ou acheter votre billet sur place.",
+            "Seoul Plaza se trouve juste devant la sortie 5 de la station City Hall (ligne 1). Depuis la sortie 1-1 de la station Euljiro 1-ga (ligne 2), il faut marcher environ 200 m."
+          ],
+          "photo": "rink",
+          "caption": "La patinoire de Seoul Plaza de nuit"
+        },
+        {
+          "h": "La cérémonie de la cloche de Bosingak pour le Nouvel An",
+          "p": [
+            "La nuit du 31 décembre, la cérémonie de la cloche du Nouvel An a lieu autour de Bosingak, dans le quartier de Jongno. Selon les organisateurs, de 23 h 15 jusqu'à 0 h 25 le lendemain, elle comprend un spectacle d'ouverture, des vœux de bonne année, 33 coups de cloche et un spectacle de célébration.",
+            "L'an dernier, de 23 h le 31 décembre jusqu'à 1 h du matin, le métro ne s'arrêtait pas à la station Jonggak et il était conseillé d'utiliser des stations proches comme City Hall. Les mesures de transport de cette année n'ont pas encore été annoncées ; avant de partir, consultez les informations de la ville de Séoul.",
+            "Les abords de Bosingak sont très fréquentés par ceux qui veulent accueillir la nouvelle année. Arrivez tôt et choisissez à l'avance votre trajet de retour pour être plus tranquille."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak de nuit"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quand",
+          "v": [
+            "Marché de Gwanghwamun et Seoul Light Gwanghwamun : du 11 décembre au 10 janvier 2027",
+            "Seoul Lantern Festival : du 11 décembre au 31 janvier 2027",
+            "Patinoire de Seoul Plaza : du 18 décembre au 9 février 2027",
+            "Cérémonie de la cloche : 31 décembre, 23 h 15–0 h 25"
+          ]
+        },
+        {
+          "k": "Horaires",
+          "v": [
+            "Marché de Gwanghwamun 17 h 30–22 h (jusqu'à 22 h 30 le vendredi et le samedi)",
+            "Seoul Light Gwanghwamun 17 h 30–21 h 30 (jusqu'à 22 h le vendredi et le samedi)",
+            "Seoul Lantern Festival 18 h–23 h",
+            "Patinoire 10 h–21 h 30 (jusqu'à 0 h 30 le lendemain le vendredi et le samedi)"
+          ]
+        },
+        {
+          "k": "Tarif",
+          "v": [
+            "Patinoire de Seoul Plaza 1 000 wons (location des patins, du casque et des genouillères comprise)"
+          ]
+        },
+        {
+          "k": "Comment y aller",
+          "v": [
+            "Seoul Plaza : juste devant la sortie 5 de la station City Hall, ligne 1"
+          ]
+        },
+        {
+          "k": "Dans Trabbit",
+          "v": [
+            "Dans le « Plan du métro », vous pouvez consulter les trajets, les tarifs et les horaires des derniers trains. C'est gratuit."
+          ]
+        }
+      ],
+      "outro": "Allez-y après la tombée de la nuit, bien couvert. C'est le moment où les soirées d'hiver de Séoul sont les plus lumineuses.",
+      "sources": [
+        "Site officiel du Seoul Winter Festival, informations sur chaque festival (consulté le 6 décembre 2026)",
+        "Avis de changement du programme de la cérémonie d'ouverture du Seoul Winter Festival (5 novembre 2026, consulté le 6 décembre 2026)",
+        "Accès à Seoul Plaza (consulté le 6 décembre 2026)",
+        "Ville de Séoul, informations sur la cérémonie de la cloche et Media Hub (événement 2025, consulté le 9 novembre 2026)"
+      ],
+      "credit": "Photos : Korea Tourism Organization · Steve46814 (CC BY-SA 3.0)"
+    },
+    "id": {
+      "title": "Festival musim dingin di pusat Seoul menyala mulai 11 Desember",
+      "summary": "Pasar Gwanghwamun, Festival Lentera Seoul di Cheonggyecheon, arena seluncur es Seoul Plaza seharga 1.000 won, hingga lonceng malam tahun baru di Bosingak. Berikut tanggal dan jam bukanya.",
+      "hero_caption": "Lentera berjajar di sepanjang Cheonggyecheon",
+      "lead": [
+        "Mulai Jumat, 11 Desember, festival musim dingin hadir di pusat Kota Seoul. Seoul Winter Festival yang diselenggarakan Pemerintah Kota Seoul berlangsung hingga 31 Januari 2027, dengan Lapangan Gwanghwamun, Cheonggyecheon, dan Seoul Plaza sebagai lokasinya.",
+        "Ketiga tempat ini cukup dekat untuk dijelajahi dengan berjalan kaki. Dalam satu malam, Anda dapat melihat pasar, lampu-lampu, dan arena seluncur es sekaligus. Berikut tanggal dan jam setiap acara secara berurutan."
+      ],
+      "sections": [
+        {
+          "h": "Pasar Gwanghwamun dan Seoul Light Gwanghwamun",
+          "p": [
+            "Pasar Gwanghwamun diadakan pada 11 Desember hingga 10 Januari 2027 di sisi selatan Lapangan Gwanghwamun dan sekitar Taman Sejongno. Pasar buka pukul 17.30–22.00 dari hari Minggu sampai Kamis, dan sampai pukul 22.30 pada hari Jumat dan Sabtu.",
+            "Pada periode yang sama, Seoul Light Gwanghwamun diadakan di gerbang Gwanghwamun dan sisi utara lapangan. Acara ini berlangsung pukul 17.30–21.30 dari hari Minggu sampai Kamis, dan sampai pukul 22.00 pada hari Jumat dan Sabtu. Jam tutupnya lebih awal daripada jadwal yang diumumkan pada bulan November, jadi periksa jam bukanya jika Anda berencana datang larut malam.",
+            "Upacara pembukaan yang semula dijadwalkan pada 11 Desember dipindahkan ke hari Sabtu, 12 Desember. Pasar, Seoul Light Gwanghwamun, dan Festival Lentera Seoul tetap dimulai pada 11 Desember sesuai rencana."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "Gwanghwamun pada malam hari"
+        },
+        {
+          "h": "Festival Lentera Seoul menyusuri Cheonggyecheon",
+          "p": [
+            "Festival Lentera Seoul diadakan di sekitar Cheonggyecheon pada 11 Desember hingga 31 Januari 2027. Lentera menyala setiap hari pukul 18.00–23.00.",
+            "Festival ini dinikmati dengan berjalan menyusuri aliran air sambil melihat karya lentera, jadi sebaiknya datang setelah matahari terbenam. Angin di tepi air terasa dingin, jadi bawalah sarung tangan dan syal.",
+            "Situs web penyelenggara tidak mencantumkan tiket masuk untuk pasar maupun festival lentera. Jika ada program yang memungut biaya, periksa papan informasi di lokasi."
+          ],
+          "photo": "lanterns",
+          "caption": "Karya lentera di Cheonggyecheon"
+        },
+        {
+          "h": "Seluncur es di Seoul Plaza seharga 1.000 won",
+          "p": [
+            "Arena seluncur es Seoul Plaza buka pada 18 Desember hingga 9 Februari 2027. Jam bukanya pukul 10.00–21.30 dari hari Minggu sampai Kamis, dan sampai pukul 00.30 keesokan harinya pada hari Jumat dan Sabtu. Pada malam Natal dan malam 31 Desember, arena buka hingga pukul 01.00 dini hari.",
+            "Tiketnya 1.000 won, sudah termasuk sewa sepatu seluncur, helm, dan pelindung lutut. Anda dapat memesan secara daring terlebih dahulu atau membeli tiket di lokasi.",
+            "Seoul Plaza berada tepat di depan Pintu Keluar 5 Stasiun City Hall (Jalur 1). Dari Pintu Keluar 1-1 Stasiun Euljiro 1-ga (Jalur 2), jaraknya sekitar 200 m berjalan kaki."
+          ],
+          "photo": "rink",
+          "caption": "Arena seluncur es Seoul Plaza pada malam hari"
+        },
+        {
+          "h": "Lonceng malam tahun baru di Bosingak",
+          "p": [
+            "Pada malam 31 Desember, upacara membunyikan lonceng pergantian tahun diadakan di sekitar Bosingak, Jongno. Menurut penyelenggara, acara berlangsung pukul 23.15 hingga 00.25 keesokan harinya, dengan pertunjukan pembuka, ucapan tahun baru, 33 kali dentang lonceng, dan pertunjukan perayaan.",
+            "Tahun lalu, kereta bawah tanah tidak berhenti di Stasiun Jonggak pada 31 Desember pukul 23.00 hingga 01.00, dan pengunjung diarahkan ke stasiun terdekat seperti City Hall. Rencana lalu lintas tahun ini belum diumumkan, jadi periksa pengumuman Pemerintah Kota Seoul sebelum berangkat.",
+            "Kawasan sekitar Bosingak sangat ramai oleh orang yang ingin menyambut tahun baru. Datanglah lebih awal dan tentukan lebih dulu rute pulang Anda agar lebih tenang."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak pada malam hari"
+        }
+      ],
+      "box": [
+        {
+          "k": "Kapan",
+          "v": [
+            "Pasar Gwanghwamun dan Seoul Light Gwanghwamun: 11 Des – 10 Jan 2027",
+            "Festival Lentera Seoul: 11 Des – 31 Jan 2027",
+            "Arena seluncur es Seoul Plaza: 18 Des – 9 Feb 2027",
+            "Lonceng malam tahun baru: 31 Des, 23.15–00.25"
+          ]
+        },
+        {
+          "k": "Jam buka",
+          "v": [
+            "Pasar Gwanghwamun 17.30–22.00 (Jum–Sab sampai 22.30)",
+            "Seoul Light Gwanghwamun 17.30–21.30 (Jum–Sab sampai 22.00)",
+            "Festival Lentera Seoul 18.00–23.00",
+            "Arena seluncur es 10.00–21.30 (Jum–Sab sampai 00.30 keesokan harinya)"
+          ]
+        },
+        {
+          "k": "Biaya",
+          "v": [
+            "Arena seluncur es Seoul Plaza 1.000 won (termasuk sewa sepatu seluncur, helm, dan pelindung lutut)"
+          ]
+        },
+        {
+          "k": "Cara ke sana",
+          "v": [
+            "Seoul Plaza: tepat di depan Pintu Keluar 5 Stasiun City Hall, Jalur 1"
+          ]
+        },
+        {
+          "k": "Di Trabbit",
+          "v": [
+            "Di “Peta Jalur Kereta Bawah Tanah”, Anda dapat memeriksa rute, tarif, dan jam kereta terakhir. Fitur ini gratis."
+          ]
+        }
+      ],
+      "outro": "Datanglah setelah matahari terbenam dengan pakaian hangat. Inilah saat malam musim dingin di Seoul paling terang.",
+      "sources": [
+        "Situs web resmi Seoul Winter Festival, informasi rinci festival (diperiksa 6 Desember 2026)",
+        "Pengumuman perubahan jadwal upacara pembukaan Seoul Winter Festival (5 November 2026, diperiksa 6 Desember 2026)",
+        "Petunjuk arah ke Seoul Plaza (diperiksa 6 Desember 2026)",
+        "Panduan lonceng pergantian tahun Pemerintah Kota Seoul dan Media Hub (berdasarkan acara 2025, diperiksa 9 November 2026)"
+      ],
+      "credit": "Foto: Organisasi Pariwisata Korea · Steve46814 (CC BY-SA 3.0)"
+    },
+    "pt_br": {
+      "title": "Os festivais de inverno de Seul acendem as luzes em 11 de dezembro",
+      "summary": "O mercado de Gwanghwamun, o Seoul Lantern Festival em Cheonggyecheon, a pista de patinação de Seoul Plaza por 1.000 wones e o sino de fim de ano em Bosingak. Veja as datas e os horários.",
+      "hero_caption": "Lanternas ao longo de Cheonggyecheon",
+      "lead": [
+        "A partir de sexta-feira, 11 de dezembro, começam os festivais de inverno no centro de Seul. O Seoul Winter Festival, promovido pela prefeitura de Seul, vai até 31 de janeiro de 2027 e tem como palcos a praça Gwanghwamun, Cheonggyecheon e Seoul Plaza.",
+        "Os três lugares ficam perto o bastante para ir de um a outro a pé. Em uma só noite, dá para ver o mercado, as luzes e a pista de patinação. Veja a seguir as datas e os horários de cada evento."
+      ],
+      "sections": [
+        {
+          "h": "Mercado de Gwanghwamun e Seoul Light Gwanghwamun",
+          "p": [
+            "O mercado de Gwanghwamun acontece de 11 de dezembro a 10 de janeiro de 2027, no lado sul da praça Gwanghwamun e ao redor do parque Sejongno. De domingo a quinta-feira, funciona das 17h30 às 22h; às sextas e sábados, até as 22h30.",
+            "No mesmo período, o Seoul Light Gwanghwamun ilumina o portão de Gwanghwamun e o lado norte da praça, das 17h30 às 21h30 de domingo a quinta-feira e até as 22h às sextas e sábados. Ele termina mais cedo do que o horário divulgado em novembro, então, se pretende ir mais tarde, confirme o horário.",
+            "A cerimônia de abertura, que estava marcada para 11 de dezembro, foi adiada para sábado, 12 de dezembro. O mercado, o Seoul Light Gwanghwamun e o Seoul Lantern Festival começam em 11 de dezembro, como previsto."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "O portão de Gwanghwamun à noite"
+        },
+        {
+          "h": "Seoul Lantern Festival ao longo de Cheonggyecheon",
+          "p": [
+            "O Seoul Lantern Festival acontece em Cheonggyecheon de 11 de dezembro a 31 de janeiro de 2027. As lanternas ficam acesas todos os dias das 18h às 23h.",
+            "É um festival para caminhar à beira da água e ver obras feitas de lanternas, por isso é melhor ir depois que anoitece. O vento junto à água é frio; leve luvas e cachecol.",
+            "O site dos organizadores não informa preço de entrada para o mercado nem para o festival de lanternas. Para saber se algum programa é pago, confira os avisos no local."
+          ],
+          "photo": "lanterns",
+          "caption": "Obras de lanternas em Cheonggyecheon"
+        },
+        {
+          "h": "Patinar em Seoul Plaza por 1.000 wones",
+          "p": [
+            "A pista de patinação de Seoul Plaza funciona de 18 de dezembro a 9 de fevereiro de 2027. De domingo a quinta-feira, o horário é das 10h às 21h30; às sextas e sábados, até as 0h30 do dia seguinte. Na véspera de Natal e na noite de 31 de dezembro, funciona até a 1h.",
+            "A entrada custa 1.000 wones e inclui o aluguel de patins, capacete e joelheiras. Você pode reservar on-line com antecedência ou comprar o ingresso no local.",
+            "Seoul Plaza fica bem em frente à saída 5 da estação City Hall (linha 1). A partir da saída 1-1 da estação Euljiro 1-ga (linha 2), são cerca de 200 m a pé."
+          ],
+          "photo": "rink",
+          "caption": "A pista de patinação de Seoul Plaza à noite"
+        },
+        {
+          "h": "O sino de fim de ano em Bosingak",
+          "p": [
+            "Na noite de 31 de dezembro, a cerimônia do sino de fim de ano acontece nos arredores de Bosingak, em Jongno. Segundo os organizadores, das 23h15 até as 0h25 do dia seguinte, há uma apresentação prévia, mensagens de Ano-Novo, 33 badaladas e uma apresentação de comemoração.",
+            "No ano passado, das 23h de 31 de dezembro até a 1h, o metrô não parou na estação Jonggak e foi recomendado usar estações próximas, como City Hall. As medidas de transporte deste ano ainda não foram divulgadas, então, antes de ir, confira os avisos da prefeitura de Seul.",
+            "Os arredores de Bosingak ficam muito cheios de pessoas que querem receber o ano novo. Chegar cedo e definir de antemão o caminho de volta deixa tudo mais tranquilo."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak à noite"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quando",
+          "v": [
+            "Mercado de Gwanghwamun e Seoul Light Gwanghwamun: 11 de dezembro a 10 de janeiro de 2027",
+            "Seoul Lantern Festival: 11 de dezembro a 31 de janeiro de 2027",
+            "Pista de patinação de Seoul Plaza: 18 de dezembro a 9 de fevereiro de 2027",
+            "Sino de fim de ano: 31 de dezembro, 23h15–0h25"
+          ]
+        },
+        {
+          "k": "Horários",
+          "v": [
+            "Mercado de Gwanghwamun 17h30–22h (sextas e sábados até as 22h30)",
+            "Seoul Light Gwanghwamun 17h30–21h30 (sextas e sábados até as 22h)",
+            "Seoul Lantern Festival 18h–23h",
+            "Pista de patinação 10h–21h30 (sextas e sábados até as 0h30 do dia seguinte)"
+          ]
+        },
+        {
+          "k": "Preço",
+          "v": [
+            "Pista de patinação de Seoul Plaza 1.000 wones (aluguel de patins, capacete e joelheiras incluído)"
+          ]
+        },
+        {
+          "k": "Como chegar",
+          "v": [
+            "Seoul Plaza: bem em frente à saída 5 da estação City Hall, linha 1"
+          ]
+        },
+        {
+          "k": "No Trabbit",
+          "v": [
+            "No «Mapa do metrô», você confere trajetos, tarifas e horários do último trem. É gratuito."
+          ]
+        }
+      ],
+      "outro": "Vá depois que anoitecer e leve roupas quentes. É quando as noites de inverno de Seul ficam mais brilhantes.",
+      "sources": [
+        "Site oficial do Seoul Winter Festival, informações sobre cada festival (consultado em 6 de dezembro de 2026)",
+        "Aviso de mudança na programação da cerimônia de abertura do Seoul Winter Festival (5 de novembro de 2026, consultado em 6 de dezembro de 2026)",
+        "Como chegar a Seoul Plaza (consultado em 6 de dezembro de 2026)",
+        "Prefeitura de Seul, informações sobre o sino de fim de ano e Media Hub (evento de 2025, consultado em 9 de novembro de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization · Steve46814 (CC BY-SA 3.0)"
+    },
+    "ru": {
+      "title": "Зимние фестивали в центре Сеула зажгутся 11 декабря",
+      "summary": "Рынок Кванхвамун, Сеульский фестиваль фонарей на Чхонгечхон, каток на площади Сеул-плаза за 1000 вон и колокол в новогоднюю ночь в Босингак. Собрали даты и часы работы.",
+      "hero_caption": "Фонари вдоль Чхонгечхон",
+      "lead": [
+        "С пятницы, 11 декабря, в центре Сеула начинаются зимние фестивали. Сеульский зимний фестиваль, который проводит городская администрация, продлится до 31 января 2027 года. Его площадки — площадь Кванхвамун, Чхонгечхон и Сеул-плаза.",
+        "Эти три места расположены так близко, что между ними можно ходить пешком. За один вечер можно посмотреть и рынок, и иллюминацию, и каток. Ниже по порядку даты и часы работы каждого события."
+      ],
+      "sections": [
+        {
+          "h": "Рынок Кванхвамун и «Сеул Лайт Кванхвамун»",
+          "p": [
+            "Рынок Кванхвамун работает с 11 декабря до 10 января 2027 года на южной стороне площади Кванхвамун и вокруг парка Седжонно. С воскресенья по четверг он открыт с 17:30 до 22:00, а в пятницу и субботу — до 22:30.",
+            "В те же даты на воротах Кванхвамун и северной стороне площади проходит «Сеул Лайт Кванхвамун». С воскресенья по четверг он работает с 17:30 до 21:30, а в пятницу и субботу — до 22:00. Закрытие теперь раньше, чем в расписании, опубликованном в ноябре, поэтому если собираетесь прийти поздно, проверьте часы работы.",
+            "Церемония открытия, которая изначально планировалась на 11 декабря, перенесена на субботу, 12 декабря. Рынок, «Сеул Лайт Кванхвамун» и Сеульский фестиваль фонарей начинают работу 11 декабря, как и планировалось."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "Ворота Кванхвамун ночью"
+        },
+        {
+          "h": "Сеульский фестиваль фонарей вдоль Чхонгечхон",
+          "p": [
+            "Сеульский фестиваль фонарей проходит в районе Чхонгечхон с 11 декабря до 31 января 2027 года. Фонари горят каждый день с 18:00 до 23:00.",
+            "Фестиваль устроен как прогулка вдоль воды с осмотром композиций из фонарей, поэтому лучше приходить после захода солнца. У воды дует холодный ветер, так что возьмите перчатки и шарф.",
+            "На сайте организаторов плата за вход на рынок и фестиваль фонарей не указана. Если какие-то программы платные, уточните это на месте."
+          ],
+          "photo": "lanterns",
+          "caption": "Композиции из фонарей на Чхонгечхон"
+        },
+        {
+          "h": "Каток на Сеул-плаза за 1000 вон",
+          "p": [
+            "Каток на Сеул-плаза работает с 18 декабря до 9 февраля 2027 года. С воскресенья по четверг он открыт с 10:00 до 21:30, а в пятницу и субботу — до 00:30 следующего дня. В канун Рождества и 31 декабря каток работает до 01:00.",
+            "Билет стоит 1000 вон, в него входит прокат коньков, шлема и защиты для коленей. Можно заранее забронировать билет онлайн или купить его на месте.",
+            "Сеул-плаза находится прямо у выхода 5 станции Сити-холл (линия 1). От выхода 1-1 станции Ыльджиро 1-га (линия 2) идти около 200 м."
+          ],
+          "photo": "rink",
+          "caption": "Каток на Сеул-плаза ночью"
+        },
+        {
+          "h": "Новогодний колокол в Босингак",
+          "p": [
+            "Поздним вечером 31 декабря в районе павильона Босингак в Чонно проходит церемония боя новогоднего колокола. По информации организаторов, с 23:15 до 00:25 следующего дня будут проходить предварительное выступление, новогоднее поздравление, 33 удара колокола и праздничный концерт.",
+            "В прошлом году с 23:00 31 декабря до 01:00 поезда метро не останавливались на станции Чонгак, а пассажирам предлагали пользоваться ближайшими станциями, например Сити-холл. Транспортные меры на этот год ещё не объявлены, поэтому перед поездкой проверьте информацию городской администрации Сеула.",
+            "Вокруг Босингак очень многолюдно: сюда приходят встречать Новый год. Приезжайте пораньше и заранее продумайте, как будете возвращаться."
+          ],
+          "photo": "bell",
+          "caption": "Босингак ночью"
+        }
+      ],
+      "box": [
+        {
+          "k": "Когда",
+          "v": [
+            "Рынок Кванхвамун и «Сеул Лайт Кванхвамун»: 11 дек. – 10 янв. 2027",
+            "Сеульский фестиваль фонарей: 11 дек. – 31 янв. 2027",
+            "Каток на Сеул-плаза: 18 дек. – 9 февр. 2027",
+            "Новогодний колокол: 31 дек., 23:15–00:25"
+          ]
+        },
+        {
+          "k": "Часы работы",
+          "v": [
+            "Рынок Кванхвамун 17:30–22:00 (пт и сб до 22:30)",
+            "«Сеул Лайт Кванхвамун» 17:30–21:30 (пт и сб до 22:00)",
+            "Сеульский фестиваль фонарей 18:00–23:00",
+            "Каток 10:00–21:30 (пт и сб до 00:30 следующего дня)"
+          ]
+        },
+        {
+          "k": "Стоимость",
+          "v": [
+            "Каток на Сеул-плаза 1000 вон (прокат коньков, шлема и защиты для коленей включён)"
+          ]
+        },
+        {
+          "k": "Как добраться",
+          "v": [
+            "Сеул-плаза: прямо у выхода 5 станции Сити-холл, линия 1"
+          ]
+        },
+        {
+          "k": "В Trabbit",
+          "v": [
+            "В «Схеме метро» можно посмотреть маршрут, стоимость проезда и время последних поездов. Это бесплатно."
+          ]
+        }
+      ],
+      "outro": "Приходите после захода солнца и одевайтесь теплее. Именно тогда зимние вечера в Сеуле самые яркие.",
+      "sources": [
+        "Официальный сайт Сеульского зимнего фестиваля, сведения о фестивалях (проверено 6 декабря 2026 года)",
+        "Объявление о переносе церемонии открытия Сеульского зимнего фестиваля (5 ноября 2026 года, проверено 6 декабря 2026 года)",
+        "Как добраться до Сеул-плаза (проверено 6 декабря 2026 года)",
+        "Информация о церемонии боя новогоднего колокола от городской администрации Сеула и Медиахаб (по мероприятию 2025 года, проверено 9 ноября 2026 года)"
+      ],
+      "credit": "Фото: Корейская туристическая организация · Steve46814 (CC BY-SA 3.0)"
+    },
+    "th": {
+      "title": "เทศกาลฤดูหนาวใจกลางโซล เปิดไฟวันที่ 11 ธันวาคม",
+      "summary": "ตลาดกวางฮวามุน เทศกาลโคมไฟโซลริมคลองชองกเยชอน ลานสเก็ตน้ำแข็งโซลพลาซ่าราคา 1,000 วอน และพิธีตีระฆังส่งท้ายปีเก่าที่โพชินกัก รวบรวมวันและเวลาเปิดให้แล้ว",
+      "hero_caption": "โคมไฟที่ประดับเรียงรายริมคลองชองกเยชอน",
+      "lead": [
+        "ตั้งแต่วันศุกร์ที่ 11 ธันวาคม เทศกาลฤดูหนาวจะเริ่มขึ้นใจกลางกรุงโซล เทศกาลโซลวินเทอร์เฟสติวัลที่จัดโดยกรุงโซลจะดำเนินไปจนถึงวันที่ 31 มกราคม 2027 โดยมีลานกวางฮวามุน คลองชองกเยชอน และโซลพลาซ่าเป็นสถานที่จัดงาน",
+        "ทั้งสามแห่งอยู่ใกล้กันพอจะเดินไปมาได้ ช่วงเย็นเพียงครั้งเดียวก็เดินดูทั้งตลาด แสงไฟ และลานสเก็ตได้ครบ ด้านล่างนี้สรุปวันและเวลาของแต่ละงานไว้ตามลำดับ"
+      ],
+      "sections": [
+        {
+          "h": "ตลาดกวางฮวามุนและซอลไลท์กวางฮวามุน",
+          "p": [
+            "ตลาดกวางฮวามุนจัดตั้งแต่วันที่ 11 ธันวาคม ถึง 10 มกราคม 2027 บริเวณด้านใต้ของลานกวางฮวามุนและสวนเซจงโน เปิดวันอาทิตย์ถึงวันพฤหัสบดีตั้งแต่ 17:30 ถึง 22:00 น. และวันศุกร์กับวันเสาร์เปิดถึง 22:30 น.",
+            "ในช่วงเวลาเดียวกัน ที่ประตูกวางฮวามุนและด้านเหนือของลานจะมีงานซอลไลท์กวางฮวามุน วันอาทิตย์ถึงวันพฤหัสบดีตั้งแต่ 17:30 ถึง 21:30 น. และวันศุกร์กับวันเสาร์ถึง 22:00 น. เวลาปิดเร็วขึ้นกว่าที่ประกาศไว้ในเดือนพฤศจิกายน หากจะไปช่วงดึก โปรดตรวจสอบเวลาให้แน่ใจ",
+            "พิธีเปิดงานซึ่งเดิมกำหนดวันที่ 11 ธันวาคม ถูกเลื่อนไปเป็นวันเสาร์ที่ 12 ธันวาคม ส่วนตลาด ซอลไลท์กวางฮวามุน และเทศกาลโคมไฟโซลยังเริ่มตามกำหนดเดิมในวันที่ 11 ธันวาคม"
+          ],
+          "photo": "gwanghwamun",
+          "caption": "ประตูกวางฮวามุนยามค่ำคืน"
+        },
+        {
+          "h": "เทศกาลโคมไฟโซลที่เดินเล่นไปตามคลองชองกเยชอน",
+          "p": [
+            "เทศกาลโคมไฟโซลจัดตั้งแต่วันที่ 11 ธันวาคม ถึง 31 มกราคม 2027 บริเวณคลองชองกเยชอน เปิดไฟทุกวันตั้งแต่ 18:00 ถึง 23:00 น.",
+            "เป็นเทศกาลที่เดินชมโคมไฟไปตามสายน้ำ จึงเหมาะกับช่วงหลังพระอาทิตย์ตก ริมน้ำลมเย็น อย่าลืมเตรียมถุงมือและผ้าพันคอ",
+            "เว็บไซต์ของผู้จัดงานไม่ได้ระบุค่าเข้าชมของตลาดและเทศกาลโคมไฟไว้แยกต่างหาก หากต้องการทราบว่ามีกิจกรรมที่เก็บค่าใช้จ่ายหรือไม่ โปรดดูป้ายประกาศหน้างาน"
+          ],
+          "photo": "lanterns",
+          "caption": "ผลงานโคมไฟริมคลองชองกเยชอน"
+        },
+        {
+          "h": "ลานสเก็ตน้ำแข็งโซลพลาซ่า เล่นได้ในราคา 1,000 วอน",
+          "p": [
+            "ลานสเก็ตน้ำแข็งโซลพลาซ่าเปิดตั้งแต่วันที่ 18 ธันวาคม ถึง 9 กุมภาพันธ์ 2027 วันอาทิตย์ถึงวันพฤหัสบดีเปิด 10:00 ถึง 21:30 น. วันศุกร์และวันเสาร์เปิดถึง 00:30 น. ของวันถัดไป คืนวันคริสต์มาสอีฟและคืนวันที่ 31 ธันวาคมขยายเวลาถึง 01:00 น.",
+            "ค่าเข้าใช้ 1,000 วอน รวมค่าเช่ารองเท้าสเก็ต หมวกกันน็อก และสนับเข่า จองล่วงหน้าทางออนไลน์ได้ หรือจะซื้อบัตรที่หน้างานก็ได้",
+            "โซลพลาซ่าอยู่ตรงหน้าทางออก 5 ของสถานีซิตี้ฮอลล์ สาย 1 ถ้าใช้ทางออก 1-1 ของสถานีอึลจีโรอิพกู สาย 2 เดินประมาณ 200 เมตร"
+          ],
+          "photo": "rink",
+          "caption": "ลานสเก็ตน้ำแข็งโซลพลาซ่ายามค่ำคืน"
+        },
+        {
+          "h": "พิธีตีระฆังส่งท้ายปีเก่าที่โพชินกัก",
+          "p": [
+            "คืนวันที่ 31 ธันวาคม จะมีพิธีตีระฆังส่งท้ายปีเก่าบริเวณโพชินกักในย่านจงโน ตามที่ผู้จัดงานแจ้ง ตั้งแต่ 23:15 น. ถึง 00:25 น. ของวันถัดไป จะมีการแสดงเปิดงาน คำอวยพรปีใหม่ การตีระฆัง 33 ครั้ง และการแสดงฉลอง",
+            "เมื่อปีที่แล้ว ตั้งแต่ 23:00 น. ของวันที่ 31 ธันวาคม ถึง 01:00 น. รถไฟใต้ดินไม่จอดที่สถานีจงกัก และมีประกาศให้ใช้สถานีใกล้เคียง เช่น สถานีซิตี้ฮอลล์ ปีนี้ยังไม่มีการประกาศมาตรการด้านการจราจร โปรดตรวจสอบประกาศของกรุงโซลก่อนไป",
+            "บริเวณรอบโพชินกักแน่นมากด้วยผู้คนที่มารอต้อนรับปีใหม่ ไปถึงตั้งแต่เนิ่นๆ และวางแผนเส้นทางขากลับไว้ล่วงหน้าจะสบายใจกว่า"
+          ],
+          "photo": "bell",
+          "caption": "โพชินกักยามค่ำคืน"
+        }
+      ],
+      "box": [
+        {
+          "k": "เมื่อไร",
+          "v": [
+            "ตลาดกวางฮวามุน·ซอลไลท์กวางฮวามุน 11 ธ.ค. ถึง 10 ม.ค. 2027",
+            "เทศกาลโคมไฟโซล 11 ธ.ค. ถึง 31 ม.ค. 2027",
+            "ลานสเก็ตน้ำแข็งโซลพลาซ่า 18 ธ.ค. ถึง 9 ก.พ. 2027",
+            "พิธีตีระฆังส่งท้ายปีเก่า 31 ธ.ค. 23:15 ถึง 0:25"
+          ]
+        },
+        {
+          "k": "เวลา",
+          "v": [
+            "ตลาดกวางฮวามุน 17:30 ถึง 22:00 (ศุกร์-เสาร์ถึง 22:30)",
+            "ซอลไลท์กวางฮวามุน 17:30 ถึง 21:30 (ศุกร์-เสาร์ถึง 22:00)",
+            "เทศกาลโคมไฟโซล 18:00 ถึง 23:00",
+            "ลานสเก็ต 10:00 ถึง 21:30 (ศุกร์-เสาร์ถึง 0:30 ของวันถัดไป)"
+          ]
+        },
+        {
+          "k": "ค่าใช้จ่าย",
+          "v": [
+            "ลานสเก็ตน้ำแข็งโซลพลาซ่า 1,000 วอน (รวมค่าเช่ารองเท้าสเก็ต หมวกกันน็อก และสนับเข่า)"
+          ]
+        },
+        {
+          "k": "การเดินทาง",
+          "v": [
+            "โซลพลาซ่า: หน้าทางออก 5 สถานีซิตี้ฮอลล์ สาย 1"
+          ]
+        },
+        {
+          "k": "ใน Trabbit",
+          "v": [
+            "ดูเส้นทาง ค่าโดยสาร และเวลารถไฟเที่ยวสุดท้ายได้ใน “แผนที่รถไฟฟ้าใต้ดิน” ใช้ฟรี"
+          ]
+        }
+      ],
+      "outro": "ลองไปชมหลังพระอาทิตย์ตก และแต่งตัวให้อบอุ่น นี่คือช่วงเวลาที่ค่ำคืนฤดูหนาวของโซลสว่างไสวที่สุด",
+      "sources": [
+        "เว็บไซต์ทางการโซลวินเทอร์เฟสติวัล ข้อมูลเทศกาลแต่ละงาน (ตรวจสอบเมื่อ 6 ธันวาคม 2026)",
+        "โซลวินเทอร์เฟสติวัล ประกาศเปลี่ยนกำหนดการพิธีเปิดงาน (5 พฤศจิกายน 2026 ตรวจสอบเมื่อ 6 ธันวาคม 2026)",
+        "โซลพลาซ่า การเดินทาง (ตรวจสอบเมื่อ 6 ธันวาคม 2026)",
+        "กรุงโซล ข้อมูลพิธีตีระฆังส่งท้ายปีเก่า·มีเดียฮับ (อ้างอิงงานปี 2025 ตรวจสอบเมื่อ 9 พฤศจิกายน 2026)"
+      ],
+      "credit": "ภาพถ่าย: องค์การการท่องเที่ยวแห่งเกาหลี · Steve46814 (CC BY-SA 3.0)"
+    },
+    "vi": {
+      "title": "Lễ hội mùa đông ở trung tâm Seoul sẽ thắp sáng từ ngày 11 tháng 12",
+      "summary": "Chợ Gwanghwamun, Lễ hội đèn lồng Seoul bên suối Cheonggyecheon, sân trượt băng Seoul Plaza giá 1.000 won và lễ đánh chuông giao thừa ở Bosingak. Dưới đây là ngày và giờ hoạt động.",
+      "hero_caption": "Đèn lồng dọc suối Cheonggyecheon",
+      "lead": [
+        "Từ thứ Sáu, ngày 11 tháng 12, các lễ hội mùa đông bắt đầu ở trung tâm Seoul. Lễ hội mùa đông Seoul do Chính quyền thành phố Seoul tổ chức kéo dài đến ngày 31 tháng 1 năm 2027, với Quảng trường Gwanghwamun, Cheonggyecheon và Seoul Plaza là các địa điểm.",
+        "Ba nơi này gần nhau đến mức có thể đi bộ giữa chúng. Chỉ trong một buổi tối, bạn có thể xem chợ, đèn trang trí và sân trượt băng. Dưới đây là ngày và giờ của từng sự kiện theo thứ tự."
+      ],
+      "sections": [
+        {
+          "h": "Chợ Gwanghwamun và Seoul Light Gwanghwamun",
+          "p": [
+            "Chợ Gwanghwamun mở từ ngày 11 tháng 12 đến ngày 10 tháng 1 năm 2027 ở phía nam Quảng trường Gwanghwamun và khu vực quanh Công viên Sejongno. Chợ mở cửa từ 17:30 đến 22:00 từ Chủ nhật đến thứ Năm, và đến 22:30 vào thứ Sáu và thứ Bảy.",
+            "Trong cùng thời gian, Seoul Light Gwanghwamun diễn ra tại cổng Gwanghwamun và phía bắc quảng trường. Sự kiện diễn ra từ 17:30 đến 21:30 từ Chủ nhật đến thứ Năm, và đến 22:00 vào thứ Sáu và thứ Bảy. Giờ kết thúc sớm hơn so với lịch được công bố hồi tháng 11, vì vậy hãy kiểm tra giờ hoạt động nếu bạn định đến muộn.",
+            "Lễ khai mạc ban đầu dự kiến vào ngày 11 tháng 12 đã được dời sang thứ Bảy, ngày 12 tháng 12. Chợ, Seoul Light Gwanghwamun và Lễ hội đèn lồng Seoul vẫn bắt đầu vào ngày 11 tháng 12 như kế hoạch."
+          ],
+          "photo": "gwanghwamun",
+          "caption": "Cổng Gwanghwamun về đêm"
+        },
+        {
+          "h": "Lễ hội đèn lồng Seoul dọc suối Cheonggyecheon",
+          "p": [
+            "Lễ hội đèn lồng Seoul diễn ra quanh khu vực Cheonggyecheon từ ngày 11 tháng 12 đến ngày 31 tháng 1 năm 2027. Đèn được thắp sáng mỗi ngày từ 18:00 đến 23:00.",
+            "Đây là lễ hội để đi bộ dọc dòng nước và ngắm các tác phẩm đèn lồng, nên đi sau khi trời tối sẽ phù hợp hơn. Gió ven nước khá lạnh, vì vậy hãy mang theo găng tay và khăn quàng cổ.",
+            "Trang web của đơn vị tổ chức không ghi giá vé vào cửa cho chợ và lễ hội đèn lồng. Nếu có chương trình thu phí, hãy xem thông báo tại chỗ."
+          ],
+          "photo": "lanterns",
+          "caption": "Các tác phẩm đèn lồng ở Cheonggyecheon"
+        },
+        {
+          "h": "Trượt băng ở Seoul Plaza với giá 1.000 won",
+          "p": [
+            "Sân trượt băng Seoul Plaza mở cửa từ ngày 18 tháng 12 đến ngày 9 tháng 2 năm 2027. Giờ mở cửa là 10:00–21:30 từ Chủ nhật đến thứ Năm, và đến 00:30 ngày hôm sau vào thứ Sáu và thứ Bảy. Vào đêm Giáng sinh và đêm ngày 31 tháng 12, sân mở cửa đến 01:00 sáng.",
+            "Giá vé là 1.000 won, đã bao gồm thuê giày trượt, mũ bảo hiểm và đồ bảo vệ đầu gối. Bạn có thể đặt trước trực tuyến hoặc mua vé tại chỗ.",
+            "Seoul Plaza nằm ngay trước Cửa ra số 5 của ga City Hall (tuyến 1). Từ Cửa ra 1-1 của ga Euljiro 1-ga (tuyến 2), bạn đi bộ khoảng 200 m."
+          ],
+          "photo": "rink",
+          "caption": "Sân trượt băng Seoul Plaza về đêm"
+        },
+        {
+          "h": "Lễ đánh chuông giao thừa ở Bosingak",
+          "p": [
+            "Vào đêm ngày 31 tháng 12, lễ đánh chuông giao thừa diễn ra quanh Bosingak ở Jongno. Theo thông tin của đơn vị tổ chức, từ 23:15 đến 00:25 ngày hôm sau sẽ có phần biểu diễn mở màn, lời chúc mừng năm mới, 33 tiếng chuông và chương trình biểu diễn chúc mừng.",
+            "Năm ngoái, từ 23:00 ngày 31 tháng 12 đến 01:00, tàu điện ngầm không dừng ở ga Jonggak và người dân được hướng dẫn dùng các ga gần đó như City Hall. Kế hoạch giao thông năm nay chưa được công bố, vì vậy hãy xem thông báo của Chính quyền thành phố Seoul trước khi đi.",
+            "Khu vực quanh Bosingak rất đông người đến đón năm mới. Hãy đến sớm và định sẵn đường về để thấy yên tâm hơn."
+          ],
+          "photo": "bell",
+          "caption": "Bosingak về đêm"
+        }
+      ],
+      "box": [
+        {
+          "k": "Khi nào",
+          "v": [
+            "Chợ Gwanghwamun và Seoul Light Gwanghwamun: 11/12 – 10/1/2027",
+            "Lễ hội đèn lồng Seoul: 11/12 – 31/1/2027",
+            "Sân trượt băng Seoul Plaza: 18/12 – 9/2/2027",
+            "Chuông giao thừa: 31/12, 23:15–00:25"
+          ]
+        },
+        {
+          "k": "Giờ hoạt động",
+          "v": [
+            "Chợ Gwanghwamun 17:30–22:00 (thứ Sáu, thứ Bảy đến 22:30)",
+            "Seoul Light Gwanghwamun 17:30–21:30 (thứ Sáu, thứ Bảy đến 22:00)",
+            "Lễ hội đèn lồng Seoul 18:00–23:00",
+            "Sân trượt băng 10:00–21:30 (thứ Sáu, thứ Bảy đến 00:30 ngày hôm sau)"
+          ]
+        },
+        {
+          "k": "Giá vé",
+          "v": [
+            "Sân trượt băng Seoul Plaza 1.000 won (đã gồm thuê giày trượt, mũ bảo hiểm và đồ bảo vệ đầu gối)"
+          ]
+        },
+        {
+          "k": "Cách đến",
+          "v": [
+            "Seoul Plaza: ngay trước Cửa ra số 5 ga City Hall, tuyến 1"
+          ]
+        },
+        {
+          "k": "Trong Trabbit",
+          "v": [
+            "Bạn có thể xem đường đi, giá vé và giờ tàu cuối ở “Sơ đồ tàu điện ngầm”. Tính năng này miễn phí."
+          ]
+        }
+      ],
+      "outro": "Hãy đến sau khi trời tối và mặc ấm. Đây là lúc buổi tối mùa đông ở Seoul sáng nhất.",
+      "sources": [
+        "Trang web chính thức của Lễ hội mùa đông Seoul, thông tin chi tiết về các lễ hội (kiểm tra ngày 6 tháng 12 năm 2026)",
+        "Thông báo thay đổi lịch lễ khai mạc Lễ hội mùa đông Seoul (5 tháng 11 năm 2026, kiểm tra ngày 6 tháng 12 năm 2026)",
+        "Hướng dẫn đường đến Seoul Plaza (kiểm tra ngày 6 tháng 12 năm 2026)",
+        "Hướng dẫn lễ đánh chuông giao thừa của Chính quyền thành phố Seoul và Media Hub (theo sự kiện năm 2025, kiểm tra ngày 9 tháng 11 năm 2026)"
+      ],
+      "credit": "Ảnh: Tổng cục Du lịch Hàn Quốc · Steve46814 (CC BY-SA 3.0)"
+    },
+    "zh_cn": {
+      "title": "首尔市中心的冬季庆典，12月11日亮灯",
+      "summary": "光化门市集、清溪川首尔灯笼节、1,000韩元的首尔广场滑冰场，还有普信阁除夕敲钟。日期和运营时间都整理好了。",
+      "hero_caption": "沿清溪川摆放的灯笼",
+      "lead": [
+        "从12月11日（周五）起，首尔市中心将开启冬季庆典。首尔市举办的首尔冬季庆典持续到2027年1月31日，光化门广场、清溪川和首尔广场是它的舞台。",
+        "这三个地方离得很近，可以步行往返。一个傍晚就能把市集、灯光和滑冰场一起逛完。下面按顺序整理了各活动的日期和时间。"
+      ],
+      "sections": [
+        {
+          "h": "光化门市集与首尔之光光化门",
+          "p": [
+            "光化门市集从12月11日到2027年1月10日，在光化门广场南侧和世宗路公园一带举行。周日至周四为下午5点30分至晚上10点，周五和周六开到晚上10点30分。",
+            "同一时期，光化门和广场北侧举办首尔之光光化门。周日至周四为下午5点30分至9点30分，周五和周六到晚上10点。结束时间比11月公布的时间提前了，如果打算晚些去，请务必确认时间。",
+            "原定12月11日的开幕式改到了12月12日（周六）。市集、首尔之光光化门和首尔灯笼节仍按计划从12月11日开始运营。"
+          ],
+          "photo": "gwanghwamun",
+          "caption": "夜晚的光化门"
+        },
+        {
+          "h": "沿清溪川漫步的首尔灯笼节",
+          "p": [
+            "首尔灯笼节从12月11日到2027年1月31日，在清溪川一带举行。亮灯时间为每天下午6点至晚上11点。",
+            "这是沿着水边边走边欣赏灯笼作品的庆典，日落之后去更合适。水边风大，请带上手套和围巾。",
+            "主办方网站上没有单独标明市集和灯笼节的入场费。是否有需要收费的活动，请在现场确认指示牌。"
+          ],
+          "photo": "lanterns",
+          "caption": "清溪川的灯笼作品"
+        },
+        {
+          "h": "1,000韩元就能滑冰的首尔广场滑冰场",
+          "p": [
+            "首尔广场滑冰场从12月18日开放到2027年2月9日。周日至周四为上午10点至晚上9点30分，周五和周六到次日0点30分。平安夜和12月31日夜晚延长到凌晨1点。",
+            "费用为1,000韩元，包含冰鞋、头盔和护膝的租借。可以提前在线预约，也可以在现场购票。",
+            "首尔广场就在地铁1号线市厅站5号出口前。从2号线乙支路入口站1-1号出口步行约200米。"
+          ],
+          "photo": "rink",
+          "caption": "夜晚的首尔广场滑冰场"
+        },
+        {
+          "h": "迎接新年的普信阁除夕敲钟",
+          "p": [
+            "12月31日夜晚，钟路普信阁一带将举行除夕敲钟活动。据主办方公布，从晚上11点15分到次日0点25分，依次进行预热演出、新年致辞、33下敲钟和庆祝演出。",
+            "去年12月31日晚上11点到凌晨1点，地铁不停钟阁站，并提示乘客使用市厅站等附近的车站。今年的交通方案尚未公布，出发前请先查看首尔市的通知。",
+            "普信阁周边挤满了迎接新年的人。早点到达，并提前想好回程的路线，会更从容。"
+          ],
+          "photo": "bell",
+          "caption": "夜晚的普信阁"
+        }
+      ],
+      "box": [
+        {
+          "k": "时间",
+          "v": [
+            "光化门市集·首尔之光光化门 12月11日~2027年1月10日",
+            "首尔灯笼节 12月11日~2027年1月31日",
+            "首尔广场滑冰场 12月18日~2027年2月9日",
+            "除夕敲钟 12月31日 23:15~0:25"
+          ]
+        },
+        {
+          "k": "时段",
+          "v": [
+            "光化门市集 17:30~22:00（周五、周六到22:30）",
+            "首尔之光光化门 17:30~21:30（周五、周六到22:00）",
+            "首尔灯笼节 18:00~23:00",
+            "滑冰场 10:00~21:30（周五、周六到次日0:30）"
+          ]
+        },
+        {
+          "k": "费用",
+          "v": [
+            "首尔广场滑冰场 1,000韩元（含冰鞋、头盔、护膝租借）"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "首尔广场：1号线市厅站5号出口前"
+          ]
+        },
+        {
+          "k": "在Trabbit里",
+          "v": [
+            "在“地铁线路图”里可以查看路线、票价和末班车时间。免费使用。"
+          ]
+        }
+      ],
+      "outro": "天黑之后，穿暖和些再去看看吧。这是首尔冬夜最明亮的时刻。",
+      "sources": [
+        "首尔冬季庆典官方网站 各庆典介绍（2026年12月6日查阅）",
+        "首尔冬季庆典 开幕式日程变更通知（2026年11月5日，2026年12月6日查阅）",
+        "首尔广场 交通指南（2026年12月6日查阅）",
+        "首尔市 除夕敲钟介绍·媒体中心（以2025年活动为准，2026年11月9日查阅）"
+      ],
+      "credit": "照片：韩国旅游发展局 · Steve46814（CC BY-SA 3.0）"
+    },
+    "zh_tw": {
+      "title": "首爾市中心的冬季慶典，12月11日點燈",
+      "summary": "光化門市集、清溪川首爾燈籠節、1,000韓元的首爾廣場溜冰場，還有普信閣跨年敲鐘。日期和營運時間都整理好了。",
+      "hero_caption": "沿清溪川擺放的燈籠",
+      "lead": [
+        "從12月11日（週五）起，首爾市中心將展開冬季慶典。首爾市舉辦的首爾冬季慶典持續到2027年1月31日，光化門廣場、清溪川和首爾廣場是它的舞台。",
+        "這三個地方離得很近，可以步行往返。一個傍晚就能把市集、燈光和溜冰場一起逛完。以下依序整理了各活動的日期和時間。"
+      ],
+      "sections": [
+        {
+          "h": "光化門市集與首爾之光光化門",
+          "p": [
+            "光化門市集從12月11日到2027年1月10日，在光化門廣場南側和世宗路公園一帶舉行。週日至週四為下午5點30分至晚上10點，週五和週六開到晚上10點30分。",
+            "同一期間，光化門和廣場北側舉辦首爾之光光化門。週日至週四為下午5點30分至9點30分，週五和週六到晚上10點。結束時間比11月公布的時間提前了，如果打算晚一點去，請務必確認時間。",
+            "原訂12月11日的開幕式改到了12月12日（週六）。市集、首爾之光光化門和首爾燈籠節仍照計畫從12月11日開始營運。"
+          ],
+          "photo": "gwanghwamun",
+          "caption": "夜晚的光化門"
+        },
+        {
+          "h": "沿清溪川漫步的首爾燈籠節",
+          "p": [
+            "首爾燈籠節從12月11日到2027年1月31日，在清溪川一帶舉行。點燈時間為每天下午6點至晚上11點。",
+            "這是沿著水邊邊走邊欣賞燈籠作品的慶典，日落之後去比較合適。水邊風大，請帶上手套和圍巾。",
+            "主辦單位的網站上沒有另外標明市集和燈籠節的入場費。是否有需要收費的活動，請在現場確認指示牌。"
+          ],
+          "photo": "lanterns",
+          "caption": "清溪川的燈籠作品"
+        },
+        {
+          "h": "1,000韓元就能溜冰的首爾廣場溜冰場",
+          "p": [
+            "首爾廣場溜冰場從12月18日開放到2027年2月9日。週日至週四為上午10點至晚上9點30分，週五和週六到隔天0點30分。平安夜和12月31日夜晚延長到凌晨1點。",
+            "費用為1,000韓元，包含冰鞋、安全帽和護膝的租借。可以事先線上預約，也可以在現場購票。",
+            "首爾廣場就在捷運1號線市廳站5號出口前。從2號線乙支路入口站1-1號出口步行約200公尺。"
+          ],
+          "photo": "rink",
+          "caption": "夜晚的首爾廣場溜冰場"
+        },
+        {
+          "h": "迎接新年的普信閣跨年敲鐘",
+          "p": [
+            "12月31日夜晚，鐘路普信閣一帶將舉行跨年敲鐘活動。依主辦單位公布的資訊，從晚上11點15分到隔天0點25分，依序進行暖場表演、新年致詞、33下敲鐘和慶祝表演。",
+            "去年12月31日晚上11點到凌晨1點，捷運不停鍾閣站，並提醒乘客改用市廳站等附近的車站。今年的交通方案尚未公布，出發前請先查看首爾市的公告。",
+            "普信閣周邊擠滿了迎接新年的人。早點抵達，並事先想好回程的路線，會更從容。"
+          ],
+          "photo": "bell",
+          "caption": "夜晚的普信閣"
+        }
+      ],
+      "box": [
+        {
+          "k": "時間",
+          "v": [
+            "光化門市集·首爾之光光化門 12月11日~2027年1月10日",
+            "首爾燈籠節 12月11日~2027年1月31日",
+            "首爾廣場溜冰場 12月18日~2027年2月9日",
+            "跨年敲鐘 12月31日 23:15~0:25"
+          ]
+        },
+        {
+          "k": "時段",
+          "v": [
+            "光化門市集 17:30~22:00（週五、週六到22:30）",
+            "首爾之光光化門 17:30~21:30（週五、週六到22:00）",
+            "首爾燈籠節 18:00~23:00",
+            "溜冰場 10:00~21:30（週五、週六到隔天0:30）"
+          ]
+        },
+        {
+          "k": "費用",
+          "v": [
+            "首爾廣場溜冰場 1,000韓元（含冰鞋、安全帽、護膝租借）"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "首爾廣場：1號線市廳站5號出口前"
+          ]
+        },
+        {
+          "k": "在Trabbit裡",
+          "v": [
+            "在「捷運路線圖」裡可以查看路線、票價和末班車時間。免費使用。"
+          ]
+        }
+      ],
+      "outro": "天黑之後，穿暖一點再去看看吧。這是首爾冬夜最明亮的時刻。",
+      "sources": [
+        "首爾冬季慶典官方網站 各慶典介紹（2026年12月6日查閱）",
+        "首爾冬季慶典 開幕式日程變更公告（2026年11月5日，2026年12月6日查閱）",
+        "首爾廣場 交通指南（2026年12月6日查閱）",
+        "首爾市 跨年敲鐘介紹·媒體中心（以2025年活動為準，2026年11月9日查閱）"
+      ],
+      "credit": "照片：韓國觀光公社 · Steve46814（CC BY-SA 3.0）"
+    }
+  }
+}
