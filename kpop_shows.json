@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261207",
+  "fetched": "20261208",
   "source": "KOPIS",
   "shows": [
     {
@@ -243,7 +243,7 @@
       "from": "2026.12.08",
       "to": "2026.12.08",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299778_260831_160438.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 2222,
       "book": [
         {
