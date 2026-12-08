@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261208",
+  "fetched": "20261209",
   "source": "KOPIS",
   "shows": [
     {
@@ -80,27 +80,6 @@
         {
           "n": "멜론티켓",
           "u": "https://ticket.melon.com/performance/index.htm?prodId=214098"
-        }
-      ]
-    },
-    {
-      "id": "PF297746",
-      "name": "이승철 40주년 콘서트, THE VOICE: LEE SEUNG CHU",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.12.04",
-      "to": "2026.12.06",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF297746_260805_132158.jpg",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1711378"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/59533"
         }
       ]
     },
@@ -243,7 +222,7 @@
       "from": "2026.12.08",
       "to": "2026.12.08",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF299778_260831_160438.gif",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 2222,
       "book": [
         {
@@ -876,23 +855,6 @@
       ]
     },
     {
-      "id": "PF296879",
-      "name": "카즈미 타테이시 트리오 내한공연: 크리스마스, 재즈를 만나다",
-      "venue": "강동아트센터",
-      "venue_en": "",
-      "from": "2026.12.24",
-      "to": "2026.12.24",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF296879_260724_123206.gif",
-      "state": "공연예정",
-      "seats": 2000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010350"
-        }
-      ]
-    },
-    {
       "id": "PF307910",
       "name": "A Voice of One Shouting",
       "venue": "서울여자대학교",
@@ -1335,31 +1297,6 @@
       ]
     },
     {
-      "id": "PF295829",
-      "name": "부활 연말 콘서트: Where Is Here",
-      "venue": "마포아트센터",
-      "venue_en": "Mapo Art Center",
-      "from": "2026.12.31",
-      "to": "2026.12.31",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295829_260710_151154.gif",
-      "state": "공연예정",
-      "seats": 1004,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/64292"
-        },
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1695387"
-        },
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009886"
-        }
-      ]
-    },
-    {
       "id": "PF307934",
       "name": "라포엠 단독 콘서트: LA POEM SYMPHONY",
       "venue": "세종문화회관",
@@ -1495,6 +1432,23 @@
       ]
     },
     {
+      "id": "PF308455",
+      "name": "KAI B-day PARTY: 곰일파티 2",
+      "venue": "예스24 라이브홀 (구. 악스코리아)",
+      "venue_en": "YES24 Live Hall",
+      "from": "2027.01.12",
+      "to": "2027.01.12",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308455_261208_111802.jpg",
+      "state": "공연예정",
+      "seats": 1051,
+      "book": [
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/61379"
+        }
+      ]
+    },
+    {
       "id": "PF307504",
       "name": "Mumiy Troll Live",
       "venue": "예스24 라이브홀 (구. 악스코리아)",
@@ -1508,6 +1462,27 @@
         {
           "n": "예스24",
           "u": "https://ticket.yes24.com/Perf/61295"
+        }
+      ]
+    },
+    {
+      "id": "PF308488",
+      "name": "우리들의 발라드2 전국투어 콘서트",
+      "venue": "장충체육관",
+      "venue_en": "Jangchung Arena",
+      "from": "2027.01.15",
+      "to": "2027.01.17",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308488_261208_133636.jpg",
+      "state": "공연예정",
+      "seats": 4507,
+      "book": [
+        {
+          "n": "네이버N예약",
+          "u": "https://booking.naver.com/booking/12/bizes/1794949"
+        },
+        {
+          "n": "예스24",
+          "u": "https://ticket.yes24.com/Perf/61455"
         }
       ]
     },
