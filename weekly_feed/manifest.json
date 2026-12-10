@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "issues": [
     {
       "id": "set60_airport_lost_items",
@@ -411,65 +411,6 @@
         "no": 11,
         "week": "Week of November 23, 2026"
       }
-    },
-    {
-      "id": "set53_year_end_lights",
-      "no": 37,
-      "series": "TRABBIT WEEKLY",
-      "title": "Seoul's winter lights open 11 December",
-      "summary": "Three light spots, a short walk apart.",
-      "published": "2026-11-23",
-      "footer": "Sources: Seoul Winter Festival · KTO · Photos: KTO",
-      "cards": [
-        {
-          "file": "set53_year_end_lights/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 234586,
-          "alt": "Seoul's winter lights open 11 December"
-        },
-        {
-          "file": "set53_year_end_lights/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 192756,
-          "alt": "Gwanghwamun Market 11 Dec to 10 Jan"
-        },
-        {
-          "file": "set53_year_end_lights/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 105282,
-          "alt": "Seoul Light, 6 to 11pm"
-        },
-        {
-          "file": "set53_year_end_lights/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 295030,
-          "alt": "Seoul Lantern Festival 11 Dec to 31 Jan"
-        },
-        {
-          "file": "set53_year_end_lights/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 256628,
-          "alt": "One walk, three lights"
-        },
-        {
-          "file": "set53_year_end_lights/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 58836,
-          "alt": "Mark 11 December"
-        }
-      ],
-      "bytes_total": 1143118,
-      "weekly": {
-        "no": 11,
-        "week": "Week of November 23, 2026"
-      },
-      "ends": "2026-12-10"
     },
     {
       "id": "set52_december_weather",
