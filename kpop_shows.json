@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261210",
+  "fetched": "20261211",
   "source": "KOPIS",
   "shows": [
     {
@@ -205,7 +205,7 @@
       "from": "2026.12.11",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304665_261028_113339.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1766,
       "book": [
         {
@@ -222,7 +222,7 @@
       "from": "2026.12.11",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304126_261022_111634.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 15000,
       "book": [
         {
@@ -243,7 +243,7 @@
       "from": "2026.12.11",
       "to": "2026.12.11",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302844_261008_144450.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1641,
       "book": [
         {
@@ -469,27 +469,6 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014833"
-        }
-      ]
-    },
-    {
-      "id": "PF300312",
-      "name": "웨이브투어스 서울 단독 콘서트",
-      "venue": "고려대학교 화정체육관",
-      "venue_en": "Korea University Hwajung Gymnasium",
-      "from": "2026.12.18",
-      "to": "2026.12.20",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300312_260907_151216.gif",
-      "state": "공연예정",
-      "seats": 8057,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012666"
-        },
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=213822"
         }
       ]
     },
@@ -884,39 +863,6 @@
       ]
     },
     {
-      "id": "PF300186",
-      "name": "론 브랜튼의 재즈 크리스마스!",
-      "venue": "세종문화회관",
-      "venue_en": "Sejong Center",
-      "from": "2026.12.25",
-      "to": "2026.12.25",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300186_260904_143907.png",
-      "state": "공연예정",
-      "seats": 3022,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/65356"
-        },
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1723802"
-        },
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004822"
-        },
-        {
-          "n": "세종문화회관",
-          "u": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37596&menuNo=200320"
-        },
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60008"
-        }
-      ]
-    },
-    {
       "id": "PF307338",
       "name": "체리필터 연말 콘서트: COME TO THE CHERRYFILTER (Mapo Winter Edition)",
       "venue": "마포아트센터",
@@ -1217,6 +1163,23 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015783"
+        }
+      ]
+    },
+    {
+      "id": "PF308713",
+      "name": "서은광 콘서트: LIGHTS ON",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.02",
+      "to": "2027.01.03",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308713_261210_162138.gif",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "놀유니버스",
+          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017443"
         }
       ]
     },
