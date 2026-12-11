@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261211",
+  "fetched": "20261212",
   "source": "KOPIS",
   "shows": [
     {
@@ -243,7 +243,7 @@
       "from": "2026.12.11",
       "to": "2026.12.11",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302844_261008_144450.png",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 1641,
       "book": [
         {
@@ -264,7 +264,7 @@
       "from": "2026.12.12",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307883_261201_104644.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 15000,
       "book": [
         {
@@ -281,7 +281,7 @@
       "from": "2026.12.12",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306729_261117_145818.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1051,
       "book": [
         {
@@ -302,7 +302,7 @@
       "from": "2026.12.12",
       "to": "2026.12.12",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306240_261112_133130.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 2222,
       "book": [
         {
@@ -319,7 +319,7 @@
       "from": "2026.12.12",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303697_261019_113820.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 2222,
       "book": [
         {
@@ -336,37 +336,12 @@
       "from": "2026.12.12",
       "to": "2026.12.13",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302745_261007_145954.gif",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 15000,
       "book": [
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014056"
-        }
-      ]
-    },
-    {
-      "id": "PF301303",
-      "name": "GUMMY Tour Concert: LOVE",
-      "venue": "장충체육관",
-      "venue_en": "Jangchung Arena",
-      "from": "2026.12.12",
-      "to": "2026.12.13",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301303_260918_133748.gif",
-      "state": "공연예정",
-      "seats": 4507,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "https://www.ticketlink.co.kr/product/65699"
-        },
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1740351"
-        },
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013449"
         }
       ]
     },
@@ -754,6 +729,23 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014222"
+        }
+      ]
+    },
+    {
+      "id": "PF308745",
+      "name": "CRAVITY CHRISTMAS FAN PARTY: Wish Upon A Star",
+      "venue": "연세대학교 대강당",
+      "venue_en": "Yonsei University Grand Auditorium",
+      "from": "2026.12.25",
+      "to": "2026.12.25",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308745_261211_125125.jpg",
+      "state": "공연예정",
+      "seats": 1641,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67523"
         }
       ]
     },
