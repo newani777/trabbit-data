@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "issues": [
     {
       "id": "set60_airport_lost_items",
@@ -59,65 +59,6 @@
         "no": 13,
         "week": "Week of December 7, 2026"
       }
-    },
-    {
-      "id": "set59_busan_december_weekend",
-      "no": 43,
-      "series": "TRABBIT WEEKLY",
-      "title": "A winter weekend in Busan",
-      "summary": "A Christmas village and a free drone show, 10–13 December.",
-      "published": "2026-12-07",
-      "footer": "Sources: YES24 Ticket · Busan Metropolitan City · KTO · Photos: KTO",
-      "cards": [
-        {
-          "file": "set59_busan_december_weekend/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 90526,
-          "alt": "A winter weekend in Busan"
-        },
-        {
-          "file": "set59_busan_december_weekend/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 125984,
-          "alt": "Snow plaza at the Cinema Center"
-        },
-        {
-          "file": "set59_busan_december_weekend/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 122056,
-          "alt": "Paid entry, book ahead"
-        },
-        {
-          "file": "set59_busan_december_weekend/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 103694,
-          "alt": "Drones over the bay, free"
-        },
-        {
-          "file": "set59_busan_december_weekend/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 171268,
-          "alt": "By KTX, then the metro"
-        },
-        {
-          "file": "set59_busan_december_weekend/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 60608,
-          "alt": "Two evenings, one coast"
-        }
-      ],
-      "bytes_total": 674136,
-      "weekly": {
-        "no": 13,
-        "week": "Week of December 7, 2026"
-      },
-      "ends": "2026-12-13"
     },
     {
       "id": "set58_seoul_winter_festivals",
@@ -468,123 +409,6 @@
       "weekly": {
         "no": 11,
         "week": "Week of November 23, 2026"
-      },
-      "ends": "2026-12-31"
-    },
-    {
-      "id": "set51_departure_morning",
-      "no": 35,
-      "series": "TRABBIT WEEKLY",
-      "title": "Your last morning in Korea",
-      "summary": "Four small things that save time on the way to Incheon: the first train, the airport bus, leftover T-money and tax refunds.",
-      "published": "2026-11-16",
-      "footer": "Sources: AREX · Airport Limousine · Incheon Airport · Photos: KTO",
-      "cards": [
-        {
-          "file": "set51_departure_morning/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 122630,
-          "alt": "Your last morning in Korea"
-        },
-        {
-          "file": "set51_departure_morning/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 126004,
-          "alt": "Leave earlier than you think"
-        },
-        {
-          "file": "set51_departure_morning/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 121456,
-          "alt": "First train 5:20 from Seoul Station"
-        },
-        {
-          "file": "set51_departure_morning/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 115006,
-          "alt": "No booking, tap a T-money card"
-        },
-        {
-          "file": "set51_departure_morning/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 116744,
-          "alt": "Money back, before immigration"
-        },
-        {
-          "file": "set51_departure_morning/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 62402,
-          "alt": "Leave time for the leftovers"
-        }
-      ],
-      "bytes_total": 664242,
-      "weekly": {
-        "no": 10,
-        "week": "Week of November 16, 2026"
-      }
-    },
-    {
-      "id": "set49_ski_season",
-      "no": 33,
-      "series": "TRABBIT WEEKLY",
-      "title": "Ski season is about to start",
-      "summary": "Big resorts within a few hours of Seoul usually open their first slopes in late November. Here's what to check before you go.",
-      "published": "2026-11-16",
-      "footer": "Sources: Korean press reports · Resort websites · Photos: KTO",
-      "cards": [
-        {
-          "file": "set49_ski_season/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 119584,
-          "alt": "Ski season is about to start"
-        },
-        {
-          "file": "set49_ski_season/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 155040,
-          "alt": "Late November onward"
-        },
-        {
-          "file": "set49_ski_season/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 140780,
-          "alt": "Reach the slopes without a car"
-        },
-        {
-          "file": "set49_ski_season/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 99460,
-          "alt": "Rent the whole outfit"
-        },
-        {
-          "file": "set49_ski_season/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 87728,
-          "alt": "Check the day you go"
-        },
-        {
-          "file": "set49_ski_season/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 58076,
-          "alt": "Dress for the snow"
-        }
-      ],
-      "bytes_total": 660668,
-      "weekly": {
-        "no": 10,
-        "week": "Week of November 16, 2026"
       },
       "ends": "2026-12-31"
     }
