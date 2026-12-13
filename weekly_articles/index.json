@@ -2,6 +2,51 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-14_first_sunrise_2027",
+      "no": 9,
+      "kind": "seasonal",
+      "published": "2026-12-14",
+      "week": "2026-12-14",
+      "fresh_until": "2027-01-01",
+      "issue_id": "set64_first_sunrise_2027",
+      "hero": {
+        "file": "hero.webp",
+        "w": 1080,
+        "h": 720
+      },
+      "title": {
+        "ko": "2027년 첫 해돋이, 동해안에서 맞는 법",
+        "en": "Where to see the first sunrise of 2027 on Korea's east coast",
+        "ja": "2027年の初日の出、東海岸で迎える方法",
+        "de": "Das erste Sonnenaufgangs-Erlebnis 2027 an der Ostküste: So klappt es",
+        "es": "Cómo ver el primer amanecer de 2027 en la costa este",
+        "fr": "Voir le premier lever de soleil de 2027 sur la côte est",
+        "id": "Cara menyambut matahari terbit pertama 2027 di pantai timur Korea",
+        "pt_br": "Como ver o primeiro nascer do sol de 2027 na costa leste da Coreia",
+        "ru": "Как встретить первый рассвет 2027 года на восточном побережье",
+        "th": "ชมพระอาทิตย์ขึ้นวันแรกของปี 2027 ที่ชายฝั่งทะเลตะวันออก",
+        "vi": "Cách đón bình minh đầu tiên năm 2027 ở bờ biển phía đông Hàn Quốc",
+        "zh_cn": "2027年第一缕日出，在东海岸迎接",
+        "zh_tw": "2027年第一道日出，在東海岸迎接"
+      },
+      "summary": {
+        "ko": "강릉 주문진·경포·정동진의 무료 해맞이 행사, 자정의 드론쇼와 불꽃, 밤새 여는 울산 간절곶까지. 시간과 가는 길을 정리했어요.",
+        "en": "Free New Year sunrise events at Jumunjin, Gyeongpo and Jeongdongjin in Gangneung, drones and fireworks at midnight, and an all-night wait at Ganjeolgot in Ulsan. Here are the times and how to get there.",
+        "ja": "江陵（カンヌン）の注文津（チュムンジン）・鏡浦（キョンポ）・正東津（チョンドンジン）で開かれる無料の初日の出イベント、0時のドローンショーと花火、夜通し開く蔚山（ウルサン）の艮絶岬（カンジョルゴッ）まで。時間と行き方をまとめました。",
+        "de": "Kostenlose Neujahrsveranstaltungen in Jumunjin, Gyeongpo und Jeongdongjin in Gangneung, Drohnenshow und Feuerwerk um Mitternacht und die Nacht durch in Ganjeolgot bei Ulsan. Hier finden Sie Zeiten und Anreise.",
+        "es": "Actos gratuitos de amanecer en Jumunjin, Gyeongpo y Jeongdongjin (Gangneung), espectáculo de drones y fuegos artificiales a medianoche y la espera nocturna en Ganjeolgot, Ulsan. Aquí tiene los horarios y cómo llegar.",
+        "fr": "Événements gratuits de lever de soleil à Jumunjin, Gyeongpo et Jeongdongjin (Gangneung), spectacle de drones et feu d'artifice à minuit, et veillée toute la nuit à Ganjeolgot, près d'Ulsan. Voici les horaires et l'accès.",
+        "id": "Acara matahari terbit tahun baru gratis di Jumunjin, Gyeongpo, dan Jeongdongjin di Gangneung, pertunjukan drone dan kembang api tengah malam, serta Ganjeolgot di Ulsan yang buka semalam suntuk. Berikut jam dan cara menuju ke sana.",
+        "pt_br": "Eventos gratuitos de nascer do sol em Jumunjin, Gyeongpo e Jeongdongjin, em Gangneung, drones e fogos à meia-noite e a espera a noite toda em Ganjeolgot, em Ulsan. Veja os horários e como chegar.",
+        "ru": "Бесплатные мероприятия встречи рассвета в Чумунджине, Кёнпхо и Чондонджине (Каннын), шоу дронов и салют в полночь и ночное ожидание в Канджольготе (Ульсан). Собрали часы и способы добраться.",
+        "th": "กิจกรรมชมพระอาทิตย์ขึ้นฟรีที่ชูมุนจิน คยองโพ และช็องดงจินในคังนึง โดรนโชว์และพลุตอนเที่ยงคืน ไปจนถึงคันจอลกตในอุลซานที่เปิดตลอดทั้งคืน สรุปเวลาและวิธีเดินทางไว้ให้แล้ว",
+        "vi": "Sự kiện ngắm bình minh miễn phí ở Jumunjin, Gyeongpo và Jeongdongjin của Gangneung, màn trình diễn drone và pháo hoa lúc nửa đêm, cùng Ganjeolgot ở Ulsan mở suốt đêm. Dưới đây là giờ giấc và cách đến nơi.",
+        "zh_cn": "江陵注文津、镜浦、正东津的免费迎日出活动，午夜的无人机表演与烟花，还有彻夜举行的蔚山艮绝串。时间和交通方式整理如下。",
+        "zh_tw": "江陵注文津、鏡浦、正東津的免費迎日出活動，午夜的無人機表演與煙火，還有徹夜舉行的蔚山艮絕串。時間和交通方式整理如下。"
+      },
+      "bytes": 362150
+    },
+    {
       "id": "2026-12-07_seoul_winter_festivals",
       "no": 8,
       "kind": "seasonal",
@@ -362,5 +407,5 @@
       "bytes": 928745
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

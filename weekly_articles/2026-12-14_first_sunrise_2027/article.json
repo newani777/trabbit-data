@@ -1,0 +1,1432 @@
+{
+  "id": "2026-12-14_first_sunrise_2027",
+  "no": 9,
+  "kind": "seasonal",
+  "published": "2026-12-14",
+  "week": "2026-12-14",
+  "fresh_until": "2027-01-01",
+  "issue_id": "set64_first_sunrise_2027",
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "gangneung": {
+      "file": "gangneung.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "jumunjin": {
+      "file": "jumunjin.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "ganjeolgot": {
+      "file": "ganjeolgot.webp",
+      "w": 853,
+      "h": 853,
+      "credit": "kto"
+    },
+    "train": {
+      "file": "train.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "cold": {
+      "file": "cold.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.visitgangneung.net/pub/eventnotice/5265.do",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.visitgangneung.net/pub/eventnotice/5266.do",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_2_1.jsp?cid=141375",
+      "date": "2026-12-13"
+    },
+    {
+      "url": "https://www.korea.kr/news/reporterView.do?newsId=148973714",
+      "date": "2026-12-13"
+    }
+  ],
+  "langs": {
+    "ko": {
+      "title": "2027년 첫 해돋이, 동해안에서 맞는 법",
+      "summary": "강릉 주문진·경포·정동진의 무료 해맞이 행사, 자정의 드론쇼와 불꽃, 밤새 여는 울산 간절곶까지. 시간과 가는 길을 정리했어요.",
+      "hero_caption": "정동진 바다 위로 떠오르는 해",
+      "lead": [
+        "한국에서는 새해 첫날 바닷가에서 해돋이를 보며 한 해를 시작하는 사람이 많아요. 해가 바다에서 바로 떠오르는 동해안이 가장 인기 있는 곳이에요.",
+        "올해도 12월 31일 밤부터 1월 1일 아침까지 동해안 곳곳에서 무료 행사가 이어져요. 강릉의 세 바닷가와 울산 간절곶의 일정, 그리고 지금 챙겨야 할 기차표 이야기를 차례로 정리했어요. 어디에서 볼지 정하는 데 도움이 되도록 장소마다 다른 점도 함께 적었어요."
+      ],
+      "sections": [
+        {
+          "h": "강릉, 세 바닷가에서 함께 맞는 새해",
+          "p": [
+            "강릉시는 「2027 정미년 해맞이 행사」를 세 곳에서 열어요. 주문진 도깨비 방파제, 경포해변 중앙광장, 정동진 모래시계공원이에요. 행사는 12월 31일 목요일 밤부터 1월 1일 금요일 아침까지 이어져요.",
+            "세 곳 모두 입장료가 없어요. 어느 바닷가로 갈지는 묵는 곳과 오가는 길을 보고 고르면 돼요.",
+            "세 곳 가운데 자정의 드론쇼와 불꽃이 일정표에 올라 있는 곳은 주문진이에요. 밤부터 축제 분위기를 즐기고 싶다면 주문진을, 아침 해돋이에만 맞춰 가고 싶다면 숙소에서 가까운 바닷가를 고르는 식으로 생각해 보세요."
+          ],
+          "photo": "gangneung",
+          "caption": "해돋이를 기다리는 정동진 해변"
+        },
+        {
+          "h": "주문진, 자정의 드론쇼와 불꽃",
+          "p": [
+            "가장 일정이 많은 곳은 주문진 도깨비 방파제예요. 12월 31일 밤 9시부터 공연이 시작되고, 11시 30분에는 신년 인사와 카운트다운이 있어요.",
+            "1월 1일 0시부터 20분 동안 드론쇼와 불꽃놀이가 밤바다를 채워요. 그 뒤로는 아침 7시 20분까지 몸을 녹일 수 있는 쉼터가 열리고, 해맞이 행사는 7시 20분부터 8시까지예요.",
+            "자정이 지나면 해맞이까지 일곱 시간 넘게 남아요. 쉼터가 열려 있지만 사람이 많이 몰릴 수 있으니, 숙소에서 쉬다가 새벽에 다시 나오는 방법도 미리 생각해 두면 좋아요.",
+            "바닷가의 새벽은 생각보다 훨씬 추워요. 밤을 새울 생각이라면 두꺼운 외투와 장갑, 핫팩을 꼭 챙기세요."
+          ],
+          "photo": "jumunjin",
+          "caption": "정동진 해맞이축제의 불꽃"
+        },
+        {
+          "h": "울산 간절곶, 밤새 기다리는 해맞이",
+          "p": [
+            "남쪽으로 가면 울산 울주군의 간절곶이 있어요. 이곳 해맞이 행사는 12월 31일 오후 6시부터 1월 1일 아침 8시까지 밤새 이어져요.",
+            "드론쇼와 불꽃쇼, 송년 콘서트가 열리고, 떡국을 나누는 자리와 추위를 피할 방한 텐트도 마련돼요. 입장료는 없어요.",
+            "강릉 행사보다 이른 저녁 6시에 시작하니, 해가 지기 전에 도착해 송년 콘서트부터 보고 새해 아침까지 머무를 수도 있어요. 따뜻한 떡국 한 그릇이 긴 밤을 버티는 데 힘이 돼요."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "간절곶의 소망우체통"
+        },
+        {
+          "h": "바닷가의 밤 추위에 대비하기",
+          "p": [
+            "한국의 겨울은 온도계 숫자보다 바람이 더 차갑게 느껴져요. 바닷가에서 밤을 보내면 목과 귀, 손이 가장 먼저 시려요.",
+            "두꺼운 옷 한 벌보다 얇은 옷 여러 겹이 좋아요. 쉼터나 실내에 들어가면 바로 벗을 수 있기 때문이에요. 손난로(핫팩)는 편의점에서 팔고, 주머니마다 하나씩 넣는 것이 한국의 겨울 기본 준비예요.",
+            "눈이 온 다음 날 아침에는 길이 얼어 미끄러워요. 바닥이 매끈한 신발은 피하세요."
+          ],
+          "photo": "cold",
+          "caption": "새벽빛 아래 해돋이를 기다리는 사람들"
+        },
+        {
+          "h": "기차표는 지금 확인하세요",
+          "p": [
+            "강릉에는 서울역과 청량리역에서 KTX가 다녀요. 10월부터 기차표는 출발 2개월 전부터 팔기 시작해서, 12월 31일 기차표도 이미 판매 중이에요.",
+            "원하는 시간의 표가 없다면 다른 날짜나 다른 시간대도 살펴보세요. 새해 아침에는 돌아오는 길도 붐빌 수 있으니, 돌아오는 표도 함께 보는 것이 좋아요.",
+            "새해 아침 정확한 해 뜨는 시각은 한국천문연구원이 보통 12월 하순에 알려 줘요. 떠나기 전에 한 번 더 확인하면 기다리는 시간을 줄일 수 있어요."
+          ],
+          "photo": "train",
+          "caption": "바다 옆 정동진역"
+        }
+      ],
+      "box": [
+        {
+          "k": "언제",
+          "v": [
+            "강릉 해맞이 행사 12월 31일 밤~1월 1일 아침",
+            "간절곶 해맞이 12월 31일 18:00~1월 1일 08:00"
+          ]
+        },
+        {
+          "k": "시간",
+          "v": [
+            "주문진 공연 21:00부터, 카운트다운 23:30",
+            "주문진 드론쇼·불꽃 00:00~00:20",
+            "주문진 쉼터 07:20까지, 해맞이 07:20~08:00"
+          ]
+        },
+        {
+          "k": "요금",
+          "v": [
+            "강릉·간절곶 행사 모두 무료"
+          ]
+        },
+        {
+          "k": "가는 법",
+          "v": [
+            "강릉: 서울역·청량리역에서 KTX",
+            "기차표는 출발 2개월 전부터 판매"
+          ]
+        },
+        {
+          "k": "트래빗에서",
+          "v": [
+            "오프라인 긴급 카드(112·119·1330)와 환율 계산기를 무료로 쓸 수 있어요."
+          ]
+        }
+      ],
+      "outro": "따뜻하게 입고, 새해 첫 해를 바다에서 맞아 보세요.",
+      "sources": [
+        "강릉 관광 누리집 「2027 정미년 해맞이 행사」·「주문진 도깨비 불꽃축제」 안내(2026년 12월 1일 게시, 2026년 12월 13일 확인)",
+        "한국관광공사 간절곶 해맞이 행사 정보(2026년 12월 13일 확인)",
+        "정책브리핑 「KTX 예매, 2개월 전부터」(2026년 11월 2일, 2026년 12월 13일 확인)"
+      ],
+      "credit": "사진: 한국관광공사"
+    },
+    "en": {
+      "title": "Where to see the first sunrise of 2027 on Korea's east coast",
+      "summary": "Free New Year sunrise events at Jumunjin, Gyeongpo and Jeongdongjin in Gangneung, drones and fireworks at midnight, and an all-night wait at Ganjeolgot in Ulsan. Here are the times and how to get there.",
+      "hero_caption": "The sun rising over the sea at Jeongdongjin",
+      "lead": [
+        "In Korea, many people start the year by watching the sunrise from a beach on 1 January. The east coast, where the sun comes straight up out of the sea, is the most popular place to do it.",
+        "This year, free events run along the coast from the night of 31 December to the morning of 1 January. Here are the plans for Gangneung's three beaches and for Ganjeolgot in Ulsan, plus the train tickets worth checking now. We've also noted how the spots differ, to help you choose."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: one New Year, three beaches",
+          "p": [
+            "Gangneung City holds its 2027 New Year sunrise event at three spots: the Dokkaebi breakwater at Jumunjin, the central plaza of Gyeongpo Beach, and the Hourglass Park at Jeongdongjin. It runs from the night of Thursday, 31 December, to the morning of Friday, 1 January.",
+            "Entry is free at all three. Pick a beach based on where you're staying and how you'll get there.",
+            "Of the three, Jumunjin is the one with drones and fireworks at midnight on its schedule. If you want the festival mood from the night before, go to Jumunjin; if you only want the sunrise itself, the beach closest to where you're staying may suit you better."
+          ],
+          "photo": "gangneung",
+          "caption": "Waiting for the sunrise on Jeongdongjin beach"
+        },
+        {
+          "h": "Jumunjin: drones and fireworks at midnight",
+          "p": [
+            "The busiest programme is at the Dokkaebi breakwater in Jumunjin. Shows begin at 21:00 on 31 December, and the New Year greeting and countdown start at 23:30.",
+            "From midnight, drones and fireworks fill the sky over the sea for 20 minutes. After that, a warming shelter stays open until 07:20, and the sunrise event runs from 07:20 to 08:00.",
+            "After midnight there are still more than seven hours until the sunrise event. The shelter is open, but it can get crowded, so it's worth planning to rest at your accommodation and come back out before dawn.",
+            "Dawn by the sea is far colder than you'd expect. If you plan to stay up all night, bring a thick coat, gloves and hand warmers."
+          ],
+          "photo": "jumunjin",
+          "caption": "Fireworks at the Jeongdongjin sunrise festival"
+        },
+        {
+          "h": "Ganjeolgot, Ulsan: an all-night wait",
+          "p": [
+            "Further south, Ganjeolgot in Ulju, Ulsan, runs its sunrise event through the night, from 18:00 on 31 December to 08:00 on 1 January.",
+            "There's a drone and fireworks show and a year-end concert, plus rice-cake soup for visitors and tents to shelter from the cold. Entry is free.",
+            "Because it starts at 18:00, earlier than Gangneung, you can arrive before dark, catch the year-end concert and stay right through to New Year's morning. A warm bowl of rice-cake soup helps on a long night."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "The wishing postbox at Ganjeolgot"
+        },
+        {
+          "h": "Getting ready for a cold night by the sea",
+          "p": [
+            "In a Korean winter, the wind matters more than the number on the thermometer. Spend the night by the sea and your neck, ears and hands feel it first.",
+            "Layers work better than one heavy piece, because you can peel them off as soon as you step into a shelter or indoors. Hand warmers are sold at convenience stores, and one in each pocket is standard winter kit here.",
+            "The morning after snow, pavements ice over. Skip shoes with smooth soles."
+          ],
+          "photo": "cold",
+          "caption": "Waiting for the sunrise in the dawn light"
+        },
+        {
+          "h": "Check your train tickets now",
+          "p": [
+            "KTX trains run to Gangneung from Seoul Station and Cheongnyangni. Since October, rail tickets go on sale two months before departure, so trains for 31 December are already selling.",
+            "If the train you want is gone, look at other times or dates too. The way back on New Year's morning can be busy as well, so check return tickets at the same time.",
+            "The Korea Astronomy and Space Science Institute usually publishes the exact sunrise time for New Year's morning in late December. A quick check before you leave can save you some waiting in the cold."
+          ],
+          "photo": "train",
+          "caption": "Jeongdongjin Station, right by the sea"
+        }
+      ],
+      "box": [
+        {
+          "k": "When",
+          "v": [
+            "Gangneung sunrise event: night of 31 December to morning of 1 January",
+            "Ganjeolgot sunrise event: 18:00 on 31 December to 08:00 on 1 January"
+          ]
+        },
+        {
+          "k": "Times",
+          "v": [
+            "Jumunjin shows from 21:00, countdown at 23:30",
+            "Jumunjin drones and fireworks 00:00–00:20",
+            "Jumunjin warming shelter until 07:20, sunrise event 07:20–08:00"
+          ]
+        },
+        {
+          "k": "Price",
+          "v": [
+            "Free at Gangneung and Ganjeolgot"
+          ]
+        },
+        {
+          "k": "Getting there",
+          "v": [
+            "Gangneung: KTX from Seoul Station or Cheongnyangni",
+            "Rail tickets go on sale two months before departure"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "The offline emergency card (112, 119, 1330) and the won calculator are free to use."
+          ]
+        }
+      ],
+      "outro": "Wrap up warm and greet the first sun of the year by the sea.",
+      "sources": [
+        "Gangneung tourism site, notices on the 2027 New Year sunrise event and the Jumunjin Dokkaebi fireworks festival (posted 1 December 2026, checked 13 December 2026)",
+        "Korea Tourism Organization, Ganjeolgot sunrise event (checked 13 December 2026)",
+        "Korea.kr policy briefing on KTX tickets two months ahead (2 November 2026, checked 13 December 2026)"
+      ],
+      "credit": "Photos: Korea Tourism Organization"
+    },
+    "ja": {
+      "title": "2027年の初日の出、東海岸で迎える方法",
+      "summary": "江陵（カンヌン）の注文津（チュムンジン）・鏡浦（キョンポ）・正東津（チョンドンジン）で開かれる無料の初日の出イベント、0時のドローンショーと花火、夜通し開く蔚山（ウルサン）の艮絶岬（カンジョルゴッ）まで。時間と行き方をまとめました。",
+      "hero_caption": "正東津の海からのぼる朝日",
+      "lead": [
+        "韓国では、元日に海辺で初日の出を見て一年を始める人が多くいます。太陽が海からそのままのぼる東海岸が、いちばん人気のある場所です。",
+        "今年も12月31日の夜から1月1日の朝まで、東海岸のあちこちで無料のイベントが続きます。江陵の3つの海辺と蔚山・艮絶岬の日程、そして今のうちに確認しておきたい列車の切符の話を順にまとめました。どこで見るかを決める助けになるよう、場所ごとの違いも書き添えています。"
+      ],
+      "sections": [
+        {
+          "h": "江陵、3つの海辺で迎えるお正月",
+          "p": [
+            "江陵市は「2027年丁未（ていび）年 初日の出イベント」を3か所で開きます。注文津のトッケビ防波堤、鏡浦海水浴場の中央広場、正東津の砂時計公園です。イベントは12月31日（木）の夜から1月1日（金）の朝まで続きます。",
+            "3か所とも入場料はかかりません。どの海辺に行くかは、泊まる場所と行き帰りの道のりを見て選べば大丈夫です。",
+            "3か所のうち、0時のドローンショーと花火が予定表にあるのは注文津です。夜からお祭りの雰囲気を楽しみたいなら注文津を、朝の初日の出だけに合わせて行きたいなら宿に近い海辺を選ぶ、というように考えてみてください。"
+          ],
+          "photo": "gangneung",
+          "caption": "初日の出を待つ正東津の海辺"
+        },
+        {
+          "h": "注文津、0時のドローンショーと花火",
+          "p": [
+            "いちばん予定が多いのは、注文津のトッケビ防波堤です。12月31日の夜9時から公演が始まり、11時30分には新年のあいさつとカウントダウンがあります。",
+            "1月1日の0時から20分間、ドローンショーと花火が夜の海を彩ります。そのあとは朝7時20分まで体を温められる休憩所が開き、初日の出イベントは7時20分から8時までです。",
+            "0時を過ぎてから初日の出までは7時間以上あります。休憩所は開いていますが、混み合うことがあるので、宿で休んでから明け方にもう一度出てくる方法も、あらかじめ考えておくと安心です。",
+            "海辺の明け方は思ったよりずっと冷え込みます。夜を明かすつもりなら、厚手の上着と手袋、使い捨てカイロを必ず用意してください。"
+          ],
+          "photo": "jumunjin",
+          "caption": "正東津の初日の出祭りの花火"
+        },
+        {
+          "h": "蔚山・艮絶岬、夜通し待つ初日の出",
+          "p": [
+            "南へ向かうと、蔚山・蔚州（ウルジュ）郡の艮絶岬があります。ここの初日の出イベントは、12月31日の午後6時から1月1日の朝8時まで夜通し続きます。",
+            "ドローンショーと花火、年越しコンサートが開かれ、トックク（餅のスープ）を分け合う場所や、寒さをしのぐ防寒テントも用意されます。入場料はかかりません。",
+            "江陵のイベントより早い夕方6時に始まるので、日が沈む前に着いて年越しコンサートから楽しみ、新年の朝まで過ごすこともできます。温かいトックク一杯が、長い夜を乗りきる力になります。"
+          ],
+          "photo": "ganjeolgot",
+          "caption": "艮絶岬の願いごとポスト"
+        },
+        {
+          "h": "海辺の夜の寒さに備える",
+          "p": [
+            "韓国の冬は、温度計の数字よりも風のほうが冷たく感じられます。海辺で夜を過ごすと、首と耳、手がいちばん先に冷えます。",
+            "厚手の服を1枚着るより、薄手の服を何枚も重ねるほうがおすすめです。休憩所や室内に入ったらすぐ脱げるからです。使い捨てカイロはコンビニで売っていて、ポケットごとに1つずつ入れておくのが韓国の冬の基本の備えです。",
+            "雪が降った次の日の朝は、道が凍って滑りやすくなります。底のつるつるした靴は避けてください。"
+          ],
+          "photo": "cold",
+          "caption": "明け方の光の下で初日の出を待つ人々"
+        },
+        {
+          "h": "列車の切符は今すぐ確認を",
+          "p": [
+            "江陵へは、ソウル駅と清凉里（チョンニャンニ）駅からKTXが走っています。10月から、列車の切符は出発の2か月前から発売されるようになり、12月31日の切符もすでに発売中です。",
+            "希望の時間の切符がない場合は、別の日や別の時間帯も見てみてください。元日の朝は帰り道も混み合うことがあるので、帰りの切符もあわせて確認しておくとよいでしょう。",
+            "元日の朝の正確な日の出の時刻は、韓国天文研究院が通常12月下旬に発表します。出かける前にもう一度確認すれば、待つ時間を減らせます。"
+          ],
+          "photo": "train",
+          "caption": "海のそばの正東津駅"
+        }
+      ],
+      "box": [
+        {
+          "k": "いつ",
+          "v": [
+            "江陵の初日の出イベント 12月31日の夜〜1月1日の朝",
+            "艮絶岬の初日の出 12月31日 18:00〜1月1日 08:00"
+          ]
+        },
+        {
+          "k": "時間",
+          "v": [
+            "注文津 公演 21:00から、カウントダウン 23:30",
+            "注文津 ドローンショー・花火 00:00〜00:20",
+            "注文津 休憩所 07:20まで、初日の出イベント 07:20〜08:00"
+          ]
+        },
+        {
+          "k": "料金",
+          "v": [
+            "江陵・艮絶岬のイベントはどちらも無料"
+          ]
+        },
+        {
+          "k": "行き方",
+          "v": [
+            "江陵：ソウル駅・清凉里駅からKTX",
+            "列車の切符は出発の2か月前から発売"
+          ]
+        },
+        {
+          "k": "トラビットでは",
+          "v": [
+            "オフライン緊急カード（112・119・1330）と為替計算機を無料で使えます。"
+          ]
+        }
+      ],
+      "outro": "暖かい服装で、新年最初の太陽を海辺で迎えてみてください。",
+      "sources": [
+        "江陵観光ウェブサイト「2027年丁未年 初日の出イベント」・「注文津トッケビ花火フェスティバル」案内（2026年12月1日掲載、2026年12月13日確認）",
+        "韓国観光公社 艮絶岬 初日の出イベント情報（2026年12月13日確認）",
+        "政策ブリーフィング「KTX予約、2か月前から」（2026年11月2日、2026年12月13日確認）"
+      ],
+      "credit": "写真：韓国観光公社"
+    },
+    "de": {
+      "title": "Das erste Sonnenaufgangs-Erlebnis 2027 an der Ostküste: So klappt es",
+      "summary": "Kostenlose Neujahrsveranstaltungen in Jumunjin, Gyeongpo und Jeongdongjin in Gangneung, Drohnenshow und Feuerwerk um Mitternacht und die Nacht durch in Ganjeolgot bei Ulsan. Hier finden Sie Zeiten und Anreise.",
+      "hero_caption": "Die Sonne steigt über dem Meer bei Jeongdongjin auf",
+      "lead": [
+        "In Korea beginnen viele Menschen das neue Jahr am Neujahrsmorgen mit dem Sonnenaufgang am Strand. Am beliebtesten ist die Ostküste, denn dort steigt die Sonne direkt aus dem Meer.",
+        "Auch dieses Jahr gibt es von der Nacht des 31. Dezember bis zum Morgen des 1. Januar an vielen Orten der Ostküste kostenlose Veranstaltungen. Der Reihe nach finden Sie hier das Programm an den drei Stränden von Gangneung und in Ganjeolgot bei Ulsan sowie einen Hinweis auf die Zugtickets, um die Sie sich jetzt kümmern sollten. Damit Ihnen die Wahl leichter fällt, haben wir auch notiert, worin sich die Orte unterscheiden."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: Das neue Jahr an drei Stränden",
+          "p": [
+            "Die Stadt Gangneung veranstaltet das „Neujahrs-Sonnenaufgangsfest 2027“ an drei Orten: am Dokkaebi-Wellenbrecher in Jumunjin, auf dem zentralen Platz des Gyeongpo-Strands und im Sanduhr-Park von Jeongdongjin. Es dauert von der Nacht von Donnerstag, dem 31. Dezember, bis zum Morgen von Freitag, dem 1. Januar.",
+            "An allen drei Orten ist der Eintritt frei. Welchen Strand Sie wählen, richtet sich am besten nach Ihrer Unterkunft und dem Weg dorthin.",
+            "Mitternächtliche Drohnenshow und Feuerwerk stehen von den dreien nur in Jumunjin im Programm. Wenn Sie schon ab dem Abend Festivalstimmung genießen möchten, wählen Sie Jumunjin. Möchten Sie nur zum Sonnenaufgang am Morgen da sein, ist der Strand in der Nähe Ihrer Unterkunft eine gute Wahl."
+          ],
+          "photo": "gangneung",
+          "caption": "Warten auf den Sonnenaufgang am Strand von Jeongdongjin"
+        },
+        {
+          "h": "Jumunjin: Drohnenshow und Feuerwerk um Mitternacht",
+          "p": [
+            "Am meisten los ist am Dokkaebi-Wellenbrecher in Jumunjin. Am 31. Dezember beginnen die Auftritte um 21:00 Uhr, um 23:30 Uhr folgen die Neujahrsgrüße und der Countdown.",
+            "Ab 0:00 Uhr füllen 20 Minuten lang eine Drohnenshow und ein Feuerwerk die Nacht über dem Meer. Danach ist bis 7:20 Uhr ein Wärmeraum geöffnet, die Sonnenaufgangsveranstaltung läuft von 7:20 bis 8:00 Uhr.",
+            "Nach Mitternacht sind es noch mehr als sieben Stunden bis zum Sonnenaufgang. Der Wärmeraum ist zwar offen, kann aber voll werden. Überlegen Sie sich deshalb vorab, ob Sie sich in der Unterkunft ausruhen und am frühen Morgen noch einmal herkommen.",
+            "Die Morgendämmerung am Meer ist viel kälter, als man denkt. Wenn Sie die Nacht durchmachen wollen, nehmen Sie unbedingt einen dicken Mantel, Handschuhe und Taschenwärmer mit."
+          ],
+          "photo": "jumunjin",
+          "caption": "Feuerwerk beim Sonnenaufgangsfest in Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot bei Ulsan: Die ganze Nacht auf den Sonnenaufgang warten",
+          "p": [
+            "Weiter südlich liegt Ganjeolgot im Landkreis Ulju bei Ulsan. Die Sonnenaufgangsveranstaltung dauert hier die ganze Nacht, vom 31. Dezember um 18:00 Uhr bis zum 1. Januar um 8:00 Uhr.",
+            "Es gibt eine Drohnen- und Feuerwerksshow sowie ein Jahresabschlusskonzert, außerdem wird Reiskuchensuppe ausgeteilt und es stehen Zelte als Schutz vor der Kälte bereit. Der Eintritt ist frei.",
+            "Weil es schon um 18:00 Uhr losgeht, früher als in Gangneung, können Sie vor Einbruch der Dunkelheit ankommen, zuerst das Jahresabschlusskonzert besuchen und bis zum Neujahrsmorgen bleiben. Eine warme Schale Reiskuchensuppe gibt in der langen Nacht Kraft."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "Der Wunschbriefkasten von Ganjeolgot"
+        },
+        {
+          "h": "Gut gerüstet für die kalte Nacht am Meer",
+          "p": [
+            "Im koreanischen Winter fühlt sich der Wind kälter an, als die Zahl auf dem Thermometer vermuten lässt. Wer die Nacht am Meer verbringt, friert zuerst an Hals, Ohren und Händen.",
+            "Mehrere dünne Schichten sind besser als ein einziges dickes Kleidungsstück, denn Sie können sie ausziehen, sobald Sie in einen Wärmeraum oder ins Warme kommen. Taschenwärmer gibt es in Convenience-Stores, und einer pro Tasche gehört im koreanischen Winter zur Grundausstattung.",
+            "Am Morgen nach Schneefall sind die Wege gefroren und rutschig. Meiden Sie Schuhe mit glatter Sohle."
+          ],
+          "photo": "cold",
+          "caption": "Menschen warten im Morgenlicht auf den Sonnenaufgang"
+        },
+        {
+          "h": "Zugtickets jetzt prüfen",
+          "p": [
+            "Nach Gangneung fährt der KTX ab dem Bahnhof Seoul und ab Cheongnyangni. Seit Oktober beginnt der Ticketverkauf 2 Monate vor der Abfahrt, die Tickets für den 31. Dezember sind also schon im Verkauf.",
+            "Ist die gewünschte Verbindung ausverkauft, schauen Sie auch nach anderen Tagen oder anderen Uhrzeiten. Am Neujahrsmorgen kann auch die Rückfahrt voll sein, prüfen Sie deshalb gleich das Rückfahrticket mit.",
+            "Die genaue Uhrzeit des Sonnenaufgangs am Neujahrsmorgen gibt das Korea Astronomy and Space Science Institute meist in der zweiten Dezemberhälfte bekannt. Ein kurzer Blick vor der Abreise verkürzt die Wartezeit."
+          ],
+          "photo": "train",
+          "caption": "Der Bahnhof Jeongdongjin direkt am Meer"
+        }
+      ],
+      "box": [
+        {
+          "k": "Wann",
+          "v": [
+            "Sonnenaufgangsveranstaltung in Gangneung: Nacht des 31. Dezember bis Morgen des 1. Januar",
+            "Sonnenaufgang in Ganjeolgot: 31. Dezember 18:00 Uhr bis 1. Januar 8:00 Uhr"
+          ]
+        },
+        {
+          "k": "Zeiten",
+          "v": [
+            "Jumunjin: Auftritte ab 21:00 Uhr, Countdown 23:30 Uhr",
+            "Jumunjin: Drohnenshow und Feuerwerk 0:00–0:20 Uhr",
+            "Jumunjin: Wärmeraum bis 7:20 Uhr, Sonnenaufgangsveranstaltung 7:20–8:00 Uhr"
+          ]
+        },
+        {
+          "k": "Preis",
+          "v": [
+            "Veranstaltungen in Gangneung und Ganjeolgot kostenlos"
+          ]
+        },
+        {
+          "k": "Anfahrt",
+          "v": [
+            "Gangneung: KTX ab Bahnhof Seoul und Cheongnyangni",
+            "Ticketverkauf 2 Monate vor der Abfahrt"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Die Offline-Notfallkarte (112, 119, 1330) und der Währungsrechner sind kostenlos nutzbar."
+          ]
+        }
+      ],
+      "outro": "Ziehen Sie sich warm an und begrüßen Sie die erste Sonne des neuen Jahres am Meer.",
+      "sources": [
+        "Tourismus-Website von Gangneung, Hinweise zum „Neujahrs-Sonnenaufgangsfest 2027“ und zum „Dokkaebi-Feuerwerksfest in Jumunjin“ (veröffentlicht am 1. Dezember 2026, abgerufen am 13. Dezember 2026)",
+        "Korea Tourism Organization, Informationen zur Sonnenaufgangsveranstaltung in Ganjeolgot (abgerufen am 13. Dezember 2026)",
+        "Korea Policy Briefing „KTX-Tickets ab 2 Monaten vorab“ (2. November 2026, abgerufen am 13. Dezember 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "es": {
+      "title": "Cómo ver el primer amanecer de 2027 en la costa este",
+      "summary": "Actos gratuitos de amanecer en Jumunjin, Gyeongpo y Jeongdongjin (Gangneung), espectáculo de drones y fuegos artificiales a medianoche y la espera nocturna en Ganjeolgot, Ulsan. Aquí tiene los horarios y cómo llegar.",
+      "hero_caption": "El sol saliendo sobre el mar en Jeongdongjin",
+      "lead": [
+        "En Corea, mucha gente empieza el año viendo el amanecer en la playa el día de Año Nuevo. La costa este, donde el sol sale directamente del mar, es el lugar más popular.",
+        "Este año también habrá actos gratuitos en varios puntos de la costa este, desde la noche del 31 de diciembre hasta la mañana del 1 de enero. A continuación encontrará, por orden, el programa de las tres playas de Gangneung y de Ganjeolgot en Ulsan, además de lo que conviene hacer ya con los billetes de tren. Para ayudarle a elegir dónde verlo, también hemos anotado en qué se diferencia cada lugar."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: recibir el Año Nuevo en tres playas",
+          "p": [
+            "La ciudad de Gangneung celebra el «Acto del amanecer de 2027» en tres lugares: el rompeolas Dokkaebi de Jumunjin, la plaza central de la playa de Gyeongpo y el Parque del Reloj de Arena de Jeongdongjin. Los actos van desde la noche del jueves 31 de diciembre hasta la mañana del viernes 1 de enero.",
+            "En los tres lugares la entrada es gratuita. Para elegir playa, lo mejor es tener en cuenta dónde se aloja y cómo llegará.",
+            "De los tres, solo Jumunjin tiene en su programa el espectáculo de drones y los fuegos artificiales de medianoche. Si quiere disfrutar del ambiente de fiesta desde la noche, elija Jumunjin; si prefiere llegar solo para el amanecer, puede elegir la playa más cercana a su alojamiento."
+          ],
+          "photo": "gangneung",
+          "caption": "Esperando el amanecer en la playa de Jeongdongjin"
+        },
+        {
+          "h": "Jumunjin: drones y fuegos artificiales a medianoche",
+          "p": [
+            "El programa más completo es el del rompeolas Dokkaebi de Jumunjin. El 31 de diciembre las actuaciones empiezan a las 21:00, y a las 23:30 llegan el saludo de Año Nuevo y la cuenta atrás.",
+            "Desde las 0:00, durante 20 minutos, un espectáculo de drones y fuegos artificiales llena el mar de la noche. Después, un refugio para entrar en calor permanece abierto hasta las 7:20, y el acto del amanecer va de 7:20 a 8:00.",
+            "Pasada la medianoche faltan más de siete horas para el amanecer. El refugio está abierto, pero puede llenarse; conviene pensar de antemano si prefiere descansar en el alojamiento y volver de madrugada.",
+            "El amanecer junto al mar es mucho más frío de lo que parece. Si piensa pasar la noche en vela, lleve un abrigo grueso, guantes y calentadores de manos."
+          ],
+          "photo": "jumunjin",
+          "caption": "Fuegos artificiales en el festival del amanecer de Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot, en Ulsan: una espera toda la noche",
+          "p": [
+            "Más al sur está Ganjeolgot, en el condado de Ulju, en Ulsan. El acto del amanecer dura aquí toda la noche, desde las 18:00 del 31 de diciembre hasta las 8:00 del 1 de enero.",
+            "Hay espectáculo de drones y fuegos artificiales, un concierto de fin de año, reparto de sopa de tteok (pastel de arroz) y carpas para resguardarse del frío. La entrada es gratuita.",
+            "Como empieza a las 18:00, antes que los actos de Gangneung, puede llegar antes de que anochezca, ver primero el concierto de fin de año y quedarse hasta la mañana de Año Nuevo. Un plato caliente de sopa de tteok da fuerzas en una noche larga."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "El buzón de los deseos de Ganjeolgot"
+        },
+        {
+          "h": "Cómo prepararse para el frío nocturno junto al mar",
+          "p": [
+            "En el invierno coreano, el viento enfría más de lo que indica el termómetro. Si pasa la noche junto al mar, lo primero que se enfría son el cuello, las orejas y las manos.",
+            "Es mejor llevar varias capas finas que una sola prenda gruesa, porque puede quitárselas enseguida al entrar en un refugio o en un lugar cerrado. Los calentadores de manos se venden en las tiendas de conveniencia, y llevar uno en cada bolsillo es lo básico en el invierno coreano.",
+            "La mañana siguiente a una nevada, los caminos están helados y resbalan. Evite el calzado de suela lisa."
+          ],
+          "photo": "cold",
+          "caption": "Gente esperando el amanecer bajo la luz del alba"
+        },
+        {
+          "h": "Compruebe ya los billetes de tren",
+          "p": [
+            "A Gangneung llega el KTX desde la estación de Seúl y desde Cheongnyangni. Desde octubre, los billetes de tren salen a la venta 2 meses antes de la salida, así que los del 31 de diciembre ya están a la venta.",
+            "Si no queda billete a la hora que quiere, mire también otras fechas u otros horarios. La mañana de Año Nuevo el viaje de vuelta también puede ir lleno, así que conviene mirar a la vez el billete de regreso.",
+            "La hora exacta del amanecer del día de Año Nuevo suele publicarla el Instituto Coreano de Astronomía y Ciencias del Espacio a finales de diciembre. Comprobarla una vez más antes de salir puede ahorrarle tiempo de espera."
+          ],
+          "photo": "train",
+          "caption": "La estación de Jeongdongjin, junto al mar"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cuándo",
+          "v": [
+            "Actos del amanecer en Gangneung: noche del 31 de diciembre a la mañana del 1 de enero",
+            "Amanecer en Ganjeolgot: del 31 de diciembre a las 18:00 al 1 de enero a las 8:00"
+          ]
+        },
+        {
+          "k": "Horarios",
+          "v": [
+            "Jumunjin: actuaciones desde las 21:00, cuenta atrás a las 23:30",
+            "Jumunjin: drones y fuegos artificiales 0:00–0:20",
+            "Jumunjin: refugio hasta las 7:20, acto del amanecer 7:20–8:00"
+          ]
+        },
+        {
+          "k": "Precio",
+          "v": [
+            "Actos de Gangneung y Ganjeolgot gratuitos"
+          ]
+        },
+        {
+          "k": "Cómo llegar",
+          "v": [
+            "Gangneung: KTX desde la estación de Seúl y Cheongnyangni",
+            "Venta de billetes de tren 2 meses antes de la salida"
+          ]
+        },
+        {
+          "k": "En Trabbit",
+          "v": [
+            "La tarjeta de emergencia sin conexión (112, 119, 1330) y la calculadora de divisas son gratuitas."
+          ]
+        }
+      ],
+      "outro": "Abríguese bien y reciba el primer sol del año junto al mar.",
+      "sources": [
+        "Sitio web de turismo de Gangneung, avisos del «Acto del amanecer de 2027» y del «Festival de fuegos artificiales Dokkaebi de Jumunjin» (publicado el 1 de diciembre de 2026, consultado el 13 de diciembre de 2026)",
+        "Korea Tourism Organization, información del acto del amanecer en Ganjeolgot (consultado el 13 de diciembre de 2026)",
+        "Korea Policy Briefing, «Billetes de KTX con 2 meses de antelación» (2 de noviembre de 2026, consultado el 13 de diciembre de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "fr": {
+      "title": "Voir le premier lever de soleil de 2027 sur la côte est",
+      "summary": "Événements gratuits de lever de soleil à Jumunjin, Gyeongpo et Jeongdongjin (Gangneung), spectacle de drones et feu d'artifice à minuit, et veillée toute la nuit à Ganjeolgot, près d'Ulsan. Voici les horaires et l'accès.",
+      "hero_caption": "Le soleil se lève sur la mer à Jeongdongjin",
+      "lead": [
+        "En Corée, beaucoup de gens commencent l'année en regardant le lever de soleil sur une plage le matin du 1er janvier. La côte est, où le soleil surgit directement de la mer, est l'endroit le plus prisé.",
+        "Cette année encore, des événements gratuits ont lieu en plusieurs endroits de la côte est, de la nuit du 31 décembre au matin du 1er janvier. Vous trouverez ci-dessous, tour à tour, le programme des trois plages de Gangneung et de Ganjeolgot, à Ulsan, ainsi que ce qu'il faut faire dès maintenant pour les billets de train. Pour vous aider à choisir où aller, nous avons aussi noté ce qui différencie chaque lieu."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung : accueillir la nouvelle année sur trois plages",
+          "p": [
+            "La ville de Gangneung organise l'« événement du lever de soleil 2027 » en trois lieux : la digue Dokkaebi de Jumunjin, la place centrale de la plage de Gyeongpo et le parc du Sablier de Jeongdongjin. Il se déroule de la nuit du jeudi 31 décembre au matin du vendredi 1er janvier.",
+            "L'entrée est gratuite dans les trois lieux. Pour choisir votre plage, tenez compte de l'endroit où vous logez et du trajet.",
+            "Parmi les trois, seule Jumunjin propose à son programme le spectacle de drones et le feu d'artifice de minuit. Si vous voulez profiter de l'ambiance de fête dès la nuit, choisissez Jumunjin ; si vous souhaitez simplement être là pour le lever de soleil, la plage la plus proche de votre hébergement fera l'affaire."
+          ],
+          "photo": "gangneung",
+          "caption": "À Jeongdongjin, en attendant le lever de soleil sur la plage"
+        },
+        {
+          "h": "Jumunjin : drones et feu d'artifice à minuit",
+          "p": [
+            "C'est à la digue Dokkaebi de Jumunjin que le programme est le plus fourni. Le 31 décembre, les spectacles commencent à 21 h, puis viennent les vœux et le compte à rebours à 23 h 30.",
+            "À partir de 0 h, un spectacle de drones et un feu d'artifice remplissent la mer nocturne pendant 20 minutes. Ensuite, un abri pour se réchauffer reste ouvert jusqu'à 7 h 20, et l'événement du lever de soleil a lieu de 7 h 20 à 8 h.",
+            "Passé minuit, il reste plus de sept heures avant le lever de soleil. L'abri est ouvert, mais il peut être bondé ; mieux vaut envisager dès maintenant de vous reposer à l'hébergement et de ressortir à l'aube.",
+            "L'aube au bord de la mer est bien plus froide qu'on ne le croit. Si vous comptez veiller toute la nuit, emportez un gros manteau, des gants et des chauffe-mains."
+          ],
+          "photo": "jumunjin",
+          "caption": "Feu d'artifice à la fête du lever de soleil de Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot, à Ulsan : attendre toute la nuit",
+          "p": [
+            "Plus au sud, il y a Ganjeolgot, dans le comté d'Ulju, à Ulsan. L'événement du lever de soleil y dure toute la nuit, du 31 décembre à 18 h au 1er janvier à 8 h.",
+            "Au programme : spectacle de drones et feu d'artifice, concert de fin d'année, distribution de soupe de tteok (gâteaux de riz) et tentes pour se protéger du froid. L'entrée est gratuite.",
+            "Comme cela commence à 18 h, plus tôt qu'à Gangneung, vous pouvez arriver avant la nuit, voir d'abord le concert de fin d'année et rester jusqu'au matin du Nouvel An. Un bol de soupe de tteok bien chaude aide à tenir pendant la longue nuit."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "La boîte aux lettres des vœux de Ganjeolgot"
+        },
+        {
+          "h": "Se préparer au froid de la nuit au bord de la mer",
+          "p": [
+            "En hiver, en Corée, le vent paraît plus froid que ne l'indique le thermomètre. Quand on passe la nuit au bord de la mer, ce sont le cou, les oreilles et les mains qui ont froid en premier.",
+            "Plusieurs couches fines valent mieux qu'un seul gros vêtement, car vous pouvez les enlever dès que vous entrez dans un abri ou dans un lieu chauffé. Les chauffe-mains se vendent en supérette, et en avoir un dans chaque poche fait partie de l'équipement de base de l'hiver coréen.",
+            "Le matin qui suit une chute de neige, les chemins sont gelés et glissants. Évitez les chaussures à semelle lisse."
+          ],
+          "photo": "cold",
+          "caption": "Des gens attendent le lever de soleil dans la lumière de l'aube"
+        },
+        {
+          "h": "Vérifiez dès maintenant vos billets de train",
+          "p": [
+            "Le KTX dessert Gangneung depuis la gare de Séoul et depuis Cheongnyangni. Depuis octobre, les billets de train sont mis en vente 2 mois avant le départ ; ceux du 31 décembre sont donc déjà en vente.",
+            "S'il n'y a plus de billet à l'heure souhaitée, regardez aussi d'autres dates ou d'autres horaires. Le matin du Nouvel An, le trajet retour peut lui aussi être très fréquenté ; mieux vaut donc consulter en même temps les billets de retour.",
+            "L'heure exacte du lever de soleil le matin du Nouvel An est généralement communiquée vers la fin décembre par l'Institut coréen d'astronomie et des sciences spatiales. Un dernier coup d'œil avant de partir peut vous éviter une attente trop longue."
+          ],
+          "photo": "train",
+          "caption": "La gare de Jeongdongjin, au bord de la mer"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quand",
+          "v": [
+            "Événements du lever de soleil à Gangneung : nuit du 31 décembre au matin du 1er janvier",
+            "Lever de soleil à Ganjeolgot : du 31 décembre à 18 h au 1er janvier à 8 h"
+          ]
+        },
+        {
+          "k": "Horaires",
+          "v": [
+            "Jumunjin : spectacles à partir de 21 h, compte à rebours à 23 h 30",
+            "Jumunjin : drones et feu d'artifice 0 h–0 h 20",
+            "Jumunjin : abri jusqu'à 7 h 20, événement du lever de soleil 7 h 20–8 h"
+          ]
+        },
+        {
+          "k": "Tarif",
+          "v": [
+            "Événements de Gangneung et de Ganjeolgot gratuits"
+          ]
+        },
+        {
+          "k": "Comment y aller",
+          "v": [
+            "Gangneung : KTX depuis la gare de Séoul et Cheongnyangni",
+            "Billets de train en vente 2 mois avant le départ"
+          ]
+        },
+        {
+          "k": "Dans Trabbit",
+          "v": [
+            "La carte d'urgence hors ligne (112, 119, 1330) et le convertisseur de devises sont gratuits."
+          ]
+        }
+      ],
+      "outro": "Couvrez-vous bien et accueillez le premier soleil de l'année au bord de la mer.",
+      "sources": [
+        "Site de tourisme de Gangneung, avis sur l'« événement du lever de soleil 2027 » et la « fête du feu d'artifice Dokkaebi de Jumunjin » (publiés le 1er décembre 2026, consultés le 13 décembre 2026)",
+        "Korea Tourism Organization, informations sur l'événement du lever de soleil à Ganjeolgot (consulté le 13 décembre 2026)",
+        "Korea Policy Briefing, « Billets de KTX 2 mois à l'avance » (2 novembre 2026, consulté le 13 décembre 2026)"
+      ],
+      "credit": "Photos : Korea Tourism Organization"
+    },
+    "id": {
+      "title": "Cara menyambut matahari terbit pertama 2027 di pantai timur Korea",
+      "summary": "Acara matahari terbit tahun baru gratis di Jumunjin, Gyeongpo, dan Jeongdongjin di Gangneung, pertunjukan drone dan kembang api tengah malam, serta Ganjeolgot di Ulsan yang buka semalam suntuk. Berikut jam dan cara menuju ke sana.",
+      "hero_caption": "Matahari terbit di atas laut Jeongdongjin",
+      "lead": [
+        "Di Korea, banyak orang memulai tahun baru dengan menyaksikan matahari terbit di tepi pantai pada tanggal 1 Januari. Pantai timur, tempat matahari muncul langsung dari laut, adalah yang paling populer.",
+        "Tahun ini pun acara gratis berlangsung di berbagai tempat di pantai timur dari malam 31 Desember hingga pagi 1 Januari. Berikut jadwal tiga pantai di Gangneung dan Ganjeolgot di Ulsan, serta tiket kereta yang perlu Anda periksa sekarang. Perbedaan tiap tempat juga kami catat agar Anda mudah memilih."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: menyambut tahun baru di tiga pantai",
+          "p": [
+            "Kota Gangneung mengadakan “Acara Matahari Terbit Tahun 2027” di tiga tempat: Pemecah Ombak Dokkaebi di Jumunjin, Lapangan Pusat Pantai Gyeongpo, dan Taman Jam Pasir di Jeongdongjin. Acara berlangsung dari malam Kamis, 31 Desember, hingga pagi Jumat, 1 Januari.",
+            "Ketiganya tidak memungut tiket masuk. Pilih pantai berdasarkan tempat Anda menginap dan rute perjalanan Anda.",
+            "Dari ketiganya, yang jadwalnya memuat pertunjukan drone dan kembang api tengah malam adalah Jumunjin. Jika ingin menikmati suasana festival sejak malam, pilih Jumunjin; jika hanya ingin melihat matahari terbit pagi hari, pilih pantai yang paling dekat dengan penginapan Anda."
+          ],
+          "photo": "gangneung",
+          "caption": "Menunggu matahari terbit di pantai Jeongdongjin"
+        },
+        {
+          "h": "Jumunjin: drone dan kembang api tengah malam",
+          "p": [
+            "Jadwal paling padat ada di Pemecah Ombak Dokkaebi, Jumunjin. Pertunjukan dimulai pukul 21.00 pada 31 Desember, lalu ucapan selamat tahun baru dan hitung mundur dimulai pukul 23.30.",
+            "Mulai pukul 00.00 pada 1 Januari, pertunjukan drone dan kembang api memenuhi laut malam selama 20 menit. Setelah itu, tempat berlindung penghangat dibuka sampai pukul 07.20, dan acara matahari terbit berlangsung pukul 07.20–08.00.",
+            "Setelah tengah malam, masih ada lebih dari tujuh jam sebelum matahari terbit. Tempat berlindung itu buka, tetapi bisa sangat ramai, jadi ada baiknya Anda merencanakan beristirahat di penginapan lalu kembali menjelang subuh.",
+            "Subuh di tepi pantai jauh lebih dingin daripada yang dibayangkan. Jika berniat begadang, bawalah mantel tebal, sarung tangan, dan penghangat tangan."
+          ],
+          "photo": "jumunjin",
+          "caption": "Kembang api di festival matahari terbit Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot, Ulsan: menunggu matahari terbit semalam suntuk",
+          "p": [
+            "Di arah selatan ada Ganjeolgot di Kabupaten Ulju, Ulsan. Acara matahari terbit di sini berlangsung semalam suntuk, dari pukul 18.00 pada 31 Desember sampai pukul 08.00 pada 1 Januari.",
+            "Ada pertunjukan drone dan kembang api serta konser akhir tahun. Sup kue beras dibagikan, dan tenda untuk berlindung dari dingin disediakan. Tidak ada tiket masuk.",
+            "Karena dimulai pukul 18.00, lebih awal daripada acara di Gangneung, Anda bisa tiba sebelum matahari terbenam, menonton konser akhir tahun terlebih dahulu, lalu bertahan sampai pagi tahun baru. Semangkuk sup kue beras hangat membantu Anda melewati malam yang panjang."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "Kotak pos harapan di Ganjeolgot"
+        },
+        {
+          "h": "Bersiap menghadapi dinginnya malam di tepi pantai",
+          "p": [
+            "Musim dingin di Korea terasa lebih dingin karena angin, bukan karena angka di termometer. Jika bermalam di pantai, leher, telinga, dan tangan akan terasa dingin lebih dulu.",
+            "Beberapa lapis pakaian tipis lebih baik daripada satu pakaian tebal, karena bisa langsung dilepas saat Anda masuk ke tempat berlindung atau ke dalam ruangan. Penghangat tangan dijual di minimarket, dan satu buah di tiap saku adalah persiapan dasar musim dingin di Korea.",
+            "Pada pagi sehari setelah salju turun, jalanan membeku dan licin. Hindari sepatu dengan sol yang licin."
+          ],
+          "photo": "cold",
+          "caption": "Orang-orang menunggu matahari terbit di bawah cahaya fajar"
+        },
+        {
+          "h": "Periksa tiket kereta sekarang",
+          "p": [
+            "Ke Gangneung ada KTX dari Stasiun Seoul dan Stasiun Cheongnyangni. Sejak Oktober, tiket kereta dijual mulai dua bulan sebelum keberangkatan, jadi tiket 31 Desember sudah dijual.",
+            "Jika tiket pada jam yang Anda inginkan tidak ada, lihat juga tanggal atau jam lain. Perjalanan pulang pada pagi tahun baru juga bisa ramai, jadi sebaiknya periksa tiket pulang sekaligus.",
+            "Jam pasti matahari terbit pada pagi tahun baru biasanya diumumkan oleh Institut Astronomi dan Ilmu Antariksa Korea pada akhir Desember. Memeriksanya sekali lagi sebelum berangkat bisa mengurangi waktu menunggu."
+          ],
+          "photo": "train",
+          "caption": "Stasiun Jeongdongjin tepat di tepi laut"
+        }
+      ],
+      "box": [
+        {
+          "k": "Kapan",
+          "v": [
+            "Acara matahari terbit Gangneung: malam 31 Des – pagi 1 Jan",
+            "Acara matahari terbit Ganjeolgot: 31 Des 18.00 – 1 Jan 08.00"
+          ]
+        },
+        {
+          "k": "Jam",
+          "v": [
+            "Jumunjin: pertunjukan mulai 21.00, hitung mundur 23.30",
+            "Jumunjin: drone dan kembang api 00.00–00.20",
+            "Jumunjin: tempat berlindung sampai 07.20, acara matahari terbit 07.20–08.00"
+          ]
+        },
+        {
+          "k": "Biaya",
+          "v": [
+            "Acara di Gangneung dan Ganjeolgot semuanya gratis"
+          ]
+        },
+        {
+          "k": "Cara ke sana",
+          "v": [
+            "Gangneung: KTX dari Stasiun Seoul atau Stasiun Cheongnyangni",
+            "Tiket kereta dijual mulai dua bulan sebelum keberangkatan"
+          ]
+        },
+        {
+          "k": "Di Trabbit",
+          "v": [
+            "Kartu darurat offline (112, 119, 1330) dan kalkulator kurs dapat Anda gunakan secara gratis."
+          ]
+        }
+      ],
+      "outro": "Berpakaianlah yang hangat, lalu sambut matahari pertama tahun ini di tepi laut.",
+      "sources": [
+        "Situs pariwisata Gangneung, informasi “Acara Matahari Terbit Tahun 2027” dan “Festival Kembang Api Dokkaebi Jumunjin” (diunggah 1 Desember 2026, diperiksa 13 Desember 2026)",
+        "Organisasi Pariwisata Korea, informasi acara matahari terbit Ganjeolgot (diperiksa 13 Desember 2026)",
+        "Policy Briefing, “Pemesanan tiket KTX mulai dua bulan sebelumnya” (2 November 2026, diperiksa 13 Desember 2026)"
+      ],
+      "credit": "Foto: Organisasi Pariwisata Korea"
+    },
+    "pt_br": {
+      "title": "Como ver o primeiro nascer do sol de 2027 na costa leste da Coreia",
+      "summary": "Eventos gratuitos de nascer do sol em Jumunjin, Gyeongpo e Jeongdongjin, em Gangneung, drones e fogos à meia-noite e a espera a noite toda em Ganjeolgot, em Ulsan. Veja os horários e como chegar.",
+      "hero_caption": "O sol nascendo sobre o mar em Jeongdongjin",
+      "lead": [
+        "Na Coreia, muita gente começa o ano vendo o nascer do sol na praia, no dia 1º de janeiro. A costa leste, onde o sol sobe direto do mar, é o lugar mais procurado.",
+        "Este ano também há eventos gratuitos em vários pontos da costa leste, da noite de 31 de dezembro até a manhã de 1º de janeiro. Veja a programação das três praias de Gangneung e de Ganjeolgot, em Ulsan, além das passagens de trem que vale a pena conferir agora. Também anotamos o que muda de um lugar para outro, para ajudar na escolha."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: o Ano-Novo em três praias",
+          "p": [
+            "A cidade de Gangneung faz o «Evento de Nascer do Sol de 2027» em três lugares: o quebra-mar Dokkaebi, em Jumunjin, a praça central da praia de Gyeongpo e o Parque da Ampulheta, em Jeongdongjin. O evento vai da noite de quinta-feira, 31 de dezembro, até a manhã de sexta-feira, 1º de janeiro.",
+            "Nos três lugares a entrada é gratuita. Escolha a praia de acordo com onde você vai ficar e com o caminho até lá.",
+            "Dos três, o único com drones e fogos à meia-noite na programação é Jumunjin. Se você quer curtir o clima de festa desde a noite, vá a Jumunjin; se quer apenas o nascer do sol, escolha a praia mais perto da sua hospedagem."
+          ],
+          "photo": "gangneung",
+          "caption": "Esperando o nascer do sol na praia de Jeongdongjin"
+        },
+        {
+          "h": "Jumunjin: drones e fogos à meia-noite",
+          "p": [
+            "A programação mais cheia está no quebra-mar Dokkaebi, em Jumunjin. As apresentações começam às 21h do dia 31 de dezembro, e a saudação de Ano-Novo e a contagem regressiva, às 23h30.",
+            "A partir da 0h do dia 1º de janeiro, drones e fogos de artifício enchem o mar da noite por 20 minutos. Depois disso, um abrigo para se aquecer fica aberto até as 7h20, e o evento de nascer do sol vai das 7h20 às 8h.",
+            "Depois da meia-noite, ainda faltam mais de sete horas para o nascer do sol. O abrigo está aberto, mas pode ficar lotado; vale já pensar em descansar na hospedagem e voltar de madrugada.",
+            "A madrugada à beira-mar é bem mais fria do que se imagina. Se você pretende passar a noite acordado, leve casaco grosso, luvas e aquecedores de mão."
+          ],
+          "photo": "jumunjin",
+          "caption": "Fogos no festival de nascer do sol de Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot, Ulsan: a espera a noite toda",
+          "p": [
+            "Mais ao sul fica Ganjeolgot, em Ulju, Ulsan. O evento de nascer do sol aqui dura a noite toda, das 18h do dia 31 de dezembro às 8h do dia 1º de janeiro.",
+            "Há show de drones e fogos, além de um concerto de fim de ano; também distribuem sopa de bolinhos de arroz, e há tendas para se proteger do frio. A entrada é gratuita.",
+            "Como começa às 18h, mais cedo que os eventos de Gangneung, dá para chegar antes de escurecer, assistir primeiro ao concerto de fim de ano e ficar até a manhã de Ano-Novo. Uma tigela de sopa de bolinhos de arroz quente ajuda a atravessar a noite longa."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "A caixa de correio dos desejos em Ganjeolgot"
+        },
+        {
+          "h": "Preparando-se para o frio da noite à beira-mar",
+          "p": [
+            "No inverno coreano, o vento faz parecer mais frio do que o número do termômetro. Passando a noite na praia, pescoço, orelhas e mãos sentem o frio primeiro.",
+            "Várias camadas finas são melhores do que uma roupa grossa, porque dá para tirá-las logo ao entrar em um abrigo ou em um local fechado. Aquecedores de mão são vendidos em lojas de conveniência, e levar um em cada bolso é o básico de preparo para o inverno coreano.",
+            "Na manhã seguinte a uma nevada, as ruas ficam congeladas e escorregadias. Evite sapatos de sola lisa."
+          ],
+          "photo": "cold",
+          "caption": "Pessoas esperando o nascer do sol sob a luz da madrugada"
+        },
+        {
+          "h": "Confira as passagens de trem agora",
+          "p": [
+            "Para Gangneung, há KTX saindo da estação de Seul e da estação de Cheongnyangni. Desde outubro, as passagens de trem passaram a ser vendidas com 2 meses de antecedência, então as de 31 de dezembro já estão à venda.",
+            "Se não houver passagem no horário que você quer, veja também outras datas e horários. A volta na manhã de Ano-Novo também pode ficar cheia, então é bom conferir a passagem de volta ao mesmo tempo.",
+            "O horário exato do nascer do sol na manhã de Ano-Novo costuma ser divulgado no fim de dezembro pelo Instituto Coreano de Astronomia e Ciência Espacial. Conferir mais uma vez antes de sair pode reduzir o tempo de espera."
+          ],
+          "photo": "train",
+          "caption": "A estação de Jeongdongjin, ao lado do mar"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quando",
+          "v": [
+            "Evento de nascer do sol de Gangneung: noite de 31 de dezembro a manhã de 1º de janeiro",
+            "Evento de nascer do sol de Ganjeolgot: 31 de dezembro, 18h, a 1º de janeiro, 8h"
+          ]
+        },
+        {
+          "k": "Horários",
+          "v": [
+            "Jumunjin: apresentações a partir das 21h, contagem regressiva às 23h30",
+            "Jumunjin: drones e fogos das 0h às 0h20",
+            "Jumunjin: abrigo até as 7h20, evento de nascer do sol das 7h20 às 8h"
+          ]
+        },
+        {
+          "k": "Preço",
+          "v": [
+            "Os eventos de Gangneung e Ganjeolgot são todos gratuitos"
+          ]
+        },
+        {
+          "k": "Como chegar",
+          "v": [
+            "Gangneung: KTX da estação de Seul ou da estação de Cheongnyangni",
+            "Passagens de trem vendidas com 2 meses de antecedência"
+          ]
+        },
+        {
+          "k": "No Trabbit",
+          "v": [
+            "Você pode usar de graça o cartão de emergência offline (112, 119, 1330) e a calculadora de câmbio."
+          ]
+        }
+      ],
+      "outro": "Agasalhe-se bem e receba o primeiro sol do ano à beira-mar.",
+      "sources": [
+        "Site de turismo de Gangneung, informações sobre o «Evento de Nascer do Sol de 2027» e o «Festival de Fogos Dokkaebi de Jumunjin» (publicado em 1º de dezembro de 2026, consultado em 13 de dezembro de 2026)",
+        "Korea Tourism Organization, informações sobre o evento de nascer do sol de Ganjeolgot (consultado em 13 de dezembro de 2026)",
+        "Policy Briefing, «Reserva de KTX com 2 meses de antecedência» (2 de novembro de 2026, consultado em 13 de dezembro de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "ru": {
+      "title": "Как встретить первый рассвет 2027 года на восточном побережье",
+      "summary": "Бесплатные мероприятия встречи рассвета в Чумунджине, Кёнпхо и Чондонджине (Каннын), шоу дронов и салют в полночь и ночное ожидание в Канджольготе (Ульсан). Собрали часы и способы добраться.",
+      "hero_caption": "Солнце поднимается над морем в Чондонджине",
+      "lead": [
+        "В Корее многие начинают год с рассвета на берегу моря утром 1 января. Самое популярное место — восточное побережье, где солнце поднимается прямо из воды.",
+        "И в этом году с ночи 31 декабря до утра 1 января во многих местах восточного побережья пройдут бесплатные мероприятия. Ниже по порядку программа на трёх пляжах Каннына и в Канджольготе (Ульсан), а также то, что стоит сделать уже сейчас с билетами на поезд. Чтобы вам было проще выбрать, где встречать рассвет, мы отметили и чем отличаются эти места."
+      ],
+      "sections": [
+        {
+          "h": "Каннын: Новый год на трёх пляжах",
+          "p": [
+            "Город Каннын проводит «Встречу рассвета 2027 года» в трёх местах: на волнорезе Токкэби в Чумунджине, на центральной площади пляжа Кёнпхо и в парке Песочных часов в Чондонджине. Мероприятия идут с ночи четверга, 31 декабря, до утра пятницы, 1 января.",
+            "Вход во всех трёх местах бесплатный. Какой пляж выбрать, лучше решить, исходя из того, где вы остановились и как будете добираться.",
+            "Из трёх мест шоу дронов и салют в полночь есть в программе только в Чумунджине. Если хотите почувствовать праздничную атмосферу уже с ночи, выбирайте Чумунджин; если хотите успеть лишь к утреннему рассвету, подойдёт пляж поближе к вашему жилью."
+          ],
+          "photo": "gangneung",
+          "caption": "В ожидании рассвета на пляже Чондонджин"
+        },
+        {
+          "h": "Чумунджин: шоу дронов и салют в полночь",
+          "p": [
+            "Самая насыщенная программа — на волнорезе Токкэби в Чумунджине. 31 декабря выступления начинаются в 21:00, а в 23:30 — новогоднее поздравление и обратный отсчёт.",
+            "С 00:00 в течение 20 минут шоу дронов и салют наполняют ночное море огнями. После этого до 07:20 работает тёплый павильон, а мероприятие встречи рассвета идёт с 07:20 до 08:00.",
+            "После полуночи до встречи рассвета остаётся больше семи часов. Тёплый павильон открыт, но там может быть многолюдно, так что заранее подумайте, не отдохнуть ли в жилье и не вернуться ли на рассвете.",
+            "Рассвет у моря гораздо холоднее, чем кажется. Если собираетесь не спать всю ночь, обязательно возьмите тёплое пальто, перчатки и грелки для рук."
+          ],
+          "photo": "jumunjin",
+          "caption": "Салют на празднике рассвета в Чондонджине"
+        },
+        {
+          "h": "Канджольгот в Ульсане: ожидание рассвета всю ночь",
+          "p": [
+            "Южнее находится Канджольгот в уезде Ульчжу города Ульсан. Встреча рассвета здесь идёт всю ночь — с 18:00 31 декабря до 08:00 1 января.",
+            "Пройдут шоу дронов и салют и новогодний концерт, будут угощать супом ттоккук, а от холода можно укрыться в палатках. Вход бесплатный.",
+            "Поскольку программа начинается в 18:00, раньше, чем в Канныне, можно приехать до темноты, сначала посмотреть новогодний концерт и остаться до утра Нового года. Горячая миска супа ттоккук придаёт сил в долгую ночь."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "Почтовый ящик желаний в Канджольготе"
+        },
+        {
+          "h": "Как подготовиться к холодной ночи у моря",
+          "p": [
+            "Корейской зимой ветер кажется холоднее, чем показывает термометр. Если проводить ночь у моря, раньше всего мёрзнут шея, уши и руки.",
+            "Лучше надеть несколько тонких слоёв, чем одну толстую вещь: слои можно сразу снять, как только зайдёте в павильон или в помещение. Грелки для рук продаются в круглосуточных магазинах, и по одной в каждом кармане — это основа зимней экипировки в Корее.",
+            "Утром после снегопада дороги покрыты льдом и скользкие. Не надевайте обувь с гладкой подошвой."
+          ],
+          "photo": "cold",
+          "caption": "Люди ждут рассвета в утреннем свете"
+        },
+        {
+          "h": "Проверьте билеты на поезд уже сейчас",
+          "p": [
+            "В Каннын ходит KTX от вокзала Сеул и от станции Чхоннянни. С октября билеты на поезд поступают в продажу за 2 месяца до отправления, поэтому билеты на 31 декабря уже продаются.",
+            "Если нужного времени нет, посмотрите другие даты и другие часы. Утром в Новый год обратный путь тоже может быть переполнен, так что лучше сразу проверить и обратные билеты.",
+            "Точное время рассвета в утро Нового года Корейский институт астрономии и космической науки обычно объявляет в конце декабря. Если проверить его ещё раз перед выездом, можно меньше ждать на холоде."
+          ],
+          "photo": "train",
+          "caption": "Станция Чондонджин прямо у моря"
+        }
+      ],
+      "box": [
+        {
+          "k": "Когда",
+          "v": [
+            "Встреча рассвета в Канныне: с ночи 31 декабря до утра 1 января",
+            "Встреча рассвета в Канджольготе: с 18:00 31 декабря до 08:00 1 января"
+          ]
+        },
+        {
+          "k": "Часы",
+          "v": [
+            "Чумунджин: выступления с 21:00, обратный отсчёт в 23:30",
+            "Чумунджин: шоу дронов и салют 00:00–00:20",
+            "Чумунджин: тёплый павильон до 07:20, встреча рассвета 07:20–08:00"
+          ]
+        },
+        {
+          "k": "Стоимость",
+          "v": [
+            "Мероприятия в Канныне и Канджольготе бесплатные"
+          ]
+        },
+        {
+          "k": "Как добраться",
+          "v": [
+            "Каннын: KTX от вокзала Сеул и станции Чхоннянни",
+            "Билеты на поезд продаются за 2 месяца до отправления"
+          ]
+        },
+        {
+          "k": "В Trabbit",
+          "v": [
+            "Офлайн-карточка экстренных служб (112, 119, 1330) и калькулятор курса валют доступны бесплатно."
+          ]
+        }
+      ],
+      "outro": "Оденьтесь потеплее и встретьте первое солнце года у моря.",
+      "sources": [
+        "Туристический сайт Каннына, объявления о «Встрече рассвета 2027 года» и «Фестивале салюта Токкэби в Чумунджине» (опубликовано 1 декабря 2026 года, проверено 13 декабря 2026 года)",
+        "Корейская туристическая организация, сведения о встрече рассвета в Канджольготе (проверено 13 декабря 2026 года)",
+        "Корейский портал политики, «Билеты на KTX за 2 месяца» (2 ноября 2026 года, проверено 13 декабря 2026 года)"
+      ],
+      "credit": "Фото: Корейская туристическая организация"
+    },
+    "th": {
+      "title": "ชมพระอาทิตย์ขึ้นวันแรกของปี 2027 ที่ชายฝั่งทะเลตะวันออก",
+      "summary": "กิจกรรมชมพระอาทิตย์ขึ้นฟรีที่ชูมุนจิน คยองโพ และช็องดงจินในคังนึง โดรนโชว์และพลุตอนเที่ยงคืน ไปจนถึงคันจอลกตในอุลซานที่เปิดตลอดทั้งคืน สรุปเวลาและวิธีเดินทางไว้ให้แล้ว",
+      "hero_caption": "พระอาทิตย์ที่ลอยขึ้นเหนือทะเลช็องดงจิน",
+      "lead": [
+        "ในเกาหลี มีคนจำนวนมากที่ไปชมพระอาทิตย์ขึ้นริมทะเลในวันขึ้นปีใหม่ เพื่อเริ่มต้นปีใหม่ ชายฝั่งทะเลตะวันออกที่พระอาทิตย์โผล่ขึ้นจากทะเลโดยตรงเป็นที่ยอดนิยมที่สุด",
+        "ปีนี้ก็มีกิจกรรมฟรีหลายแห่งตามชายฝั่งทะเลตะวันออกตั้งแต่คืนวันที่ 31 ธันวาคมถึงเช้าวันที่ 1 มกราคม เราสรุปกำหนดการของชายหาดสามแห่งในคังนึงและคันจอลกตในอุลซาน รวมถึงเรื่องตั๋วรถไฟที่ควรเช็กตั้งแต่ตอนนี้ไว้ตามลำดับ และเขียนความแตกต่างของแต่ละที่ไว้ด้วย เพื่อช่วยให้ตัดสินใจได้ว่าจะไปชมที่ไหน"
+      ],
+      "sections": [
+        {
+          "h": "คังนึง ต้อนรับปีใหม่พร้อมกันที่ชายหาดสามแห่ง",
+          "p": [
+            "เมืองคังนึงจัด “กิจกรรมชมพระอาทิตย์ขึ้นปีจองมี 2027” ใน 3 แห่ง ได้แก่ เขื่อนกันคลื่นดกแกบีที่ชูมุนจิน ลานกลางชายหาดคยองโพ และสวนนาฬิกาทรายที่ช็องดงจิน กิจกรรมจัดต่อเนื่องตั้งแต่คืนวันพฤหัสบดีที่ 31 ธันวาคมถึงเช้าวันศุกร์ที่ 1 มกราคม",
+            "ทั้งสามแห่งไม่เสียค่าเข้าชม จะเลือกไปชายหาดไหนก็พิจารณาจากที่พักและเส้นทางไป-กลับ",
+            "ในสามแห่งนี้ ที่มีโดรนโชว์และพลุตอนเที่ยงคืนอยู่ในตารางคือชูมุนจิน ถ้าอยากสนุกกับบรรยากาศงานเทศกาลตั้งแต่ตอนกลางคืนก็เลือกชูมุนจิน ถ้าต้องการไปให้ทันชมพระอาทิตย์ขึ้นตอนเช้าอย่างเดียว ก็เลือกชายหาดที่อยู่ใกล้ที่พัก"
+          ],
+          "photo": "gangneung",
+          "caption": "ชายหาดช็องดงจินที่รอชมพระอาทิตย์ขึ้น"
+        },
+        {
+          "h": "ชูมุนจิน โดรนโชว์และพลุตอนเที่ยงคืน",
+          "p": [
+            "ที่ที่มีกิจกรรมมากที่สุดคือเขื่อนกันคลื่นดกแกบีที่ชูมุนจิน การแสดงเริ่มตั้งแต่ 3 ทุ่มของวันที่ 31 ธันวาคม และเวลา 23:30 น. จะมีคำอวยพรปีใหม่และการนับถอยหลัง",
+            "ตั้งแต่เที่ยงคืนวันที่ 1 มกราคมเป็นเวลา 20 นาที โดรนโชว์และพลุจะแต่งแต้มท้องทะเลยามค่ำคืน หลังจากนั้นจะเปิดจุดพักให้คลายหนาวจนถึง 07:20 น. และกิจกรรมชมพระอาทิตย์ขึ้นจัดตั้งแต่ 07:20 ถึง 08:00 น.",
+            "หลังเที่ยงคืนยังเหลือเวลาอีกเกินเจ็ดชั่วโมงกว่าจะถึงพระอาทิตย์ขึ้น แม้จุดพักจะเปิดอยู่ แต่อาจมีคนมาก จึงควรคิดไว้ก่อนว่าอาจพักที่ห้องแล้วค่อยกลับมาอีกครั้งตอนใกล้รุ่ง",
+            "รุ่งเช้าริมทะเลหนาวกว่าที่คิดมาก ถ้าตั้งใจอยู่ตลอดคืน อย่าลืมเตรียมเสื้อโค้ตหนา ถุงมือ และแผ่นร้อน"
+          ],
+          "photo": "jumunjin",
+          "caption": "พลุในเทศกาลชมพระอาทิตย์ขึ้นที่ช็องดงจิน"
+        },
+        {
+          "h": "คันจอลกตในอุลซาน รอชมพระอาทิตย์ขึ้นตลอดทั้งคืน",
+          "p": [
+            "ถ้าเดินทางลงใต้จะพบคันจอลกตในเขตอุลจู เมืองอุลซาน กิจกรรมชมพระอาทิตย์ขึ้นที่นี่จัดต่อเนื่องตลอดคืน ตั้งแต่ 6 โมงเย็นของวันที่ 31 ธันวาคมถึง 8 โมงเช้าของวันที่ 1 มกราคม",
+            "มีโดรนโชว์ การแสดงพลุ และคอนเสิร์ตส่งท้ายปี รวมถึงจุดแจกต็อกกุก (ซุปต็อก) และเต็นท์กันหนาวไว้หลบความเย็น ไม่เสียค่าเข้าชม",
+            "เนื่องจากเริ่มตั้งแต่ 6 โมงเย็น ซึ่งเร็วกว่ากิจกรรมที่คังนึง จึงไปถึงก่อนพระอาทิตย์ตก ชมคอนเสิร์ตส่งท้ายปีก่อน แล้วอยู่ต่อจนถึงเช้าวันปีใหม่ก็ได้ ต็อกกุกอุ่น ๆ สักชามช่วยให้ผ่านคืนที่ยาวนานไปได้"
+          ],
+          "photo": "ganjeolgot",
+          "caption": "ตู้ไปรษณีย์แห่งความหวังที่คันจอลกต"
+        },
+        {
+          "h": "เตรียมรับมือความหนาวยามค่ำคืนริมทะเล",
+          "p": [
+            "ฤดูหนาวของเกาหลีรู้สึกหนาวด้วยลมมากกว่าตัวเลขบนเทอร์โมมิเตอร์ ถ้าอยู่ริมทะเลตลอดคืน คอ หู และมือจะเย็นก่อนใคร",
+            "การใส่เสื้อบางหลายชั้นดีกว่าใส่เสื้อหนาตัวเดียว เพราะถอดออกได้ทันทีเมื่อเข้าไปในจุดพักหรือในอาคาร แผ่นร้อนมีขายตามร้านสะดวกซื้อ และการใส่ไว้ในกระเป๋าทุกใบใบละหนึ่งแผ่นคือการเตรียมตัวพื้นฐานของหน้าหนาวในเกาหลี",
+            "เช้าวันถัดจากวันที่หิมะตก ถนนจะแข็งตัวและลื่น หลีกเลี่ยงรองเท้าที่พื้นเรียบลื่น"
+          ],
+          "photo": "cold",
+          "caption": "ผู้คนที่รอชมพระอาทิตย์ขึ้นใต้แสงยามรุ่งอรุณ"
+        },
+        {
+          "h": "ตั๋วรถไฟ เช็กได้ตั้งแต่ตอนนี้",
+          "p": [
+            "ไปคังนึงได้โดยรถไฟ KTX จากสถานีโซลและสถานีชองนยางนี ตั้งแต่เดือนตุลาคม ตั๋วรถไฟเริ่มขายล่วงหน้า 2 เดือนก่อนวันเดินทาง และตั๋ววันที่ 31 ธันวาคมก็เปิดขายแล้ว",
+            "ถ้าไม่มีตั๋วในเวลาที่ต้องการ ลองดูวันอื่นหรือช่วงเวลาอื่นด้วย เช้าวันปีใหม่ขากลับอาจแออัด จึงควรดูตั๋วขากลับไปพร้อมกัน",
+            "เวลาพระอาทิตย์ขึ้นที่แน่นอนในเช้าวันปีใหม่ สถาบันดาราศาสตร์เกาหลีมักประกาศช่วงปลายเดือนธันวาคม ถ้าเช็กอีกครั้งก่อนออกเดินทางก็จะช่วยลดเวลารอได้"
+          ],
+          "photo": "train",
+          "caption": "สถานีช็องดงจินริมทะเล"
+        }
+      ],
+      "box": [
+        {
+          "k": "เมื่อไร",
+          "v": [
+            "กิจกรรมชมพระอาทิตย์ขึ้นที่คังนึง คืนวันที่ 31 ธ.ค. ถึงเช้าวันที่ 1 ม.ค.",
+            "กิจกรรมชมพระอาทิตย์ขึ้นที่คันจอลกต 31 ธ.ค. 18:00 ถึง 1 ม.ค. 08:00"
+          ]
+        },
+        {
+          "k": "เวลา",
+          "v": [
+            "ชูมุนจิน การแสดงเริ่ม 21:00 นับถอยหลัง 23:30",
+            "ชูมุนจิน โดรนโชว์·พลุ 00:00 ถึง 00:20",
+            "ชูมุนจิน จุดพักถึง 07:20 กิจกรรมชมพระอาทิตย์ขึ้น 07:20 ถึง 08:00"
+          ]
+        },
+        {
+          "k": "ค่าใช้จ่าย",
+          "v": [
+            "กิจกรรมที่คังนึงและคันจอลกตฟรีทั้งคู่"
+          ]
+        },
+        {
+          "k": "การเดินทาง",
+          "v": [
+            "คังนึง: KTX จากสถานีโซลและสถานีชองนยางนี",
+            "ตั๋วรถไฟเริ่มขายล่วงหน้า 2 เดือนก่อนวันเดินทาง"
+          ]
+        },
+        {
+          "k": "ใน Trabbit",
+          "v": [
+            "ใช้บัตรฉุกเฉินแบบออฟไลน์ (112, 119, 1330) และเครื่องคิดเลขอัตราแลกเปลี่ยนได้ฟรี"
+          ]
+        }
+      ],
+      "outro": "แต่งตัวให้อบอุ่น แล้วไปต้อนรับพระอาทิตย์ดวงแรกของปีใหม่ริมทะเลกัน",
+      "sources": [
+        "เว็บไซต์ท่องเที่ยวคังนึง ข้อมูล “กิจกรรมชมพระอาทิตย์ขึ้นปีจองมี 2027” และ “เทศกาลพลุดกแกบีที่ชูมุนจิน” (โพสต์เมื่อ 1 ธันวาคม 2026 ตรวจสอบเมื่อ 13 ธันวาคม 2026)",
+        "องค์การการท่องเที่ยวแห่งเกาหลี ข้อมูลกิจกรรมชมพระอาทิตย์ขึ้นที่คันจอลกต (ตรวจสอบเมื่อ 13 ธันวาคม 2026)",
+        "สรุปนโยบาย “จองตั๋ว KTX ล่วงหน้า 2 เดือน” (2 พฤศจิกายน 2026 ตรวจสอบเมื่อ 13 ธันวาคม 2026)"
+      ],
+      "credit": "ภาพถ่าย: องค์การการท่องเที่ยวแห่งเกาหลี"
+    },
+    "vi": {
+      "title": "Cách đón bình minh đầu tiên năm 2027 ở bờ biển phía đông Hàn Quốc",
+      "summary": "Sự kiện ngắm bình minh miễn phí ở Jumunjin, Gyeongpo và Jeongdongjin của Gangneung, màn trình diễn drone và pháo hoa lúc nửa đêm, cùng Ganjeolgot ở Ulsan mở suốt đêm. Dưới đây là giờ giấc và cách đến nơi.",
+      "hero_caption": "Mặt trời mọc trên biển Jeongdongjin",
+      "lead": [
+        "Ở Hàn Quốc, nhiều người bắt đầu năm mới bằng cách ngắm bình minh trên bãi biển vào ngày 1 tháng 1. Bờ biển phía đông, nơi mặt trời mọc thẳng từ biển, là nơi được ưa chuộng nhất.",
+        "Năm nay, các sự kiện miễn phí cũng diễn ra khắp bờ biển phía đông từ đêm 31 tháng 12 đến sáng 1 tháng 1. Dưới đây là lịch trình của ba bãi biển ở Gangneung và Ganjeolgot ở Ulsan, cùng chuyện vé tàu bạn nên kiểm tra ngay bây giờ. Chúng tôi cũng ghi lại điểm khác nhau của từng nơi để bạn dễ chọn."
+      ],
+      "sections": [
+        {
+          "h": "Gangneung: đón năm mới ở ba bãi biển",
+          "p": [
+            "Thành phố Gangneung tổ chức “Sự kiện ngắm bình minh năm 2027” tại ba nơi: đê chắn sóng Dokkaebi ở Jumunjin, quảng trường trung tâm bãi biển Gyeongpo và Công viên Đồng hồ cát ở Jeongdongjin. Sự kiện kéo dài từ đêm thứ Năm, ngày 31 tháng 12 đến sáng thứ Sáu, ngày 1 tháng 1.",
+            "Cả ba nơi đều không thu phí vào cửa. Hãy chọn bãi biển dựa vào nơi bạn lưu trú và đường đi.",
+            "Trong ba nơi, Jumunjin là nơi có màn trình diễn drone và pháo hoa lúc nửa đêm trong lịch trình. Nếu muốn tận hưởng không khí lễ hội từ buổi tối, hãy chọn Jumunjin; nếu chỉ muốn ngắm bình minh buổi sáng, hãy chọn bãi biển gần nơi lưu trú nhất."
+          ],
+          "photo": "gangneung",
+          "caption": "Chờ bình minh trên bãi biển Jeongdongjin"
+        },
+        {
+          "h": "Jumunjin: drone và pháo hoa lúc nửa đêm",
+          "p": [
+            "Nơi có nhiều chương trình nhất là đê chắn sóng Dokkaebi ở Jumunjin. Các tiết mục bắt đầu lúc 21:00 ngày 31 tháng 12, còn lời chúc mừng năm mới và phần đếm ngược bắt đầu lúc 23:30.",
+            "Từ 00:00 ngày 1 tháng 1, drone và pháo hoa lấp đầy biển đêm trong 20 phút. Sau đó, chỗ nghỉ sưởi ấm mở cửa đến 07:20, còn sự kiện ngắm bình minh diễn ra từ 07:20 đến 08:00.",
+            "Sau nửa đêm vẫn còn hơn bảy tiếng nữa mới đến giờ ngắm bình minh. Chỗ nghỉ có mở cửa nhưng có thể rất đông, nên hãy tính trước cách nghỉ ngơi ở nơi lưu trú rồi quay lại vào rạng sáng.",
+            "Rạng sáng bên bờ biển lạnh hơn bạn tưởng rất nhiều. Nếu định thức trắng đêm, hãy mang áo khoác dày, găng tay và miếng dán giữ nhiệt."
+          ],
+          "photo": "jumunjin",
+          "caption": "Pháo hoa tại lễ hội ngắm bình minh Jeongdongjin"
+        },
+        {
+          "h": "Ganjeolgot, Ulsan: chờ bình minh suốt đêm",
+          "p": [
+            "Đi về phía nam là Ganjeolgot ở huyện Ulju, Ulsan. Sự kiện ngắm bình minh ở đây diễn ra suốt đêm, từ 18:00 ngày 31 tháng 12 đến 08:00 ngày 1 tháng 1.",
+            "Có màn trình diễn drone và pháo hoa, cùng buổi hòa nhạc tiễn năm cũ; ngoài ra còn phát canh bánh gạo và có lều để tránh rét. Không thu phí vào cửa.",
+            "Vì bắt đầu lúc 18:00, sớm hơn các sự kiện ở Gangneung, bạn có thể đến trước khi trời tối, xem hòa nhạc tiễn năm cũ trước rồi ở lại đến sáng năm mới. Một bát canh bánh gạo nóng sẽ giúp bạn vượt qua đêm dài."
+          ],
+          "photo": "ganjeolgot",
+          "caption": "Hòm thư ước nguyện ở Ganjeolgot"
+        },
+        {
+          "h": "Chuẩn bị cho cái lạnh ban đêm bên bờ biển",
+          "p": [
+            "Mùa đông ở Hàn Quốc, gió khiến trời lạnh hơn con số trên nhiệt kế. Nếu qua đêm bên bờ biển, cổ, tai và tay sẽ là nơi lạnh buốt đầu tiên.",
+            "Mặc nhiều lớp áo mỏng tốt hơn một chiếc áo dày, vì bạn có thể cởi ngay khi vào chỗ nghỉ hoặc trong nhà. Miếng dán giữ nhiệt được bán ở cửa hàng tiện lợi, và bỏ mỗi túi một miếng là cách chuẩn bị cơ bản cho mùa đông ở Hàn Quốc.",
+            "Sáng hôm sau khi có tuyết, đường đóng băng và trơn trượt. Hãy tránh giày có đế nhẵn."
+          ],
+          "photo": "cold",
+          "caption": "Mọi người chờ bình minh dưới ánh rạng đông"
+        },
+        {
+          "h": "Hãy kiểm tra vé tàu ngay bây giờ",
+          "p": [
+            "Đến Gangneung có tàu KTX chạy từ ga Seoul và ga Cheongnyangni. Từ tháng 10, vé tàu được bán từ 2 tháng trước ngày khởi hành, nên vé ngày 31 tháng 12 đã được mở bán.",
+            "Nếu không còn vé đúng giờ bạn muốn, hãy xem cả những ngày hoặc khung giờ khác. Chuyến về vào sáng năm mới cũng có thể rất đông, nên tốt nhất hãy xem luôn vé về.",
+            "Giờ mặt trời mọc chính xác vào sáng năm mới thường được Viện Thiên văn và Khoa học Vũ trụ Hàn Quốc công bố vào cuối tháng 12. Kiểm tra thêm một lần trước khi đi sẽ giúp bạn bớt thời gian chờ."
+          ],
+          "photo": "train",
+          "caption": "Ga Jeongdongjin ngay bên bờ biển"
+        }
+      ],
+      "box": [
+        {
+          "k": "Khi nào",
+          "v": [
+            "Sự kiện ngắm bình minh ở Gangneung: đêm 31/12 – sáng 1/1",
+            "Sự kiện ngắm bình minh ở Ganjeolgot: 31/12 18:00 – 1/1 08:00"
+          ]
+        },
+        {
+          "k": "Giờ giấc",
+          "v": [
+            "Jumunjin: tiết mục từ 21:00, đếm ngược 23:30",
+            "Jumunjin: drone và pháo hoa 00:00–00:20",
+            "Jumunjin: chỗ nghỉ đến 07:20, sự kiện ngắm bình minh 07:20–08:00"
+          ]
+        },
+        {
+          "k": "Giá vé",
+          "v": [
+            "Sự kiện ở Gangneung và Ganjeolgot đều miễn phí"
+          ]
+        },
+        {
+          "k": "Cách đến",
+          "v": [
+            "Gangneung: tàu KTX từ ga Seoul hoặc ga Cheongnyangni",
+            "Vé tàu bán từ 2 tháng trước ngày khởi hành"
+          ]
+        },
+        {
+          "k": "Trong Trabbit",
+          "v": [
+            "Bạn có thể dùng miễn phí thẻ khẩn cấp ngoại tuyến (112, 119, 1330) và công cụ tính tỷ giá."
+          ]
+        }
+      ],
+      "outro": "Hãy mặc thật ấm và đón mặt trời đầu tiên của năm bên bờ biển.",
+      "sources": [
+        "Trang du lịch Gangneung, thông tin “Sự kiện ngắm bình minh năm 2027” và “Lễ hội pháo hoa Dokkaebi Jumunjin” (đăng ngày 1 tháng 12 năm 2026, kiểm tra ngày 13 tháng 12 năm 2026)",
+        "Tổng cục Du lịch Hàn Quốc, thông tin sự kiện ngắm bình minh Ganjeolgot (kiểm tra ngày 13 tháng 12 năm 2026)",
+        "Policy Briefing, “Đặt vé KTX từ 2 tháng trước” (ngày 2 tháng 11 năm 2026, kiểm tra ngày 13 tháng 12 năm 2026)"
+      ],
+      "credit": "Ảnh: Tổng cục Du lịch Hàn Quốc"
+    },
+    "zh_cn": {
+      "title": "2027年第一缕日出，在东海岸迎接",
+      "summary": "江陵注文津、镜浦、正东津的免费迎日出活动，午夜的无人机表演与烟花，还有彻夜举行的蔚山艮绝串。时间和交通方式整理如下。",
+      "hero_caption": "从正东津海面升起的太阳",
+      "lead": [
+        "在韩国，不少人会在元旦这天到海边看日出，以此开启新的一年。太阳直接从海面升起的东海岸，是最受欢迎的地方。",
+        "今年从12月31日夜晚到1月1日早晨，东海岸各地也会举办免费活动。下面依次整理了江陵三处海边和蔚山艮绝串的日程，以及现在就该留意的火车票。为了帮你决定去哪里看日出，也写下了各地的不同之处。"
+      ],
+      "sections": [
+        {
+          "h": "江陵，在三处海边一起迎接新年",
+          "p": [
+            "江陵市将在三处举办“2027丁未年迎日出活动”，分别是注文津鬼怪防波堤、镜浦海水浴场中央广场和正东津沙漏公园。活动从12月31日周四夜晚持续到1月1日周五早晨。",
+            "三处都不收门票。去哪片海边，可以根据住处和往返路线来选择。",
+            "三处当中，日程表上有午夜无人机表演和烟花的是注文津。想从夜里就感受庆典气氛，可以选注文津；只想赶早晨的日出，就选离住处近的海边。"
+          ],
+          "photo": "gangneung",
+          "caption": "等待日出的正东津海边"
+        },
+        {
+          "h": "注文津，午夜的无人机表演与烟花",
+          "p": [
+            "活动最多的是注文津鬼怪防波堤。12月31日晚上9点开始演出，11点30分有新年致辞和倒计时。",
+            "1月1日0点起的20分钟里，无人机表演和烟花会点亮夜晚的大海。之后到早晨7点20分，会开放可以暖身的休息处，迎日出活动从7点20分进行到8点。",
+            "过了午夜，离日出还有七个多小时。休息处虽然开放，但人可能会很多，所以不妨提前想好：先回住处休息，凌晨再出来。",
+            "海边的凌晨比想象中冷得多。打算熬夜的话，请务必带上厚外套、手套和暖宝宝。"
+          ],
+          "photo": "jumunjin",
+          "caption": "正东津迎日出庆典的烟花"
+        },
+        {
+          "h": "蔚山艮绝串，彻夜等待日出",
+          "p": [
+            "往南走，就是蔚山蔚州郡的艮绝串。这里的迎日出活动从12月31日下午6点到1月1日早晨8点，彻夜不停。",
+            "现场有无人机表演、烟花秀和跨年音乐会，还设有分发年糕汤的地方和用来避寒的保暖帐篷。不收门票。",
+            "活动在傍晚6点开始，比江陵的活动早，所以可以在日落前抵达，先看跨年音乐会，再一直待到新年早晨。一碗热腾腾的年糕汤，能帮你撑过漫长的夜晚。"
+          ],
+          "photo": "ganjeolgot",
+          "caption": "艮绝串的心愿邮筒"
+        },
+        {
+          "h": "做好海边夜晚的防寒准备",
+          "p": [
+            "韩国的冬天，风比温度计上的数字更让人觉得冷。在海边过夜，脖子、耳朵和双手最先觉得冰。",
+            "与其穿一件厚衣服，不如穿几层薄衣服。进到休息处或室内时，可以马上脱掉。暖宝宝在便利店有售，每个口袋放一个，是韩国冬天的基本准备。",
+            "下雪后的第二天早晨，路面会结冰打滑。请避免穿鞋底光滑的鞋子。"
+          ],
+          "photo": "cold",
+          "caption": "黎明的光线下等待日出的人们"
+        },
+        {
+          "h": "火车票，现在就去确认",
+          "p": [
+            "前往江陵，可以在首尔站和清凉里站乘坐KTX。从10月起，火车票在发车前2个月开始发售，12月31日的车票也已经在售。",
+            "如果没有想要的时间的票，也可以看看其他日期或其他时段。元旦早晨返程也可能很拥挤，所以最好同时查看返程的票。",
+            "新年早晨确切的日出时间，通常由韩国天文研究院在12月下旬公布。出发前再确认一次，可以减少等待的时间。"
+          ],
+          "photo": "train",
+          "caption": "海边的正东津站"
+        }
+      ],
+      "box": [
+        {
+          "k": "时间",
+          "v": [
+            "江陵迎日出活动 12月31日夜晚~1月1日早晨",
+            "艮绝串迎日出 12月31日 18:00~1月1日 08:00"
+          ]
+        },
+        {
+          "k": "时段",
+          "v": [
+            "注文津 演出 21:00起，倒计时 23:30",
+            "注文津 无人机表演·烟花 00:00~00:20",
+            "注文津 休息处 到07:20，迎日出活动 07:20~08:00"
+          ]
+        },
+        {
+          "k": "费用",
+          "v": [
+            "江陵、艮绝串的活动均免费"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "江陵：首尔站、清凉里站乘KTX",
+            "火车票在发车前2个月开始发售"
+          ]
+        },
+        {
+          "k": "在Trabbit里",
+          "v": [
+            "离线紧急卡片（112、119、1330）和汇率计算器可免费使用。"
+          ]
+        }
+      ],
+      "outro": "穿暖和些，在海边迎接新年的第一缕阳光吧。",
+      "sources": [
+        "江陵旅游官方网站“2027丁未年迎日出活动”“注文津鬼怪烟花节”介绍（2026年12月1日发布，2026年12月13日查阅）",
+        "韩国旅游发展局 艮绝串迎日出活动信息（2026年12月13日查阅）",
+        "政策简报“KTX订票，提前2个月开放”（2026年11月2日，2026年12月13日查阅）"
+      ],
+      "credit": "照片：韩国旅游发展局"
+    },
+    "zh_tw": {
+      "title": "2027年第一道日出，在東海岸迎接",
+      "summary": "江陵注文津、鏡浦、正東津的免費迎日出活動，午夜的無人機表演與煙火，還有徹夜舉行的蔚山艮絕串。時間和交通方式整理如下。",
+      "hero_caption": "從正東津海面升起的太陽",
+      "lead": [
+        "在韓國，不少人會在元旦這天到海邊看日出，以此開啟新的一年。太陽直接從海面升起的東海岸，是最受歡迎的地方。",
+        "今年從12月31日夜晚到1月1日早晨，東海岸各地也會舉辦免費活動。以下依序整理了江陵三處海邊和蔚山艮絕串的行程，以及現在就該留意的火車票。為了幫你決定去哪裡看日出，也寫下了各地的不同之處。"
+      ],
+      "sections": [
+        {
+          "h": "江陵，在三處海邊一起迎接新年",
+          "p": [
+            "江陵市將在三處舉辦「2027丁未年迎日出活動」，分別是注文津鬼怪防波堤、鏡浦海水浴場中央廣場和正東津沙漏公園。活動從12月31日週四夜晚持續到1月1日週五早晨。",
+            "三處都不收門票。去哪片海邊，可以根據住處和往返路線來選擇。",
+            "三處當中，行程表上有午夜無人機表演和煙火的是注文津。想從夜裡就感受慶典氣氛，可以選注文津；只想趕早晨的日出，就選離住處近的海邊。"
+          ],
+          "photo": "gangneung",
+          "caption": "等待日出的正東津海邊"
+        },
+        {
+          "h": "注文津，午夜的無人機表演與煙火",
+          "p": [
+            "活動最多的是注文津鬼怪防波堤。12月31日晚上9點開始表演，11點30分有新年致詞和倒數計時。",
+            "1月1日0點起的20分鐘裡，無人機表演和煙火會點亮夜晚的大海。之後到早晨7點20分，會開放可以暖身的休息處，迎日出活動從7點20分進行到8點。",
+            "過了午夜，離日出還有七個多小時。休息處雖然開放，但人可能會很多，所以不妨事先想好：先回住處休息，凌晨再出來。",
+            "海邊的凌晨比想像中冷得多。打算熬夜的話，請務必帶上厚外套、手套和暖暖包。"
+          ],
+          "photo": "jumunjin",
+          "caption": "正東津迎日出慶典的煙火"
+        },
+        {
+          "h": "蔚山艮絕串，徹夜等待日出",
+          "p": [
+            "往南走，就是蔚山蔚州郡的艮絕串。這裡的迎日出活動從12月31日下午6點到1月1日早晨8點，徹夜不停。",
+            "現場有無人機表演、煙火秀和跨年音樂會，還設有分發年糕湯的地方和用來避寒的保暖帳篷。不收門票。",
+            "活動在傍晚6點開始，比江陵的活動早，所以可以在日落前抵達，先看跨年音樂會，再一直待到新年早晨。一碗熱騰騰的年糕湯，能幫你撐過漫長的夜晚。"
+          ],
+          "photo": "ganjeolgot",
+          "caption": "艮絕串的心願郵筒"
+        },
+        {
+          "h": "做好海邊夜晚的防寒準備",
+          "p": [
+            "韓國的冬天，風比溫度計上的數字更讓人覺得冷。在海邊過夜，脖子、耳朵和雙手最先覺得冰。",
+            "與其穿一件厚衣服，不如穿幾層薄衣服。進到休息處或室內時，可以馬上脫掉。暖暖包在便利商店有售，每個口袋放一個，是韓國冬天的基本準備。",
+            "下雪後的隔天早晨，路面會結冰打滑。請避免穿鞋底光滑的鞋子。"
+          ],
+          "photo": "cold",
+          "caption": "黎明的光線下等待日出的人們"
+        },
+        {
+          "h": "火車票，現在就去確認",
+          "p": [
+            "前往江陵，可以在首爾站和清涼里站搭乘KTX。從10月起，火車票在發車前2個月開始發售，12月31日的車票也已經在售。",
+            "如果沒有想要的時間的票，也可以看看其他日期或其他時段。元旦早晨回程也可能很擁擠，所以最好同時查看回程的票。",
+            "新年早晨確切的日出時間，通常由韓國天文研究院在12月下旬公布。出發前再確認一次，可以減少等待的時間。"
+          ],
+          "photo": "train",
+          "caption": "海邊的正東津站"
+        }
+      ],
+      "box": [
+        {
+          "k": "時間",
+          "v": [
+            "江陵迎日出活動 12月31日夜晚~1月1日早晨",
+            "艮絕串迎日出 12月31日 18:00~1月1日 08:00"
+          ]
+        },
+        {
+          "k": "時段",
+          "v": [
+            "注文津 表演 21:00起，倒數計時 23:30",
+            "注文津 無人機表演·煙火 00:00~00:20",
+            "注文津 休息處 到07:20，迎日出活動 07:20~08:00"
+          ]
+        },
+        {
+          "k": "費用",
+          "v": [
+            "江陵、艮絕串的活動均免費"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "江陵：首爾站、清涼里站搭KTX",
+            "火車票在發車前2個月開始發售"
+          ]
+        },
+        {
+          "k": "在Trabbit裡",
+          "v": [
+            "離線緊急卡片（112、119、1330）和匯率計算器可免費使用。"
+          ]
+        }
+      ],
+      "outro": "穿暖和一點，在海邊迎接新年的第一道陽光吧。",
+      "sources": [
+        "江陵旅遊官方網站「2027丁未年迎日出活動」「注文津鬼怪煙火節」介紹（2026年12月1日發布，2026年12月13日查閱）",
+        "韓國觀光公社 艮絕串迎日出活動資訊（2026年12月13日查閱）",
+        "政策簡報「KTX訂票，提前2個月開放」（2026年11月2日，2026年12月13日查閱）"
+      ],
+      "credit": "照片：韓國觀光公社"
+    }
+  }
+}
