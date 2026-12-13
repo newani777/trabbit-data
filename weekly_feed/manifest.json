@@ -3,6 +3,182 @@
   "updated": "2026-12-14",
   "issues": [
     {
+      "id": "set66_late_night_food",
+      "no": 47,
+      "series": "TRABBIT WEEKLY",
+      "title": "Hungry after 10pm in Korea?",
+      "summary": "Tent stalls, pochas, all-night soup and the convenience store.",
+      "published": "2026-12-14",
+      "footer": "Source: Trabbit · How Korea Works · Photos: KTO",
+      "cards": [
+        {
+          "file": "set66_late_night_food/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 114612,
+          "alt": "Hungry after 10pm in Korea?"
+        },
+        {
+          "file": "set66_late_night_food/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 172774,
+          "alt": "Street tents: bring cash"
+        },
+        {
+          "file": "set66_late_night_food/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 112826,
+          "alt": "Order food with your drinks"
+        },
+        {
+          "file": "set66_late_night_food/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 79484,
+          "alt": "Soup houses that never close"
+        },
+        {
+          "file": "set66_late_night_food/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 204554,
+          "alt": "The fallback that's always open"
+        },
+        {
+          "file": "set66_late_night_food/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 65674,
+          "alt": "Check the map before you head out"
+        }
+      ],
+      "bytes_total": 749924,
+      "weekly": {
+        "no": 14,
+        "week": "Week of December 14, 2026"
+      }
+    },
+    {
+      "id": "set65_seoul_light_ddp",
+      "no": 46,
+      "series": "TRABBIT WEEKLY",
+      "title": "DDP's 222-metre wall lights up on December 17",
+      "summary": "Seoul Light DDP Winter, free, every evening to 31 December.",
+      "published": "2026-12-14",
+      "footer": "Sources: Seoul City · Seoul Culture Portal · DDP · Photos: KTO",
+      "cards": [
+        {
+          "file": "set65_seoul_light_ddp/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 157732,
+          "alt": "DDP's 222-metre wall lights up on December 17"
+        },
+        {
+          "file": "set65_seoul_light_ddp/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 202168,
+          "alt": "From 6pm, and free"
+        },
+        {
+          "file": "set65_seoul_light_ddp/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 103864,
+          "alt": "Short films on the whole wall"
+        },
+        {
+          "file": "set65_seoul_light_ddp/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 249190,
+          "alt": "Christmas films, then a countdown"
+        },
+        {
+          "file": "set65_seoul_light_ddp/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 88630,
+          "alt": "Exit 1, Dongdaemun History & Culture Park"
+        },
+        {
+          "file": "set65_seoul_light_ddp/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 65492,
+          "alt": "Go after dark, dress for the cold"
+        }
+      ],
+      "bytes_total": 867076,
+      "weekly": {
+        "no": 14,
+        "week": "Week of December 14, 2026"
+      },
+      "ends": "2026-12-31"
+    },
+    {
+      "id": "set64_first_sunrise_2027",
+      "no": 45,
+      "series": "TRABBIT WEEKLY",
+      "title": "Where to watch the first sunrise of 2027",
+      "summary": "East-coast events run through the night of 31 December.",
+      "published": "2026-12-14",
+      "footer": "Sources: Gangneung City · KTO · MOLIT · Photos: KTO",
+      "cards": [
+        {
+          "file": "set64_first_sunrise_2027/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 111180,
+          "alt": "Where to watch the first sunrise of 2027"
+        },
+        {
+          "file": "set64_first_sunrise_2027/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 78498,
+          "alt": "Three beaches, one sunrise"
+        },
+        {
+          "file": "set64_first_sunrise_2027/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 85298,
+          "alt": "Drones and fireworks at midnight"
+        },
+        {
+          "file": "set64_first_sunrise_2027/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 87622,
+          "alt": "An all-night wait by the sea"
+        },
+        {
+          "file": "set64_first_sunrise_2027/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 177712,
+          "alt": "Check train seats now"
+        },
+        {
+          "file": "set64_first_sunrise_2027/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 62628,
+          "alt": "Dress for a night by the sea"
+        }
+      ],
+      "bytes_total": 602938,
+      "weekly": {
+        "no": 14,
+        "week": "Week of December 14, 2026"
+      },
+      "ends": "2027-01-01"
+    },
+    {
       "id": "set60_airport_lost_items",
       "no": 44,
       "series": "TRABBIT WEEKLY",
