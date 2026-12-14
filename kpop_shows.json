@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261214",
+  "fetched": "20261215",
   "source": "KOPIS",
   "shows": [
     {
@@ -160,23 +160,6 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014122"
-        }
-      ]
-    },
-    {
-      "id": "PF302170",
-      "name": "비 (RAIN) 콘서트: THE SMOKE",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.12.05",
-      "to": "2026.12.06",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302170_260930_155921.jpg",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "예스24",
-          "u": "https://ticket.yes24.com/Perf/60211"
         }
       ]
     },
@@ -387,12 +370,29 @@
       "from": "2026.12.15",
       "to": "2026.12.15",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307593_261126_162718.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1627,
       "book": [
         {
           "n": "공기",
           "u": "https://dash.gongki.com/reserve?eventId=1795573316"
+        }
+      ]
+    },
+    {
+      "id": "PF308935",
+      "name": "ANFISA LETYAGO",
+      "venue": "에스팩토리",
+      "venue_en": "",
+      "from": "2026.12.18",
+      "to": "2026.12.19",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308935_261214_164917.jpg",
+      "state": "공연예정",
+      "seats": 1000,
+      "book": [
+        {
+          "n": "KREAM",
+          "u": "https://kream.co.kr/products/1223832"
         }
       ]
     },
@@ -569,6 +569,23 @@
         {
           "n": "세종문화회관",
           "u": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37776&menuNo=200320"
+        }
+      ]
+    },
+    {
+      "id": "PF308937",
+      "name": "MONSTA X KIHYUN FAN PARTY, KIKI TOWN: CHRISTMAS TO YOO",
+      "venue": "연세대학교 대강당",
+      "venue_en": "Yonsei University Grand Auditorium",
+      "from": "2026.12.24",
+      "to": "2026.12.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308937_261214_170119.jpg",
+      "state": "공연예정",
+      "seats": 1641,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67520"
         }
       ]
     },
@@ -851,6 +868,23 @@
         {
           "n": "예스24",
           "u": "https://ticket.yes24.com/Perf/60667"
+        }
+      ]
+    },
+    {
+      "id": "PF308854",
+      "name": "IDID FAN PARTY: PUSH BACK X-MAS",
+      "venue": "연세대학교 대강당",
+      "venue_en": "Yonsei University Grand Auditorium",
+      "from": "2026.12.26",
+      "to": "2026.12.26",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308854_261214_125514.png",
+      "state": "공연예정",
+      "seats": 1641,
+      "book": [
+        {
+          "n": "NHN티켓링크",
+          "u": "http://www.ticketlink.co.kr/product/67527"
         }
       ]
     },
