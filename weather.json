@@ -1,28 +1,18 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "city": "Seoul",
-  "tmin": 3,
-  "tmax": 8,
+  "tmin": 4,
+  "tmax": 6,
   "sky": "overcast",
-  "rain": "none",
-  "pop": 30,
+  "rain": "rain",
+  "pop": 60,
   "source": "KMA",
   "days": [
     {
-      "date": "2026-12-15",
-      "city": "Seoul",
-      "tmin": 3,
-      "tmax": 8,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30,
-      "source": "KMA"
-    },
-    {
       "date": "2026-12-16",
       "city": "Seoul",
-      "tmin": 3,
-      "tmax": 7,
+      "tmin": 4,
+      "tmax": 6,
       "sky": "overcast",
       "rain": "rain",
       "pop": 60,
@@ -31,151 +21,35 @@
     {
       "date": "2026-12-17",
       "city": "Seoul",
-      "tmin": 3,
-      "tmax": 6,
-      "sky": "overcast",
+      "tmin": 2,
+      "tmax": 5,
+      "sky": "cloudy",
       "rain": "rain",
       "pop": 60,
+      "source": "KMA"
+    },
+    {
+      "date": "2026-12-18",
+      "city": "Seoul",
+      "tmin": -2,
+      "tmax": 2,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 30,
       "source": "KMA"
     }
   ],
   "hourly": [
     {
-      "t": "2026-12-15T06:00",
-      "tmp": 3,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T07:00",
-      "tmp": 3,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T08:00",
-      "tmp": 3,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T09:00",
-      "tmp": 3,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T10:00",
-      "tmp": 4,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T11:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T12:00",
-      "tmp": 6,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T13:00",
-      "tmp": 7,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T14:00",
-      "tmp": 8,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T15:00",
-      "tmp": 8,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T16:00",
-      "tmp": 8,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T17:00",
-      "tmp": 7,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T18:00",
-      "tmp": 6,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T19:00",
-      "tmp": 6,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T20:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T21:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T22:00",
-      "tmp": 4,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
-      "t": "2026-12-15T23:00",
-      "tmp": 4,
-      "sky": "overcast",
-      "rain": "none",
-      "pop": 30
-    },
-    {
       "t": "2026-12-16T00:00",
-      "tmp": 4,
+      "tmp": 5,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T01:00",
-      "tmp": 4,
+      "tmp": 5,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
@@ -189,42 +63,42 @@
     },
     {
       "t": "2026-12-16T03:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T04:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T05:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T06:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T07:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T08:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
@@ -252,28 +126,28 @@
     },
     {
       "t": "2026-12-16T12:00",
-      "tmp": 6,
+      "tmp": 5,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-16T13:00",
-      "tmp": 6,
+      "tmp": 5,
       "sky": "overcast",
       "rain": "rain",
       "pop": 60
     },
     {
       "t": "2026-12-16T14:00",
-      "tmp": 7,
+      "tmp": 6,
       "sky": "overcast",
       "rain": "rain",
       "pop": 60
     },
     {
       "t": "2026-12-16T15:00",
-      "tmp": 7,
+      "tmp": 6,
       "sky": "overcast",
       "rain": "rain",
       "pop": 60
@@ -291,23 +165,141 @@
       "sky": "overcast",
       "rain": "rain",
       "pop": 60
+    },
+    {
+      "t": "2026-12-16T18:00",
+      "tmp": 6,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-16T19:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-16T20:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-16T21:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-16T22:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-16T23:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T00:00",
+      "tmp": 5,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T01:00",
+      "tmp": 4,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T02:00",
+      "tmp": 4,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T03:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T04:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T05:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T06:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T07:00",
+      "tmp": 2,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T08:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-17T09:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-17T10:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-17T11:00",
+      "tmp": 4,
+      "sky": "cloudy",
+      "rain": "none",
+      "pop": 20
+    },
+    {
+      "t": "2026-12-17T12:00",
+      "tmp": 4,
+      "sky": "cloudy",
+      "rain": "none",
+      "pop": 20
     }
   ],
-  "hourly_base": "202612150500",
-  "air": {
-    "source": "AirKorea",
-    "days": [
-      {
-        "date": "2026-12-15",
-        "pm10": "good",
-        "pm25": "good"
-      },
-      {
-        "date": "2026-12-16",
-        "pm10": "good",
-        "pm25": "good"
-      }
-    ]
-  },
-  "fetched_at": "2026-12-15T05:20"
+  "hourly_base": "202612152300",
+  "fetched_at": "2026-12-16T00:10"
 }
