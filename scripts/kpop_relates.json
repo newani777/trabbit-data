@@ -9,20 +9,6 @@
    "u": "https://ticket.yes24.com/Perf/60224"
   }
  ],
- "PF302471": [
-  {
-   "n": "NHN티켓링크",
-   "u": "http://www.ticketlink.co.kr/product/65908"
-  },
-  {
-   "n": "네이버N예약",
-   "u": "https://booking.naver.com/booking/12/bizes/1747162"
-  },
-  {
-   "n": "놀유니버스",
-   "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014122"
-  }
- ],
  "PF302528": [
   {
    "n": "멜론티켓",
@@ -687,6 +673,12 @@
   {
    "n": "NHN티켓링크",
    "u": "http://www.ticketlink.co.kr/product/67520"
+  }
+ ],
+ "PF308986": [
+  {
+   "n": "놀유니버스",
+   "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017268"
   }
  ]
 }
