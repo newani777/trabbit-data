@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261216",
+  "fetched": "20261217",
   "source": "KOPIS",
   "shows": [
     {
@@ -194,27 +194,6 @@
       ]
     },
     {
-      "id": "PF302844",
-      "name": "포크 포에버: 사랑과 낭만을 노래하는 포크음악축제",
-      "venue": "연세대학교 대강당",
-      "venue_en": "Yonsei University Grand Auditorium",
-      "from": "2026.12.11",
-      "to": "2026.12.11",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302844_261008_144450.png",
-      "state": "공연완료",
-      "seats": 1641,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66097"
-        },
-        {
-          "n": "네이버N예약",
-          "u": "https://booking.naver.com/booking/12/bizes/1751882"
-        }
-      ]
-    },
-    {
       "id": "PF307883",
       "name": "최유리 콘서트: 머무름",
       "venue": "올림픽공원",
@@ -283,23 +262,6 @@
         {
           "n": "NHN티켓링크",
           "u": "http://www.ticketlink.co.kr/product/66181"
-        }
-      ]
-    },
-    {
-      "id": "PF302745",
-      "name": "DAVICHI CONCERT: IN OUR SCENES",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.12.12",
-      "to": "2026.12.13",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302745_261007_145954.gif",
-      "state": "공연완료",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014056"
         }
       ]
     },
@@ -704,23 +666,6 @@
         {
           "n": "놀유니버스",
           "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015488"
-        }
-      ]
-    },
-    {
-      "id": "PF302732",
-      "name": "박진영 콘서트: WET",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2026.12.24",
-      "to": "2026.12.26",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302732_261007_142711.gif",
-      "state": "공연예정",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014222"
         }
       ]
     },
