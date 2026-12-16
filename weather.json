@@ -1,23 +1,13 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "city": "Seoul",
-  "tmin": 4,
-  "tmax": 7,
-  "sky": "overcast",
+  "tmin": 3,
+  "tmax": 5,
+  "sky": "cloudy",
   "rain": "rain",
   "pop": 60,
   "source": "KMA",
   "days": [
-    {
-      "date": "2026-12-16",
-      "city": "Seoul",
-      "tmin": 4,
-      "tmax": 7,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60,
-      "source": "KMA"
-    },
     {
       "date": "2026-12-17",
       "city": "Seoul",
@@ -37,51 +27,19 @@
       "rain": "none",
       "pop": 30,
       "source": "KMA"
+    },
+    {
+      "date": "2026-12-19",
+      "city": "Seoul",
+      "tmin": -4,
+      "tmax": 1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30,
+      "source": "KMA"
     }
   ],
   "hourly": [
-    {
-      "t": "2026-12-16T18:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
-    {
-      "t": "2026-12-16T19:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
-    {
-      "t": "2026-12-16T20:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
-    {
-      "t": "2026-12-16T21:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
-    {
-      "t": "2026-12-16T22:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
-    {
-      "t": "2026-12-16T23:00",
-      "tmp": 5,
-      "sky": "overcast",
-      "rain": "rain",
-      "pop": 60
-    },
     {
       "t": "2026-12-17T00:00",
       "tmp": 5,
@@ -298,28 +256,50 @@
       "sky": "clear",
       "rain": "none",
       "pop": 0
+    },
+    {
+      "t": "2026-12-18T07:00",
+      "tmp": -1,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
+    },
+    {
+      "t": "2026-12-18T08:00",
+      "tmp": -1,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
+    },
+    {
+      "t": "2026-12-18T09:00",
+      "tmp": -1,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
+    },
+    {
+      "t": "2026-12-18T10:00",
+      "tmp": 0,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
+    },
+    {
+      "t": "2026-12-18T11:00",
+      "tmp": 1,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
+    },
+    {
+      "t": "2026-12-18T12:00",
+      "tmp": 1,
+      "sky": "cloudy",
+      "rain": "none",
+      "pop": 20
     }
   ],
-  "hourly_base": "202612161700",
-  "air": {
-    "source": "AirKorea",
-    "days": [
-      {
-        "date": "2026-12-16",
-        "pm10": "good",
-        "pm25": "good"
-      },
-      {
-        "date": "2026-12-17",
-        "pm10": "moderate",
-        "pm25": "moderate"
-      },
-      {
-        "date": "2026-12-18",
-        "pm10": "moderate",
-        "pm25": "moderate"
-      }
-    ]
-  },
-  "fetched_at": "2026-12-16T18:22"
+  "hourly_base": "202612162300",
+  "fetched_at": "2026-12-17T00:00"
 }
