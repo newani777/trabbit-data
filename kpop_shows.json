@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261220",
+  "fetched": "20261221",
   "source": "KOPIS",
   "shows": [
     {
@@ -341,7 +341,7 @@
       "from": "2026.12.18",
       "to": "2026.12.20",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307107_261120_144210.gif",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 15000,
       "book": [
         {
@@ -358,7 +358,7 @@
       "from": "2026.12.18",
       "to": "2026.12.20",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304645_261028_104244.gif",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 15000,
       "book": [
         {
@@ -375,7 +375,7 @@
       "from": "2026.12.18",
       "to": "2026.12.20",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304557_261027_110711.gif",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 4507,
       "book": [
         {
@@ -450,7 +450,7 @@
       "from": "2026.12.19",
       "to": "2026.12.20",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303546_261016_112025.gif",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 1766,
       "book": [
         {
@@ -467,7 +467,7 @@
       "from": "2026.12.20",
       "to": "2026.12.20",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306995_261119_145833.jpg",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 2222,
       "book": [
         {
