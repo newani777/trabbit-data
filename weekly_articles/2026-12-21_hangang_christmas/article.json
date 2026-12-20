@@ -1,0 +1,1288 @@
+{
+  "id": "2026-12-21_hangang_christmas",
+  "no": 10,
+  "kind": "seasonal",
+  "published": "2026-12-21",
+  "week": "2026-12-21",
+  "fresh_until": "2026-12-27",
+  "issue_id": "set69_hangang_christmas",
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "yeouido": {
+      "file": "yeouido.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "market": {
+      "file": "market.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "sled": {
+      "file": "sled.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "yacht": {
+      "file": "yacht.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.seoul.go.kr/festa/hangang/y2026",
+      "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.seoul.go.kr/festa/hangang/files/2026/12/6b11003c9b6147.13695143.pdf",
+      "date": "2026-12-20"
+    }
+  ],
+  "langs": {
+    "ko": {
+      "title": "크리스마스 주간, 한강에서 보내는 법",
+      "summary": "12월 19일부터 27일까지 열리는 「한강페스티벌-겨울」. 무료 크리스마스 마켓과 따뜻한 쉼터, 2월까지 여는 눈썰매장, 세빛섬에서 떠나는 요트까지 시간과 요금을 정리했어요.",
+      "hero_caption": "밤의 세빛섬과 한강",
+      "lead": [
+        "서울의 겨울 한강은 생각보다 할 것이 많아요. 서울시가 여는 「한강페스티벌-겨울」이 12월 19일 토요일부터 27일 일요일까지, 크리스마스 주간 내내 한강공원 곳곳에서 열려요.",
+        "축제는 여의도·뚝섬·반포 등 여러 한강공원에 프로그램이 흩어져 있어서, 어디로 갈지 먼저 정하면 훨씬 편해요. 입장료 없이 들를 수 있는 곳과 요금을 내는 곳을 나눠서, 장소별로 시간과 가격을 정리했어요."
+      ],
+      "sections": [
+        {
+          "h": "여의도, 강가의 따뜻한 쉼터",
+          "p": [
+            "여의도한강공원에는 「봄ON한강」이라는 쉼터가 생겨요. 불빛이 들어오는 둥근 돔 안에서 사진을 찍을 수 있는 포토돔과, 따뜻한 차와 떡을 먹으며 쉬어 갈 수 있는 휴식돔이 있어요.",
+            "운영은 12월 19일부터 27일까지 매일 13:00~20:00예요. 들어가는 데는 돈이 들지 않고, 먹고 마시는 것만 따로 사면 돼요.",
+            "강바람이 찬 날에는 산책 중간에 잠깐 몸을 녹이기 좋은 곳이에요. 해 질 무렵에 가면 돔의 불빛과 강 건너 야경을 함께 볼 수 있어요."
+          ],
+          "photo": "yeouido",
+          "caption": "노을 진 여의도와 한강"
+        },
+        {
+          "h": "뚝섬, 다리 아래 크리스마스 마켓",
+          "p": [
+            "크리스마스 당일을 낀 12월 24일 목요일부터 27일 일요일까지는 뚝섬한강공원에서 「로맨틱 한강 크리스마스 마켓」이 열려요. 시간은 14:00~21:00이고, 입장료는 없어요.",
+            "마켓은 청담대교 아래와, 애벌레 모양 건물로 알려진 「자벌레」(한강플플) 1층에 꾸며져요. 오후에 가서 천천히 둘러보는 것을 추천해요.",
+            "나흘만 여는 마켓이라 크리스마스이브와 당일에는 사람이 많을 수 있어요. 여유 있게 보고 싶다면 26일이나 27일 낮 시간을 노려 보세요."
+          ],
+          "photo": "market",
+          "caption": "밤의 뚝섬 「자벌레」 건물"
+        },
+        {
+          "h": "2월까지 여는 한강 눈썰매장",
+          "p": [
+            "축제가 끝나도 이어지는 것도 있어요. 뚝섬한강공원과 여의도한강공원의 수영장 자리에 눈썰매장이 열려요. 기간은 12월 18일부터 2월 14일까지, 시간은 09:00~17:00이에요. 12:00~12:45에는 눈을 고르는 정비 시간이라 잠시 쉬어요.",
+            "요금은 6,000원으로 어린이·청소년·어른이 같아요. 36개월이 안 된 아이는 무료로 들어갈 수 있지만 썰매는 탈 수 없어요.",
+            "눈썰매장은 날씨에 따라 문을 여는 날이 바뀔 수 있어요. 가기 전에 한 번 확인하고, 탁 트인 강가라 바람이 세니 모자와 장갑을 꼭 챙기세요."
+          ],
+          "photo": "sled",
+          "caption": "눈썰매를 타는 아이들"
+        },
+        {
+          "h": "세빛섬에서 떠나는 루돌프 요트",
+          "p": [
+            "한강 위에서 크리스마스를 보내고 싶다면 요트도 있어요. 「한강 크리스마스 루돌프 요트 투어」는 반포한강공원 세빛섬의 골든블루마리나 선착장에서 출발해요.",
+            "12월 19일부터 27일까지 14:00~22:00에 운영하고, 요금은 20,000~31,000원이에요. 주중과 주말 요금이 달라요.",
+            "예약은 네이버 예약이나 현장 접수로 할 수 있어요. 해가 진 뒤에 타는 것도 방법이에요."
+          ],
+          "photo": "yacht",
+          "caption": "해 질 무렵의 세빛섬"
+        }
+      ],
+      "box": [
+        {
+          "k": "언제",
+          "v": [
+            "한강페스티벌-겨울 12월 19일~27일",
+            "크리스마스 마켓 12월 24일~27일",
+            "눈썰매장 12월 18일~2월 14일"
+          ]
+        },
+        {
+          "k": "시간",
+          "v": [
+            "봄ON한강(여의도) 13:00~20:00",
+            "크리스마스 마켓(뚝섬) 14:00~21:00",
+            "눈썰매장 09:00~17:00(12:00~12:45 정비)",
+            "루돌프 요트(반포) 14:00~22:00"
+          ]
+        },
+        {
+          "k": "요금",
+          "v": [
+            "봄ON한강·크리스마스 마켓 무료",
+            "눈썰매장 6,000원(나이 상관없이 같음)",
+            "루돌프 요트 20,000~31,000원"
+          ]
+        },
+        {
+          "k": "가는 법",
+          "v": [
+            "한강버스 여의도·뚝섬 선착장에서 내리면 축제장과 가까워요"
+          ]
+        },
+        {
+          "k": "트래빗에서",
+          "v": [
+            "지하철 노선도에서 경로·요금·막차를 무료로 볼 수 있어요."
+          ]
+        }
+      ],
+      "outro": "강바람에 대비해 따뜻하게 입고, 올해 크리스마스는 한강에서 보내 보세요.",
+      "sources": [
+        "서울시 「2026 한강페스티벌-겨울」 누리집과 겨울 리플릿(2026년 12월 20일 확인)"
+      ],
+      "credit": "사진: 한국관광공사"
+    },
+    "en": {
+      "title": "How to spend Christmas week on the Han River",
+      "summary": "Hangang Festival Winter runs 19–27 December: a free Christmas market, a warm riverside stop, sledding hills open until February and yacht tours from Sebitseom. Here are the times and prices.",
+      "hero_caption": "Sebitseom and the Han River at night",
+      "lead": [
+        "Seoul's Han River has more going on in winter than you might think. Seoul City's Hangang Festival Winter runs across the riverside parks from Saturday 19 December to Sunday 27 December, right through Christmas week.",
+        "The programmes are spread across several parks, including Yeouido, Ttukseom and Banpo, so it helps to pick a spot first. Below, we've split them into free stops and paid ones, with the times and prices for each place."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: a warm stop by the river",
+          "p": [
+            "Yeouido Hangang Park gets a rest area called Bom ON Hangang. There's a photo dome with glowing round domes to take pictures in, and a rest dome where you can sit down with warm tea and rice cakes.",
+            "It's open every day from 19 to 27 December, 13:00–20:00. It's free to go in; you only pay for food and drinks.",
+            "On a day when the river wind bites, it's a good place to warm up halfway through a walk. Go around sunset to see the domes lit up with the skyline across the river."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido and the Han River at sunset"
+        },
+        {
+          "h": "Ttukseom: a Christmas market under the bridge",
+          "p": [
+            "From Thursday 24 to Sunday 27 December, around Christmas Day itself, the Romantic Hangang Christmas Market opens at Ttukseom Hangang Park. It runs 14:00–21:00 and entry is free.",
+            "The market is set up under Cheongdam Bridge and on the ground floor of the caterpillar-shaped J-Bug building (Hangang Peulpeul). We recommend going in the afternoon and taking your time looking around.",
+            "It's only open for four days, so Christmas Eve and Christmas Day may be crowded. For a quieter look, aim for the daytime on the 26th or 27th."
+          ],
+          "photo": "market",
+          "caption": "The J-Bug building at Ttukseom at night"
+        },
+        {
+          "h": "Han River sledding, open until February",
+          "p": [
+            "Some of it carries on after the festival. Sledding hills open on the swimming pool sites at Ttukseom and Yeouido Hangang Parks, from 18 December to 14 February, 09:00–17:00. They close 12:00–12:45 while the snow is groomed.",
+            "Tickets are 6,000 won, the same for children, teenagers and adults. Children under 36 months get in free but can't ride the sleds.",
+            "Opening days can change with the weather, so check before you go. It's open and windy by the river, so bring a hat and gloves."
+          ],
+          "photo": "sled",
+          "caption": "Children sledding"
+        },
+        {
+          "h": "A Rudolph yacht from Sebitseom",
+          "p": [
+            "If you'd rather spend Christmas on the water, there's a yacht too. The Hangang Christmas Rudolph Yacht Tour leaves from Golden Blue Marina at Sebitseom, Banpo Hangang Park.",
+            "It runs 19–27 December, 14:00–22:00, and costs 20,000–31,000 won. Weekday and weekend prices differ.",
+            "You can book on Naver or sign up on site. Riding after dark is also an option."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom at dusk"
+        }
+      ],
+      "box": [
+        {
+          "k": "When",
+          "v": [
+            "Hangang Festival Winter: 19–27 December",
+            "Christmas market: 24–27 December",
+            "Sledding hills: 18 December–14 February"
+          ]
+        },
+        {
+          "k": "Times",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Christmas market (Ttukseom) 14:00–21:00",
+            "Sledding 09:00–17:00 (closed 12:00–12:45 for grooming)",
+            "Rudolph yacht (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Price",
+          "v": [
+            "Bom ON Hangang and the Christmas market are free",
+            "Sledding 6,000 won, same for all ages",
+            "Rudolph yacht 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Getting there",
+          "v": [
+            "Get off the Hangang Bus at the Yeouido or Ttukseom pier to be close to the festival"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "The subway map with routes, fares and last trains is free to use."
+          ]
+        }
+      ],
+      "outro": "Dress for the river wind and spend this Christmas by the Han.",
+      "sources": [
+        "Seoul City, 2026 Hangang Festival Winter website and winter leaflet (checked 20 December 2026)"
+      ],
+      "credit": "Photos: Korea Tourism Organization"
+    },
+    "ja": {
+      "title": "クリスマスの週、漢江で過ごす方法",
+      "summary": "12月19日から27日まで開かれる「漢江フェスティバル－冬」。無料のクリスマスマーケットと暖かい休憩所、2月まで営業するそり場、セビッソムから出発するヨットまで、時間と料金をまとめました。",
+      "hero_caption": "夜のセビッソムと漢江",
+      "lead": [
+        "ソウルの冬の漢江は、思った以上にやることがたくさんあります。ソウル市が開く「漢江フェスティバル－冬」が、12月19日（土）から27日（日）まで、クリスマスの週をとおして漢江公園の各所で開かれます。",
+        "プログラムは汝矣島（ヨイド）・纛島（トゥクソム）・盤浦（パンポ）など複数の漢江公園に分かれているので、先に行き先を決めると楽です。入場無料で立ち寄れる場所と料金がかかる場所に分けて、場所ごとに時間と料金をまとめました。"
+      ],
+      "sections": [
+        {
+          "h": "汝矣島、川辺の暖かい休憩所",
+          "p": [
+            "汝矣島（ヨイド）漢江公園には「春ON漢江」という休憩所ができます。明かりが灯る丸いドームの中で写真が撮れるフォトドームと、温かいお茶とトックを味わいながら休める休憩ドームがあります。",
+            "運営は12月19日から27日まで毎日13:00~20:00です。入るのにお金はかからず、飲食物だけ別に買います。",
+            "川風が冷たい日は、散歩の途中で少し体を温めるのにぴったりの場所です。日が暮れるころに行くと、ドームの明かりと川の向こうの夜景を一緒に楽しめます。"
+          ],
+          "photo": "yeouido",
+          "caption": "夕焼けの汝矣島と漢江"
+        },
+        {
+          "h": "纛島、橋の下のクリスマスマーケット",
+          "p": [
+            "クリスマス当日をはさむ12月24日（木）から27日（日）まで、纛島（トゥクソム）漢江公園で「ロマンチック漢江クリスマスマーケット」が開かれます。時間は14:00~21:00で、入場は無料です。",
+            "マーケットは清潭大橋（チョンダムデギョ）の下と、尺取り虫の形をした建物として知られる「ジャボルレ」（漢江プルプル）の1階に設けられます。午後に行ってゆっくり見て回るのがおすすめです。",
+            "4日間だけのマーケットなので、クリスマスイブと当日は人が多いかもしれません。ゆっくり見たいなら、26日か27日の昼間をねらってみてください。"
+          ],
+          "photo": "market",
+          "caption": "夜の纛島「ジャボルレ」の建物"
+        },
+        {
+          "h": "2月まで営業する漢江のそり場",
+          "p": [
+            "お祭りが終わっても続くものもあります。纛島漢江公園と汝矣島漢江公園のプールの場所に、そり場がオープンします。期間は12月18日から2月14日まで、時間は09:00~17:00です。12:00~12:45は雪をならす整備の時間なので、少しお休みになります。",
+            "料金は6,000ウォンで、子ども・青少年・大人とも同じです。36か月未満のお子さんは無料で入場できますが、そりには乗れません。",
+            "そり場は天気によって営業日が変わることがあります。行く前に一度確認し、見晴らしのよい川辺は風が強いので、帽子と手袋を必ずお持ちください。"
+          ],
+          "photo": "sled",
+          "caption": "そりを楽しむ子どもたち"
+        },
+        {
+          "h": "セビッソムから出発するルドルフヨット",
+          "p": [
+            "漢江の上でクリスマスを過ごしたいなら、ヨットもあります。「漢江クリスマス ルドルフヨットツアー」は、盤浦（パンポ）漢江公園のセビッソムにあるゴールデンブルーマリーナの船着き場から出発します。",
+            "12月19日から27日まで14:00~22:00に運航し、料金は20,000~31,000ウォンです。平日と週末で料金が異なります。",
+            "予約はNAVER予約か現地受付でできます。日が暮れてから乗るのも一つの方法です。"
+          ],
+          "photo": "yacht",
+          "caption": "夕暮れのセビッソム"
+        }
+      ],
+      "box": [
+        {
+          "k": "いつ",
+          "v": [
+            "漢江フェスティバル－冬 12月19日~27日",
+            "クリスマスマーケット 12月24日~27日",
+            "そり場 12月18日~2月14日"
+          ]
+        },
+        {
+          "k": "時間",
+          "v": [
+            "春ON漢江（汝矣島） 13:00~20:00",
+            "クリスマスマーケット（纛島） 14:00~21:00",
+            "そり場 09:00~17:00（12:00~12:45は整備）",
+            "ルドルフヨット（盤浦） 14:00~22:00"
+          ]
+        },
+        {
+          "k": "料金",
+          "v": [
+            "春ON漢江・クリスマスマーケットは無料",
+            "そり場 6,000ウォン（年齢にかかわらず同じ）",
+            "ルドルフヨット 20,000~31,000ウォン"
+          ]
+        },
+        {
+          "k": "行き方",
+          "v": [
+            "漢江バスで汝矣島・纛島の船着き場で降りると、会場が近いです"
+          ]
+        },
+        {
+          "k": "トラビットでは",
+          "v": [
+            "地下鉄路線図で、経路・料金・終電を無料で見られます。"
+          ]
+        }
+      ],
+      "outro": "川風に備えて暖かい服装で、今年のクリスマスは漢江で過ごしてみてください。",
+      "sources": [
+        "ソウル市「2026 漢江フェスティバル－冬」ウェブサイトと冬のリーフレット（2026年12月20日確認）"
+      ],
+      "credit": "写真：韓国観光公社"
+    },
+    "de": {
+      "title": "So verbringen Sie die Weihnachtswoche am Han",
+      "summary": "Das „Hangang Festival Winter“ findet vom 19. bis 27. Dezember statt: mit kostenlosem Weihnachtsmarkt, einem warmen Rastplatz am Fluss, Schlittenhügeln bis Februar und Yachtfahrten ab Sebitseom. Hier finden Sie Zeiten und Preise.",
+      "hero_caption": "Sebitseom und der Han bei Nacht",
+      "lead": [
+        "Am Han in Seoul gibt es im Winter mehr zu erleben, als man denkt. Das „Hangang Festival Winter“ der Stadt Seoul findet von Samstag, dem 19. Dezember, bis Sonntag, dem 27. Dezember, in den Parks am Fluss statt – die ganze Weihnachtswoche lang.",
+        "Das Programm verteilt sich auf mehrere Hangang-Parks, darunter Yeouido, Ttukseom und Banpo. Deshalb ist es hilfreich, sich zuerst für einen Ort zu entscheiden. Wir haben die Orte mit freiem Eintritt und die kostenpflichtigen getrennt und zu jedem Ort Zeiten und Preise zusammengestellt."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: ein warmer Rastplatz am Fluss",
+          "p": [
+            "Im Yeouido Hangang Park entsteht ein Rastplatz namens „Bom ON Hangang“. Es gibt eine Foto-Kuppel mit leuchtenden runden Kuppeln für Aufnahmen und eine Ruhe-Kuppel, in der Sie bei warmem Tee und Reiskuchen verschnaufen können.",
+            "Geöffnet ist täglich vom 19. bis 27. Dezember von 13:00 bis 20:00 Uhr. Der Eintritt ist frei; nur Essen und Getränke bezahlen Sie extra.",
+            "An Tagen, an denen der Wind vom Fluss kalt weht, können Sie sich hier mitten im Spaziergang kurz aufwärmen. Wenn Sie gegen Sonnenuntergang kommen, sehen Sie die beleuchteten Kuppeln zusammen mit der nächtlichen Skyline am anderen Ufer."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido und der Han im Abendrot"
+        },
+        {
+          "h": "Ttukseom: Weihnachtsmarkt unter der Brücke",
+          "p": [
+            "Rund um den Weihnachtstag, von Donnerstag, dem 24., bis Sonntag, dem 27. Dezember, findet im Ttukseom Hangang Park der „Romantic Hangang Christmas Market“ statt. Er ist von 14:00 bis 21:00 Uhr geöffnet, der Eintritt ist frei.",
+            "Der Markt wird unter der Cheongdam Bridge und im Erdgeschoss des raupenförmigen Gebäudes J-Bug (Hangang Peulpeul) aufgebaut. Wir empfehlen, am Nachmittag zu kommen und in Ruhe zu stöbern.",
+            "Da der Markt nur vier Tage geöffnet ist, kann es an Heiligabend und am Weihnachtstag voll werden. Wenn Sie es ruhiger mögen, kommen Sie am 26. oder 27. tagsüber."
+          ],
+          "photo": "market",
+          "caption": "Das J-Bug-Gebäude in Ttukseom bei Nacht"
+        },
+        {
+          "h": "Schlittenhügel am Han bis Februar",
+          "p": [
+            "Manches geht auch nach dem Festival weiter. Auf den Flächen der Schwimmbecken im Ttukseom und im Yeouido Hangang Park öffnen Schlittenhügel. Sie sind vom 18. Dezember bis 14. Februar von 09:00 bis 17:00 Uhr geöffnet. Von 12:00 bis 12:45 Uhr ist Pause, weil der Schnee dann gepflegt wird.",
+            "Der Preis beträgt 6,000 Won, für Kinder, Jugendliche und Erwachsene gleich. Kinder unter 36 Monaten haben freien Eintritt, dürfen aber nicht rodeln.",
+            "Die Öffnungstage können sich je nach Wetter ändern. Prüfen Sie das vor dem Besuch noch einmal. Am offenen Flussufer weht ein kräftiger Wind, nehmen Sie also unbedingt Mütze und Handschuhe mit."
+          ],
+          "photo": "sled",
+          "caption": "Kinder beim Schlittenfahren"
+        },
+        {
+          "h": "Rudolph-Yacht ab Sebitseom",
+          "p": [
+            "Wer Weihnachten auf dem Wasser verbringen möchte, kann auch eine Yacht nehmen. Die „Hangang Christmas Rudolph Yacht Tour“ startet am Anleger Golden Blue Marina in Sebitseom im Banpo Hangang Park.",
+            "Sie fährt vom 19. bis 27. Dezember von 14:00 bis 22:00 Uhr, der Preis liegt bei 20,000 bis 31,000 Won. Wochentags und am Wochenende gelten unterschiedliche Preise.",
+            "Reservieren können Sie über Naver oder vor Ort. Eine Fahrt nach Einbruch der Dunkelheit ist ebenfalls eine Möglichkeit."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom in der Abenddämmerung"
+        }
+      ],
+      "box": [
+        {
+          "k": "Wann",
+          "v": [
+            "Hangang Festival Winter: 19.–27. Dezember",
+            "Weihnachtsmarkt: 24.–27. Dezember",
+            "Schlittenhügel: 18. Dezember–14. Februar"
+          ]
+        },
+        {
+          "k": "Zeiten",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Weihnachtsmarkt (Ttukseom) 14:00–21:00",
+            "Schlittenhügel 09:00–17:00 (12:00–12:45 Pause)",
+            "Rudolph-Yacht (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Preis",
+          "v": [
+            "Bom ON Hangang und Weihnachtsmarkt kostenlos",
+            "Schlittenhügel 6,000 Won, für alle Altersgruppen gleich",
+            "Rudolph-Yacht 20,000–31,000 Won"
+          ]
+        },
+        {
+          "k": "Anfahrt",
+          "v": [
+            "Steigen Sie mit dem Hangang Bus am Anleger Yeouido oder Ttukseom aus, dann sind Sie nah am Festivalgelände"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Den U-Bahn-Plan mit Routen, Fahrpreisen und letzten Zügen können Sie kostenlos nutzen."
+          ]
+        }
+      ],
+      "outro": "Ziehen Sie sich gegen den Wind vom Fluss warm an und verbringen Sie dieses Weihnachten am Han.",
+      "sources": [
+        "Stadt Seoul, Website zum „Hangang Festival Winter 2026“ und Winterflyer (abgerufen am 20. Dezember 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "es": {
+      "title": "Cómo pasar la Navidad en el río Han",
+      "summary": "El «Hangang Festival Winter» se celebra del 19 al 27 de diciembre: un mercadillo navideño gratuito, un refugio cálido junto al río, pistas de trineo abiertas hasta febrero y paseos en yate desde Sebitseom. Aquí tiene los horarios y los precios.",
+      "hero_caption": "Sebitseom y el río Han de noche",
+      "lead": [
+        "El río Han de Seúl ofrece en invierno más de lo que se imagina. El «Hangang Festival Winter» de la ciudad de Seúl se celebra en los parques junto al río desde el sábado 19 hasta el domingo 27 de diciembre, durante toda la semana de Navidad.",
+        "Las actividades están repartidas por varios parques del Han, como Yeouido, Ttukseom y Banpo, así que conviene elegir primero adónde ir. Hemos separado los lugares de entrada gratuita de los de pago e indicamos el horario y el precio de cada uno."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: un refugio cálido junto al río",
+          "p": [
+            "En el Yeouido Hangang Park se instala un refugio llamado «Bom ON Hangang». Hay una cúpula fotográfica con cúpulas redondas iluminadas para hacerse fotos y una cúpula de descanso donde puede sentarse con té caliente y pasteles de arroz.",
+            "Abre todos los días del 19 al 27 de diciembre, de 13:00 a 20:00. La entrada es gratuita; solo se pagan la comida y las bebidas.",
+            "En los días en que el viento del río es frío, es un buen lugar para entrar en calor a mitad del paseo. Si va al atardecer, verá las cúpulas iluminadas junto con el paisaje nocturno al otro lado del río."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido y el río Han al atardecer"
+        },
+        {
+          "h": "Ttukseom: mercadillo navideño bajo el puente",
+          "p": [
+            "Alrededor del día de Navidad, del jueves 24 al domingo 27 de diciembre, se celebra el «Romantic Hangang Christmas Market» en el Ttukseom Hangang Park. El horario es de 14:00 a 21:00 y la entrada es gratuita.",
+            "El mercadillo se monta bajo el puente Cheongdam (Cheongdam Bridge) y en la planta baja del edificio con forma de oruga J-Bug (Hangang Peulpeul). Le recomendamos ir por la tarde y recorrerlo con calma.",
+            "Como solo abre cuatro días, en Nochebuena y el día de Navidad puede haber mucha gente. Si prefiere algo más tranquilo, vaya de día el 26 o el 27."
+          ],
+          "photo": "market",
+          "caption": "El edificio J-Bug de Ttukseom de noche"
+        },
+        {
+          "h": "Pistas de trineo del Han, abiertas hasta febrero",
+          "p": [
+            "Algunas cosas continúan después del festival. En los terrenos de las piscinas de los parques Ttukseom y Yeouido Hangang se abren pistas de trineo. Están abiertas del 18 de diciembre al 14 de febrero, de 09:00 a 17:00. De 12:00 a 12:45 cierran un rato mientras se prepara la nieve.",
+            "El precio es de 6,000 won, igual para niños, adolescentes y adultos. Los niños menores de 36 meses entran gratis, pero no pueden usar el trineo.",
+            "Los días de apertura pueden cambiar según el tiempo, así que compruébelo antes de ir. La orilla del río está despejada y hace mucho viento, por lo que no olvide llevar gorro y guantes."
+          ],
+          "photo": "sled",
+          "caption": "Niños en trineo"
+        },
+        {
+          "h": "Yate Rudolph desde Sebitseom",
+          "p": [
+            "Si quiere pasar la Navidad sobre el agua, también hay un yate. El «Hangang Christmas Rudolph Yacht Tour» sale del embarcadero Golden Blue Marina de Sebitseom, en el Banpo Hangang Park.",
+            "Funciona del 19 al 27 de diciembre, de 14:00 a 22:00, y cuesta entre 20,000 y 31,000 won. Los precios de entre semana y de fin de semana son distintos.",
+            "Puede reservar por Naver o inscribirse en el lugar. Subir después de que anochezca también es una opción."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom al anochecer"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cuándo",
+          "v": [
+            "Hangang Festival Winter: 19–27 de diciembre",
+            "Mercadillo navideño: 24–27 de diciembre",
+            "Pistas de trineo: 18 de diciembre–14 de febrero"
+          ]
+        },
+        {
+          "k": "Horarios",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Mercadillo navideño (Ttukseom) 14:00–21:00",
+            "Pistas de trineo 09:00–17:00 (12:00–12:45 cerrado)",
+            "Yate Rudolph (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Precio",
+          "v": [
+            "Bom ON Hangang y el mercadillo navideño, gratis",
+            "Pistas de trineo 6,000 won, igual para todas las edades",
+            "Yate Rudolph 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Cómo llegar",
+          "v": [
+            "Si se baja del Hangang Bus en el embarcadero de Yeouido o de Ttukseom, quedará cerca del festival"
+          ]
+        },
+        {
+          "k": "En Trabbit",
+          "v": [
+            "El mapa del metro con rutas, tarifas y últimos trenes es de uso gratuito."
+          ]
+        }
+      ],
+      "outro": "Abríguese bien contra el viento del río y pase esta Navidad junto al Han.",
+      "sources": [
+        "Ciudad de Seúl, sitio web del «Hangang Festival Winter 2026» y folleto de invierno (consultado el 20 de diciembre de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "fr": {
+      "title": "Passer la semaine de Noël au bord du fleuve Han",
+      "summary": "Le « Hangang Festival Winter » a lieu du 19 au 27 décembre : marché de Noël gratuit, abri chaleureux au bord du fleuve, pistes de luge ouvertes jusqu'en février et balades en yacht depuis Sebitseom. Voici les horaires et les tarifs.",
+      "hero_caption": "Sebitseom et le fleuve Han la nuit",
+      "lead": [
+        "En hiver, le fleuve Han à Séoul offre plus d'activités qu'on ne l'imagine. Le « Hangang Festival Winter », organisé par la Ville de Séoul, se tient dans les parcs du bord du fleuve du samedi 19 au dimanche 27 décembre, pendant toute la semaine de Noël.",
+        "Les animations sont réparties entre plusieurs parcs du Han, dont Yeouido, Ttukseom et Banpo : mieux vaut donc choisir d'abord où aller. Nous avons séparé les lieux d'entrée gratuite et les lieux payants, avec les horaires et les tarifs de chacun."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido : un abri chaleureux au bord du fleuve",
+          "p": [
+            "Le Yeouido Hangang Park accueille un espace de repos appelé « Bom ON Hangang ». Il comprend un dôme photo, avec des dômes ronds illuminés pour se prendre en photo, et un dôme de repos où vous pouvez vous asseoir devant un thé chaud et des gâteaux de riz.",
+            "Il est ouvert tous les jours du 19 au 27 décembre, de 13 h à 20 h. L'entrée est gratuite ; seuls la nourriture et les boissons sont à payer.",
+            "Les jours où le vent du fleuve est froid, c'est un bon endroit pour se réchauffer en pleine promenade. Si vous y allez au coucher du soleil, vous verrez les dômes éclairés avec les lumières de la ville sur l'autre rive."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido et le fleuve Han au coucher du soleil"
+        },
+        {
+          "h": "Ttukseom : marché de Noël sous le pont",
+          "p": [
+            "Autour du jour de Noël, du jeudi 24 au dimanche 27 décembre, le « Romantic Hangang Christmas Market » se tient au Ttukseom Hangang Park. Il est ouvert de 14 h à 21 h et l'entrée est gratuite.",
+            "Le marché est installé sous le pont Cheongdam (Cheongdam Bridge) et au rez-de-chaussée du bâtiment en forme de chenille, le J-Bug (Hangang Peulpeul). Nous vous conseillons d'y aller l'après-midi et de flâner tranquillement.",
+            "Comme le marché n'est ouvert que quatre jours, il peut y avoir beaucoup de monde la veille de Noël et le jour de Noël. Si vous préférez la tranquillité, visez la journée du 26 ou du 27."
+          ],
+          "photo": "market",
+          "caption": "Le bâtiment J-Bug de Ttukseom la nuit"
+        },
+        {
+          "h": "Pistes de luge du Han, ouvertes jusqu'en février",
+          "p": [
+            "Certaines activités se poursuivent après le festival. Des pistes de luge ouvrent sur les emplacements des piscines des parcs Ttukseom et Yeouido Hangang. Elles sont ouvertes du 18 décembre au 14 février, de 9 h à 17 h. De 12 h à 12 h 45, elles ferment un moment pour l'entretien de la neige.",
+            "Le tarif est de 6,000 won, identique pour les enfants, les adolescents et les adultes. Les enfants de moins de 36 mois entrent gratuitement mais ne peuvent pas faire de luge.",
+            "Les jours d'ouverture peuvent changer selon la météo : vérifiez avant d'y aller. Le bord du fleuve est dégagé et très venteux, pensez donc à prendre un bonnet et des gants."
+          ],
+          "photo": "sled",
+          "caption": "Des enfants font de la luge"
+        },
+        {
+          "h": "Yacht Rudolph depuis Sebitseom",
+          "p": [
+            "Si vous souhaitez passer Noël sur l'eau, il y a aussi un yacht. Le « Hangang Christmas Rudolph Yacht Tour » part de l'embarcadère Golden Blue Marina de Sebitseom, dans le Banpo Hangang Park.",
+            "Il circule du 19 au 27 décembre, de 14 h à 22 h, et coûte de 20,000 à 31,000 won. Les tarifs diffèrent entre la semaine et le week-end.",
+            "Vous pouvez réserver via Naver ou vous inscrire sur place. Embarquer après la tombée de la nuit est aussi une option."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom au crépuscule"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quand",
+          "v": [
+            "Hangang Festival Winter : 19–27 décembre",
+            "Marché de Noël : 24–27 décembre",
+            "Pistes de luge : 18 décembre–14 février"
+          ]
+        },
+        {
+          "k": "Horaires",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13 h–20 h",
+            "Marché de Noël (Ttukseom) 14 h–21 h",
+            "Pistes de luge 9 h–17 h (fermées de 12 h à 12 h 45)",
+            "Yacht Rudolph (Banpo) 14 h–22 h"
+          ]
+        },
+        {
+          "k": "Tarif",
+          "v": [
+            "Bom ON Hangang et marché de Noël gratuits",
+            "Pistes de luge 6,000 won, le même pour tous les âges",
+            "Yacht Rudolph 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Comment y aller",
+          "v": [
+            "Descendez du Hangang Bus à l'embarcadère de Yeouido ou de Ttukseom pour être près du festival"
+          ]
+        },
+        {
+          "k": "Dans Trabbit",
+          "v": [
+            "Le plan du métro avec itinéraires, tarifs et derniers trains est gratuit."
+          ]
+        }
+      ],
+      "outro": "Habillez-vous chaudement contre le vent du fleuve et passez ce Noël au bord du Han.",
+      "sources": [
+        "Ville de Séoul, site web du « Hangang Festival Winter 2026 » et dépliant d'hiver (consultés le 20 décembre 2026)"
+      ],
+      "credit": "Photos : Korea Tourism Organization"
+    },
+    "id": {
+      "title": "Cara menikmati pekan Natal di Sungai Han",
+      "summary": "Festival Hangang Musim Dingin berlangsung 19–27 Desember: pasar Natal gratis, tempat singgah yang hangat di tepi sungai, arena seluncur salju yang buka hingga Februari, dan tur kapal pesiar dari Sebitseom. Berikut jam dan harganya.",
+      "hero_caption": "Sebitseom dan Sungai Han di malam hari",
+      "lead": [
+        "Sungai Han di Seoul punya lebih banyak kegiatan di musim dingin daripada yang Anda kira. Festival Hangang Musim Dingin yang diadakan Pemerintah Kota Seoul berlangsung di berbagai taman tepi sungai dari Sabtu, 19 Desember, sampai Minggu, 27 Desember, sepanjang pekan Natal.",
+        "Programnya tersebar di beberapa taman, termasuk Yeouido, Ttukseom, dan Banpo, jadi akan lebih mudah jika Anda menentukan tujuan lebih dahulu. Di bawah ini kami membagi tempat yang gratis dan yang berbayar, lengkap dengan jam dan harga untuk setiap tempat."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: tempat singgah yang hangat di tepi sungai",
+          "p": [
+            "Taman Hangang Yeouido memiliki tempat istirahat bernama Bom ON Hangang. Ada kubah foto berbentuk bulat yang menyala untuk berfoto, dan kubah istirahat tempat Anda bisa duduk sambil menikmati teh hangat dan kue beras.",
+            "Tempat ini buka setiap hari pada 19–27 Desember, pukul 13:00–20:00. Masuknya gratis; Anda hanya membayar makanan dan minuman.",
+            "Pada hari ketika angin sungai terasa dingin, tempat ini cocok untuk menghangatkan badan di tengah jalan-jalan. Datanglah sekitar matahari terbenam untuk melihat kubah yang menyala bersama panorama kota di seberang sungai."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido dan Sungai Han saat matahari terbenam"
+        },
+        {
+          "h": "Ttukseom: pasar Natal di bawah jembatan",
+          "p": [
+            "Dari Kamis, 24 Desember, sampai Minggu, 27 Desember, sekitar hari Natal, Pasar Natal Romantis Hangang dibuka di Taman Hangang Ttukseom. Pasar buka pukul 14:00–21:00 dan masuknya gratis.",
+            "Pasar ini digelar di bawah Jembatan Cheongdam dan di lantai dasar gedung J-Bug (Hangang Peulpeul) yang berbentuk seperti ulat. Cobalah datang pada sore hari dan jelajahi dengan santai.",
+            "Pasar ini hanya buka empat hari, jadi Malam Natal dan Hari Natal mungkin ramai. Untuk suasana yang lebih tenang, pilihlah siang hari tanggal 26 atau 27."
+          ],
+          "photo": "market",
+          "caption": "J-Bug di Ttukseom pada malam hari"
+        },
+        {
+          "h": "Seluncur salju di Sungai Han, buka hingga Februari",
+          "p": [
+            "Sebagian kegiatan tetap berlanjut setelah festival berakhir. Arena seluncur salju dibuka di bekas lokasi kolam renang di Taman Hangang Ttukseom dan Yeouido, dari 18 Desember sampai 14 Februari, pukul 09:00–17:00. Arena tutup pukul 12:00–12:45 saat salju dirapikan.",
+            "Tiketnya 6,000 won, sama untuk anak-anak, remaja, dan dewasa. Anak di bawah 36 bulan boleh masuk gratis, tetapi tidak dapat menaiki seluncur.",
+            "Hari buka dapat berubah sesuai cuaca, jadi periksa dahulu sebelum berangkat. Tempatnya terbuka dan berangin di tepi sungai, jadi bawalah topi dan sarung tangan."
+          ],
+          "photo": "sled",
+          "caption": "Anak-anak bermain seluncur salju"
+        },
+        {
+          "h": "Kapal pesiar Rudolph dari Sebitseom",
+          "p": [
+            "Jika Anda ingin merayakan Natal di atas air, ada juga kapal pesiar. Tur Kapal Pesiar Rudolph Natal Hangang berangkat dari dermaga Golden Blue Marina di Sebitseom, Taman Hangang Banpo.",
+            "Tur beroperasi pada 19–27 Desember, pukul 14:00–22:00, dengan harga 20,000–31,000 won. Harga hari kerja dan akhir pekan berbeda.",
+            "Anda dapat memesan lewat Naver atau mendaftar langsung di tempat. Naik setelah gelap juga bisa menjadi pilihan."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom saat senja"
+        }
+      ],
+      "box": [
+        {
+          "k": "Kapan",
+          "v": [
+            "Festival Hangang Musim Dingin: 19–27 Desember",
+            "Pasar Natal: 24–27 Desember",
+            "Arena seluncur salju: 18 Desember–14 Februari"
+          ]
+        },
+        {
+          "k": "Jam",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Pasar Natal (Ttukseom) 14:00–21:00",
+            "Seluncur salju 09:00–17:00 (tutup 12:00–12:45 untuk perapian salju)",
+            "Kapal pesiar Rudolph (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Biaya",
+          "v": [
+            "Bom ON Hangang dan pasar Natal gratis",
+            "Seluncur salju 6,000 won, sama untuk semua usia",
+            "Kapal pesiar Rudolph 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Cara ke sana",
+          "v": [
+            "Turun di dermaga Yeouido atau Ttukseom dari Hangang Bus agar dekat dengan lokasi festival"
+          ]
+        },
+        {
+          "k": "Di Trabbit",
+          "v": [
+            "Peta kereta bawah tanah berisi rute, tarif, dan kereta terakhir dapat Anda gunakan secara gratis."
+          ]
+        }
+      ],
+      "outro": "Berpakaianlah yang hangat untuk menghadapi angin sungai, lalu habiskan Natal tahun ini di tepi Sungai Han.",
+      "sources": [
+        "Situs web Festival Hangang Musim Dingin 2026 dan brosur musim dingin dari Pemerintah Kota Seoul (diperiksa 20 Desember 2026)"
+      ],
+      "credit": "Foto: Organisasi Pariwisata Korea"
+    },
+    "pt_br": {
+      "title": "Como passar a semana de Natal no Rio Han",
+      "summary": "O «Hangang Festival Winter» acontece de 19 a 27 de dezembro: mercado de Natal gratuito, um abrigo aconchegante à beira do rio, pistas de trenó abertas até fevereiro e passeios de iate em Sebitseom. Veja os horários e os preços.",
+      "hero_caption": "Sebitseom e o Rio Han à noite",
+      "lead": [
+        "O Rio Han, em Seul, tem no inverno mais atrações do que se imagina. O «Hangang Festival Winter», promovido pela cidade de Seul, acontece nos parques à beira do rio de sábado, 19 de dezembro, a domingo, 27 de dezembro, durante toda a semana do Natal.",
+        "A programação está espalhada por vários parques do Han, como Yeouido, Ttukseom e Banpo, por isso ajuda escolher primeiro aonde ir. Separamos os lugares de entrada gratuita dos pagos e reunimos o horário e o preço de cada um."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: um abrigo aconchegante à beira do rio",
+          "p": [
+            "No Yeouido Hangang Park há um espaço de descanso chamado «Bom ON Hangang». Ele tem um domo de fotos, com domos redondos iluminados para tirar fotos, e um domo de descanso, onde você pode sentar-se com chá quente e bolinhos de arroz.",
+            "Funciona todos os dias, de 19 a 27 de dezembro, das 13:00 às 20:00. A entrada é gratuita; só a comida e as bebidas são pagas à parte.",
+            "Nos dias em que o vento do rio está frio, é um bom lugar para se aquecer no meio do passeio. Se for ao entardecer, você verá os domos iluminados junto com a paisagem noturna do outro lado do rio."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido e o Rio Han ao pôr do sol"
+        },
+        {
+          "h": "Ttukseom: mercado de Natal sob a ponte",
+          "p": [
+            "Em torno do dia de Natal, de quinta-feira, 24, a domingo, 27 de dezembro, o «Romantic Hangang Christmas Market» acontece no Ttukseom Hangang Park. O horário é das 14:00 às 21:00 e a entrada é gratuita.",
+            "O mercado fica sob a Ponte Cheongdam (Cheongdam Bridge) e no térreo do prédio em forma de lagarta, o J-Bug (Hangang Peulpeul). Recomendamos ir à tarde e passear com calma.",
+            "Como o mercado abre só por quatro dias, a véspera e o dia de Natal podem estar cheios. Se preferir mais tranquilidade, vá durante o dia, em 26 ou 27."
+          ],
+          "photo": "market",
+          "caption": "O prédio J-Bug, em Ttukseom, à noite"
+        },
+        {
+          "h": "Pistas de trenó do Han, abertas até fevereiro",
+          "p": [
+            "Algumas atrações continuam depois do festival. Nos terrenos das piscinas dos parques Ttukseom e Yeouido Hangang, abrem pistas de trenó. Funcionam de 18 de dezembro a 14 de fevereiro, das 09:00 às 17:00. Das 12:00 às 12:45 há uma pausa para a preparação da neve.",
+            "O preço é de 6,000 won, igual para crianças, adolescentes e adultos. Crianças com menos de 36 meses entram de graça, mas não podem andar de trenó.",
+            "Os dias de funcionamento podem mudar conforme o tempo, então confirme antes de ir. A beira do rio é aberta e ventosa, por isso não se esqueça de levar gorro e luvas."
+          ],
+          "photo": "sled",
+          "caption": "Crianças andando de trenó"
+        },
+        {
+          "h": "Iate Rudolph em Sebitseom",
+          "p": [
+            "Se quiser passar o Natal sobre a água, também há um iate. O «Hangang Christmas Rudolph Yacht Tour» parte do cais Golden Blue Marina, em Sebitseom, no Banpo Hangang Park.",
+            "Funciona de 19 a 27 de dezembro, das 14:00 às 22:00, e custa de 20,000 a 31,000 won. Os preços de dia de semana e de fim de semana são diferentes.",
+            "Você pode reservar pelo Naver ou se inscrever no local. Embarcar depois de anoitecer também é uma opção."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom ao entardecer"
+        }
+      ],
+      "box": [
+        {
+          "k": "Quando",
+          "v": [
+            "Hangang Festival Winter: 19–27 de dezembro",
+            "Mercado de Natal: 24–27 de dezembro",
+            "Pistas de trenó: 18 de dezembro–14 de fevereiro"
+          ]
+        },
+        {
+          "k": "Horários",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Mercado de Natal (Ttukseom) 14:00–21:00",
+            "Pistas de trenó 09:00–17:00 (pausa das 12:00 às 12:45)",
+            "Iate Rudolph (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Preço",
+          "v": [
+            "Bom ON Hangang e mercado de Natal: gratuitos",
+            "Pistas de trenó 6,000 won, igual para todas as idades",
+            "Iate Rudolph 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Como chegar",
+          "v": [
+            "Desça do Hangang Bus no cais de Yeouido ou de Ttukseom para ficar perto do festival"
+          ]
+        },
+        {
+          "k": "No Trabbit",
+          "v": [
+            "O mapa do metrô com rotas, tarifas e últimos trens pode ser usado gratuitamente."
+          ]
+        }
+      ],
+      "outro": "Agasalhe-se bem contra o vento do rio e passe este Natal à beira do Han.",
+      "sources": [
+        "Cidade de Seul, site do «Hangang Festival Winter 2026» e folheto de inverno (consultado em 20 de dezembro de 2026)"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "ru": {
+      "title": "Как провести рождественскую неделю на реке Хан",
+      "summary": "Зимний фестиваль Ханган проходит с 19 по 27 декабря: бесплатная рождественская ярмарка, тёплое место отдыха на берегу, горки для катания на санках до февраля и прогулки на яхте от Севитсома. Здесь собраны часы работы и цены.",
+      "hero_caption": "Севитсом и река Хан ночью",
+      "lead": [
+        "Зимой на сеульской реке Хан найдётся больше занятий, чем можно подумать. Зимний фестиваль Ханган, который проводит мэрия Сеула, идёт в парках на берегу реки с субботы, 19 декабря, по воскресенье, 27 декабря, всю рождественскую неделю.",
+        "Программы разбросаны по нескольким паркам, в том числе Ёыйдо, Туксом и Банпо, поэтому удобнее сначала выбрать место. Ниже мы разделили бесплатные места и платные и указали часы работы и цены для каждого."
+      ],
+      "sections": [
+        {
+          "h": "Ёыйдо: тёплое место отдыха у реки",
+          "p": [
+            "В парке Ёыйдо на реке Хан появляется место отдыха под названием Bom ON Hangang. Там есть фотокупол со светящимися круглыми куполами для съёмки и купол для отдыха, где можно посидеть с горячим чаем и рисовыми лепёшками.",
+            "Оно работает каждый день с 19 по 27 декабря, с 13:00 до 20:00. Вход бесплатный; отдельно оплачиваются только еда и напитки.",
+            "В день, когда с реки дует холодный ветер, здесь удобно погреться посреди прогулки. Приходите на закате, чтобы увидеть светящиеся купола и огни города на другом берегу реки."
+          ],
+          "photo": "yeouido",
+          "caption": "Ёыйдо и река Хан на закате"
+        },
+        {
+          "h": "Туксом: рождественская ярмарка под мостом",
+          "p": [
+            "С четверга, 24 декабря, по воскресенье, 27 декабря, то есть вокруг самого Рождества, в парке Туксом открывается «Романтическая рождественская ярмарка на Ханган». Она работает с 14:00 до 21:00, вход бесплатный.",
+            "Ярмарка расположена под мостом Чхонтам и на первом этаже здания J-Bug (Hangang Peulpeul), по форме напоминающего гусеницу. Приходите днём и не спеша осмотритесь.",
+            "Ярмарка работает всего четыре дня, поэтому в канун Рождества и в сам праздник там может быть многолюдно. Если хотите спокойнее, выбирайте день 26 или 27 декабря."
+          ],
+          "photo": "market",
+          "caption": "J-Bug в Туксоме ночью"
+        },
+        {
+          "h": "Горки для катания на санках до февраля",
+          "p": [
+            "Часть программы продолжается и после фестиваля. Горки для санок открываются на местах бывших бассейнов в парках Туксом и Ёыйдо с 18 декабря по 14 февраля, с 09:00 до 17:00. С 12:00 до 12:45 они закрыты: в это время выравнивают снег.",
+            "Билет стоит 6,000 вон, одинаково для детей, подростков и взрослых. Дети младше 36 месяцев проходят бесплатно, но кататься на санках не могут.",
+            "Дни работы могут меняться в зависимости от погоды, поэтому проверьте перед поездкой. На берегу открытое место и ветрено, так что возьмите шапку и перчатки."
+          ],
+          "photo": "sled",
+          "caption": "Дети катаются на санках"
+        },
+        {
+          "h": "Яхта «Рудольф» от Севитсома",
+          "p": [
+            "Если хотите встретить Рождество на воде, есть и яхта. «Рождественская яхта-тур Рудольф на Ханган» отправляется от причала Golden Blue Marina у Севитсома в парке Банпо на реке Хан.",
+            "Тур работает с 19 по 27 декабря, с 14:00 до 22:00, стоимость составляет 20,000–31,000 вон. Цены в будни и в выходные разные.",
+            "Забронировать можно через Naver или записаться на месте. Можно также отправиться после наступления темноты."
+          ],
+          "photo": "yacht",
+          "caption": "Севитсом в сумерках"
+        }
+      ],
+      "box": [
+        {
+          "k": "Когда",
+          "v": [
+            "Зимний фестиваль Ханган: 19–27 декабря",
+            "Рождественская ярмарка: 24–27 декабря",
+            "Горки для санок: 18 декабря–14 февраля"
+          ]
+        },
+        {
+          "k": "Часы",
+          "v": [
+            "Bom ON Hangang (Ёыйдо) 13:00–20:00",
+            "Рождественская ярмарка (Туксом) 14:00–21:00",
+            "Горки для санок 09:00–17:00 (перерыв 12:00–12:45 на выравнивание снега)",
+            "Яхта «Рудольф» (Банпо) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Стоимость",
+          "v": [
+            "Bom ON Hangang и рождественская ярмарка бесплатны",
+            "Горки для санок 6,000 вон, одинаково для всех возрастов",
+            "Яхта «Рудольф» 20,000–31,000 вон"
+          ]
+        },
+        {
+          "k": "Как добраться",
+          "v": [
+            "Выйдите на причале Ёыйдо или Туксом с Hangang Bus, чтобы оказаться рядом с фестивалем"
+          ]
+        },
+        {
+          "k": "В Trabbit",
+          "v": [
+            "Схема метро с маршрутами, тарифами и последними поездами доступна бесплатно."
+          ]
+        }
+      ],
+      "outro": "Оденьтесь потеплее из-за речного ветра и проведите это Рождество на реке Хан.",
+      "sources": [
+        "Сайт зимнего фестиваля Ханган 2026 и зимний буклет мэрии Сеула (проверено 20 декабря 2026 года)"
+      ],
+      "credit": "Фото: Корейская туристическая организация"
+    },
+    "th": {
+      "title": "วิธีใช้เวลาสัปดาห์คริสต์มาสริมแม่น้ำฮัน",
+      "summary": "“เทศกาลแม่น้ำฮัน-ฤดูหนาว” จัดระหว่างวันที่ 19 ถึง 27 ธันวาคม มีตลาดคริสต์มาสฟรี จุดพักผ่อนอบอุ่น ลานเลื่อนหิมะที่เปิดถึงเดือนกุมภาพันธ์ และเรือยอชต์ที่ออกจากเซบิตซอม เราสรุปเวลาและราคาไว้ให้แล้ว",
+      "hero_caption": "เซบิตซอมและแม่น้ำฮันยามค่ำคืน",
+      "lead": [
+        "แม่น้ำฮันในฤดูหนาวของโซลมีอะไรให้ทำมากกว่าที่คิด “เทศกาลแม่น้ำฮัน-ฤดูหนาว” ที่โซลจัดขึ้น จะเปิดตามจุดต่าง ๆ ของสวนริมแม่น้ำฮันตลอดสัปดาห์คริสต์มาส ตั้งแต่วันเสาร์ที่ 19 ธันวาคมถึงวันอาทิตย์ที่ 27 ธันวาคม",
+        "กิจกรรมกระจายอยู่หลายสวนริมแม่น้ำฮัน เช่น ยออีโด ทุกซอม และพันโพ จึงควรเลือกก่อนว่าจะไปที่ไหน เราแยกเป็นที่ที่เข้าได้ฟรีกับที่ที่ต้องเสียค่าใช้จ่าย แล้วสรุปเวลาและราคาไว้ตามสถานที่"
+      ],
+      "sections": [
+        {
+          "h": "ยออีโด จุดพักอบอุ่นริมแม่น้ำ",
+          "p": [
+            "สวนริมแม่น้ำฮันยออีโดจะมีจุดพักชื่อ “บมออนฮันกัง (Bom ON Hangang)” มีโฟโต้โดมที่ถ่ายรูปได้ในโดมกลมที่เปิดไฟสวยงาม และโดมพักผ่อนที่นั่งจิบชาร้อนกับต็อกได้",
+            "เปิดทุกวันตั้งแต่วันที่ 19 ถึง 27 ธันวาคม เวลา 13:00~20:00 เข้าได้โดยไม่เสียค่าใช้จ่าย เสียเฉพาะค่าอาหารและเครื่องดื่มที่ซื้อเพิ่ม",
+            "วันที่ลมจากแม่น้ำเย็น เป็นที่ที่เหมาะจะแวะผิงให้อุ่นระหว่างเดินเล่น ถ้าไปตอนใกล้พระอาทิตย์ตก จะได้เห็นแสงไฟของโดมพร้อมกับวิวกลางคืนอีกฟากของแม่น้ำ"
+          ],
+          "photo": "yeouido",
+          "caption": "ยออีโดและแม่น้ำฮันยามอาทิตย์อัสดง"
+        },
+        {
+          "h": "ทุกซอม ตลาดคริสต์มาสใต้สะพาน",
+          "p": [
+            "ตั้งแต่วันพฤหัสบดีที่ 24 ถึงวันอาทิตย์ที่ 27 ธันวาคม ซึ่งคาบเกี่ยวกับวันคริสต์มาส สวนริมแม่น้ำฮันทุกซอมจะจัด “ตลาดคริสต์มาสโรแมนติกแม่น้ำฮัน” เวลา 14:00~21:00 และเข้าชมฟรี",
+            "ตลาดตั้งอยู่ใต้สะพานช็องดัมและชั้น 1 ของอาคาร “ชาบอลเล” (ฮันกังพึลพึล) ซึ่งเป็นที่รู้จักในฐานะอาคารรูปหนอน แนะนำให้ไปช่วงบ่ายแล้วเดินดูอย่างสบาย ๆ",
+            "ตลาดเปิดเพียงสี่วัน คืนก่อนคริสต์มาสและวันคริสต์มาสอาจมีคนมาก ถ้าอยากเดินดูแบบสบาย ๆ ลองเลือกช่วงกลางวันของวันที่ 26 หรือ 27"
+          ],
+          "photo": "market",
+          "caption": "อาคาร “ชาบอลเล” ที่ทุกซอมยามค่ำคืน"
+        },
+        {
+          "h": "ลานเลื่อนหิมะริมแม่น้ำฮัน เปิดถึงเดือนกุมภาพันธ์",
+          "p": [
+            "ยังมีสิ่งที่เปิดต่อหลังเทศกาลจบ คือลานเลื่อนหิมะที่จะเปิดในพื้นที่สระว่ายน้ำของสวนริมแม่น้ำฮันทุกซอมและยออีโด ช่วงเวลาตั้งแต่วันที่ 18 ธันวาคมถึง 14 กุมภาพันธ์ เวลา 09:00~17:00 และพักช่วง 12:00~12:45 เพื่อปรับพื้นหิมะ",
+            "ค่าเข้า 6,000 วอน ราคาเดียวกันทั้งเด็ก วัยรุ่น และผู้ใหญ่ เด็กอายุไม่ถึง 36 เดือนเข้าได้ฟรี แต่เล่นเลื่อนไม่ได้",
+            "วันเปิดของลานเลื่อนหิมะอาจเปลี่ยนไปตามสภาพอากาศ ควรเช็กก่อนไป และเพราะริมแม่น้ำโล่งลมแรง อย่าลืมหมวกและถุงมือ"
+          ],
+          "photo": "sled",
+          "caption": "เด็ก ๆ กำลังเล่นเลื่อนหิมะ"
+        },
+        {
+          "h": "เรือยอชต์รูดอล์ฟจากเซบิตซอม",
+          "p": [
+            "ถ้าอยากใช้เวลาคริสต์มาสบนแม่น้ำฮัน ก็มีเรือยอชต์ด้วย “ทัวร์เรือยอชต์รูดอล์ฟคริสต์มาสแม่น้ำฮัน” ออกจากท่าเรือโกลเดนบลูมารีน่าที่เซบิตซอม สวนริมแม่น้ำฮันพันโพ",
+            "เปิดให้บริการวันที่ 19 ถึง 27 ธันวาคม เวลา 14:00~22:00 ราคา 20,000~31,000 วอน ราคาวันธรรมดากับวันหยุดสุดสัปดาห์ต่างกัน",
+            "จองได้ผ่าน NAVER Reservation หรือลงชื่อหน้างาน การขึ้นเรือหลังพระอาทิตย์ตกก็เป็นอีกทางเลือกหนึ่ง"
+          ],
+          "photo": "yacht",
+          "caption": "เซบิตซอมยามพลบค่ำ"
+        }
+      ],
+      "box": [
+        {
+          "k": "เมื่อไร",
+          "v": [
+            "เทศกาลแม่น้ำฮัน-ฤดูหนาว 19~27 ธันวาคม",
+            "ตลาดคริสต์มาส 24~27 ธันวาคม",
+            "ลานเลื่อนหิมะ 18 ธันวาคม~14 กุมภาพันธ์"
+          ]
+        },
+        {
+          "k": "เวลา",
+          "v": [
+            "บมออนฮันกัง (ยออีโด) 13:00~20:00",
+            "ตลาดคริสต์มาส (ทุกซอม) 14:00~21:00",
+            "ลานเลื่อนหิมะ 09:00~17:00 (พักปรับพื้นที่ 12:00~12:45)",
+            "เรือยอชต์รูดอล์ฟ (พันโพ) 14:00~22:00"
+          ]
+        },
+        {
+          "k": "ค่าใช้จ่าย",
+          "v": [
+            "บมออนฮันกังและตลาดคริสต์มาสฟรี",
+            "ลานเลื่อนหิมะ 6,000 วอน (ราคาเดียวกันทุกวัย)",
+            "เรือยอชต์รูดอล์ฟ 20,000~31,000 วอน"
+          ]
+        },
+        {
+          "k": "การเดินทาง",
+          "v": [
+            "ลงจากฮันกังบัสที่ท่าเรือยออีโดหรือทุกซอม จะอยู่ใกล้พื้นที่จัดงาน"
+          ]
+        },
+        {
+          "k": "ใน Trabbit",
+          "v": [
+            "ดูเส้นทาง ค่าโดยสาร และขบวนสุดท้ายได้ฟรีในแผนที่รถไฟใต้ดิน"
+          ]
+        }
+      ],
+      "outro": "แต่งตัวให้อบอุ่นรับลมจากแม่น้ำ แล้วมาใช้เวลาคริสต์มาสปีนี้ริมแม่น้ำฮันกัน",
+      "sources": [
+        "เว็บไซต์ “เทศกาลแม่น้ำฮัน-ฤดูหนาว 2026” ของกรุงโซลและแผ่นพับฤดูหนาว (ตรวจสอบเมื่อ 20 ธันวาคม 2026)"
+      ],
+      "credit": "ภาพถ่าย: องค์การการท่องเที่ยวแห่งเกาหลี"
+    },
+    "vi": {
+      "title": "Cách đón tuần lễ Giáng sinh bên sông Hàn",
+      "summary": "Lễ hội Hangang mùa đông diễn ra từ ngày 19 đến 27 tháng 12: chợ Giáng sinh miễn phí, điểm dừng chân ấm áp bên sông, khu trượt tuyết mở đến tháng 2 và tour du thuyền từ Sebitseom. Dưới đây là giờ giấc và giá vé.",
+      "hero_caption": "Sebitseom và sông Hàn về đêm",
+      "lead": [
+        "Sông Hàn ở Seoul vào mùa đông có nhiều hoạt động hơn bạn nghĩ. Lễ hội Hangang mùa đông do Thành phố Seoul tổ chức diễn ra tại các công viên ven sông từ thứ Bảy, ngày 19 tháng 12, đến Chủ nhật, ngày 27 tháng 12, suốt tuần lễ Giáng sinh.",
+        "Các chương trình nằm rải rác ở nhiều công viên, trong đó có Yeouido, Ttukseom và Banpo, nên bạn nên chọn trước một địa điểm. Dưới đây chúng tôi chia thành nơi miễn phí và nơi có thu phí, kèm giờ giấc và giá vé của từng nơi."
+      ],
+      "sections": [
+        {
+          "h": "Yeouido: điểm dừng chân ấm áp bên sông",
+          "p": [
+            "Công viên Hangang Yeouido có một khu nghỉ chân tên là Bom ON Hangang. Ở đó có mái vòm chụp ảnh với những vòm tròn phát sáng, và mái vòm nghỉ ngơi để bạn ngồi nhâm nhi trà nóng và bánh gạo.",
+            "Nơi này mở cửa mỗi ngày từ 19 đến 27 tháng 12, 13:00–20:00. Vào cửa miễn phí; bạn chỉ trả tiền đồ ăn thức uống.",
+            "Vào ngày gió sông lạnh buốt, đây là nơi thích hợp để sưởi ấm giữa buổi dạo bộ. Hãy đến vào lúc hoàng hôn để ngắm các mái vòm phát sáng cùng đường chân trời thành phố bên kia sông."
+          ],
+          "photo": "yeouido",
+          "caption": "Yeouido và sông Hàn lúc hoàng hôn"
+        },
+        {
+          "h": "Ttukseom: chợ Giáng sinh dưới chân cầu",
+          "p": [
+            "Từ thứ Năm, ngày 24 tháng 12, đến Chủ nhật, ngày 27 tháng 12, tức quanh ngày Giáng sinh, Chợ Giáng sinh Lãng mạn Hangang mở cửa tại Công viên Hangang Ttukseom. Chợ mở từ 14:00 đến 21:00 và vào cửa miễn phí.",
+            "Chợ được bố trí dưới cầu Cheongdam và ở tầng trệt của tòa nhà J-Bug (Hangang Peulpeul) có hình con sâu đo. Bạn có thể đến vào buổi chiều và thong thả dạo xem.",
+            "Chợ chỉ mở bốn ngày, nên đêm Giáng sinh và ngày Giáng sinh có thể đông người. Nếu muốn thong thả hơn, hãy chọn ban ngày của ngày 26 hoặc 27."
+          ],
+          "photo": "market",
+          "caption": "Tòa nhà J-Bug ở Ttukseom về đêm"
+        },
+        {
+          "h": "Trượt tuyết bên sông Hàn, mở đến tháng 2",
+          "p": [
+            "Một phần chương trình vẫn tiếp tục sau khi lễ hội kết thúc. Các khu trượt tuyết mở tại khu vực hồ bơi cũ ở Công viên Hangang Ttukseom và Yeouido, từ ngày 18 tháng 12 đến ngày 14 tháng 2, 09:00–17:00. Khu trượt tuyết đóng cửa 12:00–12:45 để san phẳng tuyết.",
+            "Vé là 6,000 won, như nhau cho trẻ em, thiếu niên và người lớn. Trẻ dưới 36 tháng tuổi được vào miễn phí nhưng không được chơi xe trượt.",
+            "Ngày mở cửa có thể thay đổi theo thời tiết, nên hãy kiểm tra trước khi đi. Bên sông thoáng và nhiều gió, vì vậy hãy mang theo mũ và găng tay."
+          ],
+          "photo": "sled",
+          "caption": "Trẻ em chơi trượt tuyết"
+        },
+        {
+          "h": "Du thuyền Rudolph từ Sebitseom",
+          "p": [
+            "Nếu muốn đón Giáng sinh trên mặt nước, còn có cả du thuyền. Tour Du thuyền Rudolph Giáng sinh Hangang khởi hành từ bến Golden Blue Marina tại Sebitseom, Công viên Hangang Banpo.",
+            "Tour hoạt động từ ngày 19 đến 27 tháng 12, 14:00–22:00, giá 20,000–31,000 won. Giá ngày thường và cuối tuần khác nhau.",
+            "Bạn có thể đặt qua Naver hoặc đăng ký trực tiếp tại chỗ. Lên thuyền sau khi trời tối cũng là một lựa chọn."
+          ],
+          "photo": "yacht",
+          "caption": "Sebitseom lúc chạng vạng"
+        }
+      ],
+      "box": [
+        {
+          "k": "Khi nào",
+          "v": [
+            "Lễ hội Hangang mùa đông: 19–27 tháng 12",
+            "Chợ Giáng sinh: 24–27 tháng 12",
+            "Khu trượt tuyết: 18 tháng 12–14 tháng 2"
+          ]
+        },
+        {
+          "k": "Giờ giấc",
+          "v": [
+            "Bom ON Hangang (Yeouido) 13:00–20:00",
+            "Chợ Giáng sinh (Ttukseom) 14:00–21:00",
+            "Trượt tuyết 09:00–17:00 (đóng cửa 12:00–12:45 để san tuyết)",
+            "Du thuyền Rudolph (Banpo) 14:00–22:00"
+          ]
+        },
+        {
+          "k": "Giá vé",
+          "v": [
+            "Bom ON Hangang và chợ Giáng sinh miễn phí",
+            "Trượt tuyết 6,000 won, như nhau cho mọi lứa tuổi",
+            "Du thuyền Rudolph 20,000–31,000 won"
+          ]
+        },
+        {
+          "k": "Cách đến",
+          "v": [
+            "Xuống bến Yeouido hoặc Ttukseom của Hangang Bus để đến gần nơi tổ chức lễ hội"
+          ]
+        },
+        {
+          "k": "Trong Trabbit",
+          "v": [
+            "Bạn có thể dùng miễn phí bản đồ tàu điện ngầm với tuyến đường, giá vé và chuyến tàu cuối."
+          ]
+        }
+      ],
+      "outro": "Hãy mặc ấm để chống gió sông và đón Giáng sinh năm nay bên sông Hàn.",
+      "sources": [
+        "Trang web Lễ hội Hangang mùa đông 2026 và tờ rơi mùa đông của Thành phố Seoul (kiểm tra ngày 20 tháng 12 năm 2026)"
+      ],
+      "credit": "Ảnh: Tổng cục Du lịch Hàn Quốc"
+    },
+    "zh_cn": {
+      "title": "圣诞周，这样在汉江度过",
+      "summary": "12月19日至27日举行的“汉江庆典-冬季”。免费的圣诞市集、温暖的休息处、开放到2月的雪橇场，以及从Sebitseom出发的游艇，时间和费用一并整理好了。",
+      "hero_caption": "夜晚的Sebitseom与汉江",
+      "lead": [
+        "冬天的首尔汉江，可玩的比想象中多。首尔市举办的“汉江庆典-冬季”，将在12月19日周六至27日周日的整个圣诞周，于汉江公园各处举行。",
+        "庆典的活动分散在汝矣岛、纛岛、盘浦等多个汉江公园，先决定去哪里会方便得多。我们把可免费入场的地方和需要付费的地方分开，按地点整理了时间和价格。"
+      ],
+      "sections": [
+        {
+          "h": "汝矣岛，江边的温暖休息处",
+          "p": [
+            "汝矣岛汉江公园将设置名为“春ON汉江”的休息处。有可以在亮灯的圆形穹顶里拍照的拍照穹顶，还有可以一边喝热茶、吃年糕一边歇脚的休息穹顶。",
+            "12月19日至27日每天13:00~20:00营业。入场不收费，只有吃喝的东西需要另外购买。",
+            "江风寒冷的日子，散步途中来这里暖暖身子正合适。傍晚前往，还能同时看到穹顶的灯光和江对岸的夜景。"
+          ],
+          "photo": "yeouido",
+          "caption": "夕阳下的汝矣岛与汉江"
+        },
+        {
+          "h": "纛岛，桥下的圣诞市集",
+          "p": [
+            "从圣诞节当天前后的12月24日周四到27日周日，纛岛汉江公园将举办“浪漫汉江圣诞市集”。时间是14:00~21:00，免费入场。",
+            "市集设在清潭大桥下方，以及以毛毛虫形状建筑闻名的“J-Bug”（汉江Peulpeul）一层。推荐下午去慢慢逛逛。",
+            "市集只开四天，平安夜和圣诞节当天人可能会很多。想从容地逛，可以选在26日或27日的白天。"
+          ],
+          "photo": "market",
+          "caption": "夜晚纛岛的“J-Bug”建筑"
+        },
+        {
+          "h": "开放到2月的汉江雪橇场",
+          "p": [
+            "庆典结束后仍会继续的还有雪橇场。纛岛汉江公园和汝矣岛汉江公园的游泳池场地将开设雪橇场。时间是12月18日至2月14日，09:00~17:00。12:00~12:45是整理雪面的维护时间，会暂停开放。",
+            "票价6,000韩元，儿童、青少年和成人都一样。未满36个月的孩子可以免费入场，但不能乘坐雪橇。",
+            "雪橇场的开放日可能随天气变动。出发前请先确认一下，江边开阔、风大，请务必带上帽子和手套。"
+          ],
+          "photo": "sled",
+          "caption": "玩雪橇的孩子们"
+        },
+        {
+          "h": "从Sebitseom出发的驯鹿游艇",
+          "p": [
+            "想在汉江上过圣诞节，还有游艇可选。“汉江圣诞驯鹿游艇之旅”从盘浦汉江公园Sebitseom的Golden Blue Marina码头出发。",
+            "12月19日至27日14:00~22:00运营，费用为20,000~31,000韩元。工作日和周末价格不同。",
+            "可以通过NAVER预约或现场登记。天黑后乘坐也是一种选择。"
+          ],
+          "photo": "yacht",
+          "caption": "黄昏时的Sebitseom"
+        }
+      ],
+      "box": [
+        {
+          "k": "时间",
+          "v": [
+            "汉江庆典-冬季 12月19日~27日",
+            "圣诞市集 12月24日~27日",
+            "雪橇场 12月18日~2月14日"
+          ]
+        },
+        {
+          "k": "时段",
+          "v": [
+            "春ON汉江（汝矣岛） 13:00~20:00",
+            "圣诞市集（纛岛） 14:00~21:00",
+            "雪橇场 09:00~17:00（12:00~12:45维护）",
+            "驯鹿游艇（盘浦） 14:00~22:00"
+          ]
+        },
+        {
+          "k": "费用",
+          "v": [
+            "春ON汉江、圣诞市集免费",
+            "雪橇场 6,000韩元（不分年龄，价格相同）",
+            "驯鹿游艇 20,000~31,000韩元"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "乘汉江巴士在汝矣岛、纛岛码头下船，离活动场地很近"
+          ]
+        },
+        {
+          "k": "在Trabbit里",
+          "v": [
+            "可在地铁线路图中免费查看路线、费用和末班车。"
+          ]
+        }
+      ],
+      "outro": "做好防江风的保暖准备，今年圣诞节就来汉江度过吧。",
+      "sources": [
+        "首尔市“2026汉江庆典-冬季”官方网站及冬季宣传单（2026年12月20日查阅）"
+      ],
+      "credit": "照片：韩国旅游发展局"
+    },
+    "zh_tw": {
+      "title": "聖誕週，這樣在漢江度過",
+      "summary": "12月19日至27日舉行的「漢江慶典-冬季」。免費的聖誕市集、溫暖的休息處、開放到2月的雪橇場，以及從Sebitseom出發的遊艇，時間和費用一併整理好了。",
+      "hero_caption": "夜晚的Sebitseom與漢江",
+      "lead": [
+        "冬天的首爾漢江，可玩的比想像中多。首爾市舉辦的「漢江慶典-冬季」，將在12月19日週六至27日週日的整個聖誕週，於漢江公園各處舉行。",
+        "慶典的活動分散在汝矣島、纛島、盤浦等多個漢江公園，先決定去哪裡會方便得多。我們把可免費入場的地方和需要付費的地方分開，依地點整理了時間和價格。"
+      ],
+      "sections": [
+        {
+          "h": "汝矣島，江邊的溫暖休息處",
+          "p": [
+            "汝矣島漢江公園將設置名為「春ON漢江」的休息處。有可以在亮燈的圓形穹頂裡拍照的拍照穹頂，還有可以一邊喝熱茶、吃年糕一邊歇腳的休息穹頂。",
+            "12月19日至27日每天13:00~20:00營運。入場不收費，只有吃喝的東西需要另外購買。",
+            "江風寒冷的日子，散步途中來這裡暖暖身子正合適。傍晚前往，還能同時看到穹頂的燈光和江對岸的夜景。"
+          ],
+          "photo": "yeouido",
+          "caption": "夕陽下的汝矣島與漢江"
+        },
+        {
+          "h": "纛島，橋下的聖誕市集",
+          "p": [
+            "從聖誕節當天前後的12月24日週四到27日週日，纛島漢江公園將舉辦「浪漫漢江聖誕市集」。時間是14:00~21:00，免費入場。",
+            "市集設在清潭大橋下方，以及以毛毛蟲形狀建築聞名的「J-Bug」（漢江Peulpeul）一樓。推薦下午去慢慢逛逛。",
+            "市集只開四天，平安夜和聖誕節當天人可能會很多。想從容地逛，可以選在26日或27日的白天。"
+          ],
+          "photo": "market",
+          "caption": "夜晚纛島的「J-Bug」建築"
+        },
+        {
+          "h": "開放到2月的漢江雪橇場",
+          "p": [
+            "慶典結束後仍會繼續的還有雪橇場。纛島漢江公園和汝矣島漢江公園的游泳池場地將開設雪橇場。時間是12月18日至2月14日，09:00~17:00。12:00~12:45是整理雪面的維護時間，會暫停開放。",
+            "票價6,000韓元，兒童、青少年和成人都一樣。未滿36個月的孩子可以免費入場，但不能乘坐雪橇。",
+            "雪橇場的開放日可能隨天氣變動。出發前請先確認一下，江邊開闊、風大，請務必帶上帽子和手套。"
+          ],
+          "photo": "sled",
+          "caption": "玩雪橇的孩子們"
+        },
+        {
+          "h": "從Sebitseom出發的馴鹿遊艇",
+          "p": [
+            "想在漢江上過聖誕節，還有遊艇可選。「漢江聖誕馴鹿遊艇之旅」從盤浦漢江公園Sebitseom的Golden Blue Marina碼頭出發。",
+            "12月19日至27日14:00~22:00營運，費用為20,000~31,000韓元。平日和週末價格不同。",
+            "可以透過NAVER預約或現場登記。天黑後搭乘也是一種選擇。"
+          ],
+          "photo": "yacht",
+          "caption": "黃昏時的Sebitseom"
+        }
+      ],
+      "box": [
+        {
+          "k": "時間",
+          "v": [
+            "漢江慶典-冬季 12月19日~27日",
+            "聖誕市集 12月24日~27日",
+            "雪橇場 12月18日~2月14日"
+          ]
+        },
+        {
+          "k": "時段",
+          "v": [
+            "春ON漢江（汝矣島） 13:00~20:00",
+            "聖誕市集（纛島） 14:00~21:00",
+            "雪橇場 09:00~17:00（12:00~12:45維護）",
+            "馴鹿遊艇（盤浦） 14:00~22:00"
+          ]
+        },
+        {
+          "k": "費用",
+          "v": [
+            "春ON漢江、聖誕市集免費",
+            "雪橇場 6,000韓元（不分年齡，價格相同）",
+            "馴鹿遊艇 20,000~31,000韓元"
+          ]
+        },
+        {
+          "k": "交通",
+          "v": [
+            "搭漢江巴士在汝矣島、纛島碼頭下船，離活動場地很近"
+          ]
+        },
+        {
+          "k": "在Trabbit裡",
+          "v": [
+            "可在地鐵路線圖中免費查看路線、費用和末班車。"
+          ]
+        }
+      ],
+      "outro": "做好防江風的保暖準備，今年聖誕節就來漢江度過吧。",
+      "sources": [
+        "首爾市「2026漢江慶典-冬季」官方網站及冬季宣傳單（2026年12月20日查閱）"
+      ],
+      "credit": "照片：韓國觀光公社"
+    }
+  }
+}

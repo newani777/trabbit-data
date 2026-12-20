@@ -2,6 +2,51 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-21_hangang_christmas",
+      "no": 10,
+      "kind": "seasonal",
+      "published": "2026-12-21",
+      "week": "2026-12-21",
+      "fresh_until": "2026-12-27",
+      "issue_id": "set69_hangang_christmas",
+      "hero": {
+        "file": "hero.webp",
+        "w": 1080,
+        "h": 720
+      },
+      "title": {
+        "ko": "크리스마스 주간, 한강에서 보내는 법",
+        "en": "How to spend Christmas week on the Han River",
+        "ja": "クリスマスの週、漢江で過ごす方法",
+        "de": "So verbringen Sie die Weihnachtswoche am Han",
+        "es": "Cómo pasar la Navidad en el río Han",
+        "fr": "Passer la semaine de Noël au bord du fleuve Han",
+        "id": "Cara menikmati pekan Natal di Sungai Han",
+        "pt_br": "Como passar a semana de Natal no Rio Han",
+        "ru": "Как провести рождественскую неделю на реке Хан",
+        "th": "วิธีใช้เวลาสัปดาห์คริสต์มาสริมแม่น้ำฮัน",
+        "vi": "Cách đón tuần lễ Giáng sinh bên sông Hàn",
+        "zh_cn": "圣诞周，这样在汉江度过",
+        "zh_tw": "聖誕週，這樣在漢江度過"
+      },
+      "summary": {
+        "ko": "12월 19일부터 27일까지 열리는 「한강페스티벌-겨울」. 무료 크리스마스 마켓과 따뜻한 쉼터, 2월까지 여는 눈썰매장, 세빛섬에서 떠나는 요트까지 시간과 요금을 정리했어요.",
+        "en": "Hangang Festival Winter runs 19–27 December: a free Christmas market, a warm riverside stop, sledding hills open until February and yacht tours from Sebitseom. Here are the times and prices.",
+        "ja": "12月19日から27日まで開かれる「漢江フェスティバル－冬」。無料のクリスマスマーケットと暖かい休憩所、2月まで営業するそり場、セビッソムから出発するヨットまで、時間と料金をまとめました。",
+        "de": "Das „Hangang Festival Winter“ findet vom 19. bis 27. Dezember statt: mit kostenlosem Weihnachtsmarkt, einem warmen Rastplatz am Fluss, Schlittenhügeln bis Februar und Yachtfahrten ab Sebitseom. Hier finden Sie Zeiten und Preise.",
+        "es": "El «Hangang Festival Winter» se celebra del 19 al 27 de diciembre: un mercadillo navideño gratuito, un refugio cálido junto al río, pistas de trineo abiertas hasta febrero y paseos en yate desde Sebitseom. Aquí tiene los horarios y los precios.",
+        "fr": "Le « Hangang Festival Winter » a lieu du 19 au 27 décembre : marché de Noël gratuit, abri chaleureux au bord du fleuve, pistes de luge ouvertes jusqu'en février et balades en yacht depuis Sebitseom. Voici les horaires et les tarifs.",
+        "id": "Festival Hangang Musim Dingin berlangsung 19–27 Desember: pasar Natal gratis, tempat singgah yang hangat di tepi sungai, arena seluncur salju yang buka hingga Februari, dan tur kapal pesiar dari Sebitseom. Berikut jam dan harganya.",
+        "pt_br": "O «Hangang Festival Winter» acontece de 19 a 27 de dezembro: mercado de Natal gratuito, um abrigo aconchegante à beira do rio, pistas de trenó abertas até fevereiro e passeios de iate em Sebitseom. Veja os horários e os preços.",
+        "ru": "Зимний фестиваль Ханган проходит с 19 по 27 декабря: бесплатная рождественская ярмарка, тёплое место отдыха на берегу, горки для катания на санках до февраля и прогулки на яхте от Севитсома. Здесь собраны часы работы и цены.",
+        "th": "“เทศกาลแม่น้ำฮัน-ฤดูหนาว” จัดระหว่างวันที่ 19 ถึง 27 ธันวาคม มีตลาดคริสต์มาสฟรี จุดพักผ่อนอบอุ่น ลานเลื่อนหิมะที่เปิดถึงเดือนกุมภาพันธ์ และเรือยอชต์ที่ออกจากเซบิตซอม เราสรุปเวลาและราคาไว้ให้แล้ว",
+        "vi": "Lễ hội Hangang mùa đông diễn ra từ ngày 19 đến 27 tháng 12: chợ Giáng sinh miễn phí, điểm dừng chân ấm áp bên sông, khu trượt tuyết mở đến tháng 2 và tour du thuyền từ Sebitseom. Dưới đây là giờ giấc và giá vé.",
+        "zh_cn": "12月19日至27日举行的“汉江庆典-冬季”。免费的圣诞市集、温暖的休息处、开放到2月的雪橇场，以及从Sebitseom出发的游艇，时间和费用一并整理好了。",
+        "zh_tw": "12月19日至27日舉行的「漢江慶典-冬季」。免費的聖誕市集、溫暖的休息處、開放到2月的雪橇場，以及從Sebitseom出發的遊艇，時間和費用一併整理好了。"
+      },
+      "bytes": 335912
+    },
+    {
       "id": "2026-12-14_first_sunrise_2027",
       "no": 9,
       "kind": "seasonal",
@@ -407,5 +452,5 @@
       "bytes": 928745
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-21"
 }
