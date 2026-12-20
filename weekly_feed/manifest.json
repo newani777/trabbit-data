@@ -3,6 +3,64 @@
   "updated": "2026-12-21",
   "issues": [
     {
+      "id": "set71_winter_cold",
+      "no": 50,
+      "series": "TRABBIT WEEKLY",
+      "title": "Dressing for a Korean winter",
+      "summary": "From December to February, the wind matters more than the number on the thermometer.",
+      "published": "2026-12-21",
+      "footer": "Source: Trabbit, Weather & What to Wear · Photos: KTO",
+      "cards": [
+        {
+          "file": "set71_winter_cold/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 241102,
+          "alt": "Dressing for a Korean winter"
+        },
+        {
+          "file": "set71_winter_cold/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 189136,
+          "alt": "Colder than the forecast"
+        },
+        {
+          "file": "set71_winter_cold/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 115138,
+          "alt": "Layers you can peel off"
+        },
+        {
+          "file": "set71_winter_cold/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 202416,
+          "alt": "One hand warmer in each pocket"
+        },
+        {
+          "file": "set71_winter_cold/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 128662,
+          "alt": "Watch for ice the morning after"
+        },
+        {
+          "file": "set71_winter_cold/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 59858,
+          "alt": "Warm layers, good soles"
+        }
+      ],
+      "bytes_total": 936312,
+      "weekly": {
+        "no": 15,
+        "week": "Week of December 21, 2026"
+      }
+    },
+    {
       "id": "set70_busan_winter_lights",
       "no": 49,
       "series": "TRABBIT WEEKLY",
