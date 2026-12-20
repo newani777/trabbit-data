@@ -1,7 +1,65 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "issues": [
+    {
+      "id": "set69_hangang_christmas",
+      "no": 48,
+      "series": "TRABBIT WEEKLY",
+      "title": "Christmas week on the Han River",
+      "summary": "Hangang Festival Winter, 19–27 December: a free Christmas market, sledding and yacht rides along the river.",
+      "published": "2026-12-21",
+      "footer": "Source: Seoul Hangang Festival winter leaflet · Photos: KTO",
+      "cards": [
+        {
+          "file": "set69_hangang_christmas/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 142908,
+          "alt": "Christmas week on the Han River"
+        },
+        {
+          "file": "set69_hangang_christmas/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 111192,
+          "alt": "A warm stop by the river"
+        },
+        {
+          "file": "set69_hangang_christmas/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 106618,
+          "alt": "A Christmas market under the bridge"
+        },
+        {
+          "file": "set69_hangang_christmas/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 100348,
+          "alt": "Sledding for 6,000 won"
+        },
+        {
+          "file": "set69_hangang_christmas/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 100242,
+          "alt": "A Rudolph yacht from Sebitseom"
+        },
+        {
+          "file": "set69_hangang_christmas/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 65020,
+          "alt": "Wrap up warm, it's windy by the river"
+        }
+      ],
+      "bytes_total": 626328,
+      "weekly": {
+        "no": 15,
+        "week": "Week of December 21, 2026"
+      }
+    },
     {
       "id": "set66_late_night_food",
       "no": 47,
@@ -354,65 +412,6 @@
       }
     },
     {
-      "id": "set56_incheon_christmas_market",
-      "no": 40,
-      "series": "TRABBIT WEEKLY",
-      "title": "A vintage Christmas market from 4 December",
-      "summary": "Indoors in Incheon, on three December weekends.",
-      "published": "2026-11-30",
-      "footer": "Sources: Ohslow Market · KTO",
-      "cards": [
-        {
-          "file": "set56_incheon_christmas_market/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 201654,
-          "alt": "A vintage Christmas market from 4 December"
-        },
-        {
-          "file": "set56_incheon_christmas_market/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 113076,
-          "alt": "Three weekends, Fri–Sun"
-        },
-        {
-          "file": "set56_incheon_christmas_market/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 204824,
-          "alt": "10,000 won, free for kids"
-        },
-        {
-          "file": "set56_incheon_christmas_market/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 188808,
-          "alt": "Near Incheon Station"
-        },
-        {
-          "file": "set56_incheon_christmas_market/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 119720,
-          "alt": "Vintage and live music"
-        },
-        {
-          "file": "set56_incheon_christmas_market/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 61458,
-          "alt": "Go on a weekend afternoon"
-        }
-      ],
-      "bytes_total": 889540,
-      "weekly": {
-        "no": 12,
-        "week": "Week of November 30, 2026"
-      },
-      "ends": "2026-12-20"
-    },
-    {
       "id": "set55_year_end_holidays",
       "no": 39,
       "series": "TRABBIT WEEKLY",
@@ -468,123 +467,6 @@
       "weekly": {
         "no": 12,
         "week": "Week of November 30, 2026"
-      },
-      "ends": "2026-12-31"
-    },
-    {
-      "id": "set54_transit_card_stuck",
-      "no": 38,
-      "series": "TRABBIT WEEKLY",
-      "title": "When your transit card stops working",
-      "summary": "Four common snags in Seoul, and the quickest way out of each.",
-      "published": "2026-11-23",
-      "footer": "Sources: Seoul Metropolitan Government · Visit Korea · Photos: KTO",
-      "cards": [
-        {
-          "file": "set54_transit_card_stuck/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 79724,
-          "alt": "When your transit card stops working"
-        },
-        {
-          "file": "set54_transit_card_stuck/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 179688,
-          "alt": "Forgot to tap when you got off?"
-        },
-        {
-          "file": "set54_transit_card_stuck/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 97350,
-          "alt": "Top up with cash, up to 500,000 won"
-        },
-        {
-          "file": "set54_transit_card_stuck/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 78352,
-          "alt": "Foreign cards at the new machines"
-        },
-        {
-          "file": "set54_transit_card_stuck/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 106242,
-          "alt": "Ask at the station office"
-        },
-        {
-          "file": "set54_transit_card_stuck/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 64470,
-          "alt": "Keep some won for the machines"
-        }
-      ],
-      "bytes_total": 605826,
-      "weekly": {
-        "no": 11,
-        "week": "Week of November 23, 2026"
-      }
-    },
-    {
-      "id": "set52_december_weather",
-      "no": 36,
-      "series": "TRABBIT WEEKLY",
-      "title": "December in Seoul hovers around freezing",
-      "summary": "Afternoons near 4°C, nights below zero, and how to dress for it.",
-      "published": "2026-11-23",
-      "footer": "Sources: KMA · KASI · Photos: KTO",
-      "cards": [
-        {
-          "file": "set52_december_weather/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 231182,
-          "alt": "December in Seoul hovers around freezing"
-        },
-        {
-          "file": "set52_december_weather/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 131480,
-          "alt": "4°C days, −3°C nights"
-        },
-        {
-          "file": "set52_december_weather/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 118252,
-          "alt": "Dark by about 5:15pm"
-        },
-        {
-          "file": "set52_december_weather/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 196360,
-          "alt": "Watch for cold snaps"
-        },
-        {
-          "file": "set52_december_weather/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 109140,
-          "alt": "Layers, because indoors run warm"
-        },
-        {
-          "file": "set52_december_weather/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 62276,
-          "alt": "Pack for the walk, not the room"
-        }
-      ],
-      "bytes_total": 848690,
-      "weekly": {
-        "no": 11,
-        "week": "Week of November 23, 2026"
       },
       "ends": "2026-12-31"
     }
