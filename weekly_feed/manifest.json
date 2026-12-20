@@ -109,7 +109,8 @@
       "weekly": {
         "no": 15,
         "week": "Week of December 21, 2026"
-      }
+      },
+      "ends": "2027-01-10"
     },
     {
       "id": "set69_hangang_christmas",
@@ -167,7 +168,8 @@
       "weekly": {
         "no": 15,
         "week": "Week of December 21, 2026"
-      }
+      },
+      "ends": "2026-12-27"
     },
     {
       "id": "set66_late_night_food",
