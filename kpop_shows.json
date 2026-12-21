@@ -4,26 +4,9 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261221",
+  "fetched": "20261222",
   "source": "KOPIS",
   "shows": [
-    {
-      "id": "PF303596",
-      "name": "블루노트 도쿄 올스타 재즈 오케스트라 with LISA ONO 내한공연",
-      "venue": "롯데콘서트홀",
-      "venue_en": "Lotte Concert Hall",
-      "from": "2026.12.02",
-      "to": "2026.12.03",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303596_261016_135100.jpg",
-      "state": "공연완료",
-      "seats": 2036,
-      "book": [
-        {
-          "n": "롯데콘서트홀",
-          "u": "https://www.lotteconcerthall.com/product/performance/261233"
-        }
-      ]
-    },
     {
       "id": "PF305465",
       "name": "김기태 연말 콘서트: Mapo Winter Edition",
@@ -439,23 +422,6 @@
         {
           "n": "예스24",
           "u": "https://ticket.yes24.com/Perf/60934"
-        }
-      ]
-    },
-    {
-      "id": "PF303546",
-      "name": "메이트 단독 콘서트: be with mate",
-      "venue": "블루스퀘어",
-      "venue_en": "Blue Square",
-      "from": "2026.12.19",
-      "to": "2026.12.20",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303546_261016_112025.gif",
-      "state": "공연완료",
-      "seats": 1766,
-      "book": [
-        {
-          "n": "놀유니버스",
-          "u": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014661"
         }
       ]
     },
