@@ -1,109 +1,109 @@
 {
-  "date": "20261221",
+  "date": "20261222",
   "source": "koreaexim",
   "note": "deal_bas_r (매매기준율). 100단위 통화는 1단위로 환산됨.",
   "rates": [
     {
       "code": "USD",
       "name": "US Dollar",
-      "krw": 1340.9
+      "krw": 1337.2
     },
     {
       "code": "JPY",
       "name": "Japanese Yen",
-      "krw": 8.2887
+      "krw": 8.2701
     },
     {
       "code": "CNH",
       "name": "Chinese Yuan",
-      "krw": 200.28
+      "krw": 198.81
     },
     {
       "code": "TWD",
       "name": "Taiwan Dollar",
-      "krw": 40.49
+      "krw": 40.48
     },
     {
       "code": "HKD",
       "name": "Hong Kong Dollar",
-      "krw": 171.15
+      "krw": 170.72
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "krw": 1431.01
+      "krw": 1431.21
     },
     {
       "code": "GBP",
       "name": "British Pound",
-      "krw": 1712.66
+      "krw": 1708.34
     },
     {
       "code": "SGD",
       "name": "Singapore Dollar",
-      "krw": 1029.36
+      "krw": 1028.06
     },
     {
       "code": "THB",
       "name": "Thai Baht",
-      "krw": 39.16
+      "krw": 39.14
     },
     {
       "code": "PHP",
       "name": "Philippine Peso",
-      "krw": 20.9
+      "krw": 20.82
     },
     {
       "code": "VND",
       "name": "Vietnamese Dong",
-      "krw": 0.0515
+      "krw": 0.0512
     },
     {
       "code": "MYR",
       "name": "Malaysian Ringgit",
-      "krw": 320.33
+      "krw": 319.37
     },
     {
       "code": "IDR",
       "name": "Indonesian Rupiah",
-      "krw": 0.0729
+      "krw": 0.0727
     },
     {
       "code": "AUD",
       "name": "Australian Dollar",
-      "krw": 866.42
+      "krw": 868.11
     },
     {
       "code": "NZD",
       "name": "New Zealand Dollar",
-      "krw": 717.78
+      "krw": 718.01
     },
     {
       "code": "CAD",
       "name": "Canadian Dollar",
-      "krw": 929.86
+      "krw": 930.55
     },
     {
       "code": "CHF",
       "name": "Swiss Franc",
-      "krw": 1542.95
+      "krw": 1544.38
     },
     {
       "code": "INR",
       "name": "Indian Rupee",
-      "krw": 14.53
+      "krw": 14.48
     },
     {
       "code": "SAR",
       "name": "Saudi Riyal",
-      "krw": 357.42
+      "krw": 356.44
     },
     {
       "code": "AED",
       "name": "UAE Dirham",
-      "krw": 365.1
+      "krw": 364.09
     }
   ],
   "extra_source": "bok-ecos 731Y001 (재정환율)",
-  "extra_date": "20261221"
+  "extra_date": "20261222"
 }
