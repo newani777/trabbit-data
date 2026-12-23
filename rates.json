@@ -21,7 +21,7 @@
     {
       "code": "TWD",
       "name": "Taiwan Dollar",
-      "krw": 40.48
+      "krw": 40.41
     },
     {
       "code": "HKD",
@@ -51,7 +51,7 @@
     {
       "code": "PHP",
       "name": "Philippine Peso",
-      "krw": 20.82
+      "krw": 20.86
     },
     {
       "code": "VND",
@@ -91,7 +91,7 @@
     {
       "code": "INR",
       "name": "Indian Rupee",
-      "krw": 14.48
+      "krw": 14.42
     },
     {
       "code": "SAR",
@@ -105,5 +105,5 @@
     }
   ],
   "extra_source": "bok-ecos 731Y001 (재정환율)",
-  "extra_date": "20261222"
+  "extra_date": "20261223"
 }
