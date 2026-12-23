@@ -1,22 +1,22 @@
 {
-  "date": "20261222",
+  "date": "20261223",
   "source": "koreaexim",
   "note": "deal_bas_r (매매기준율). 100단위 통화는 1단위로 환산됨.",
   "rates": [
     {
       "code": "USD",
       "name": "US Dollar",
-      "krw": 1337.2
+      "krw": 1337.6
     },
     {
       "code": "JPY",
       "name": "Japanese Yen",
-      "krw": 8.2701
+      "krw": 8.2762
     },
     {
       "code": "CNH",
       "name": "Chinese Yuan",
-      "krw": 198.81
+      "krw": 199.41
     },
     {
       "code": "TWD",
@@ -26,27 +26,27 @@
     {
       "code": "HKD",
       "name": "Hong Kong Dollar",
-      "krw": 170.72
+      "krw": 170.75
     },
     {
       "code": "EUR",
       "name": "Euro",
-      "krw": 1431.21
+      "krw": 1431.37
     },
     {
       "code": "GBP",
       "name": "British Pound",
-      "krw": 1708.34
+      "krw": 1711.46
     },
     {
       "code": "SGD",
       "name": "Singapore Dollar",
-      "krw": 1028.06
+      "krw": 1028.09
     },
     {
       "code": "THB",
       "name": "Thai Baht",
-      "krw": 39.14
+      "krw": 39.27
     },
     {
       "code": "PHP",
@@ -61,32 +61,32 @@
     {
       "code": "MYR",
       "name": "Malaysian Ringgit",
-      "krw": 319.37
+      "krw": 320.34
     },
     {
       "code": "IDR",
       "name": "Indonesian Rupiah",
-      "krw": 0.0727
+      "krw": 0.0726
     },
     {
       "code": "AUD",
       "name": "Australian Dollar",
-      "krw": 868.11
+      "krw": 869.98
     },
     {
       "code": "NZD",
       "name": "New Zealand Dollar",
-      "krw": 718.01
+      "krw": 720.77
     },
     {
       "code": "CAD",
       "name": "Canadian Dollar",
-      "krw": 930.55
+      "krw": 932.35
     },
     {
       "code": "CHF",
       "name": "Swiss Franc",
-      "krw": 1544.38
+      "krw": 1546.27
     },
     {
       "code": "INR",
@@ -96,12 +96,12 @@
     {
       "code": "SAR",
       "name": "Saudi Riyal",
-      "krw": 356.44
+      "krw": 356.61
     },
     {
       "code": "AED",
       "name": "UAE Dirham",
-      "krw": 364.09
+      "krw": 364.2
     }
   ],
   "extra_source": "bok-ecos 731Y001 (재정환율)",
