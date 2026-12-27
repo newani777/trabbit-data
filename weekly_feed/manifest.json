@@ -1,7 +1,184 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "issues": [
+    {
+      "id": "set74_seoul_winter_closures",
+      "no": 53,
+      "series": "TRABBIT WEEKLY",
+      "title": "What's closed in Seoul this winter",
+      "summary": "One tower, one early palace, and what to do instead.",
+      "published": "2026-12-28",
+      "footer": "Sources: YTN · Korea Heritage Service · Photos: KTO",
+      "cards": [
+        {
+          "file": "set74_seoul_winter_closures/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 191916,
+          "alt": "What's closed in Seoul this winter"
+        },
+        {
+          "file": "set74_seoul_winter_closures/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 207402,
+          "alt": "Closed January–March"
+        },
+        {
+          "file": "set74_seoul_winter_closures/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 230692,
+          "alt": "Gates shut at 5pm"
+        },
+        {
+          "file": "set74_seoul_winter_closures/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 177892,
+          "alt": "Open until 9pm"
+        },
+        {
+          "file": "set74_seoul_winter_closures/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 144852,
+          "alt": "Weather can stop them"
+        },
+        {
+          "file": "set74_seoul_winter_closures/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 62214,
+          "alt": "Plan the view, then the palace"
+        }
+      ],
+      "bytes_total": 1014968,
+      "weekly": {
+        "no": 16,
+        "week": "Week of December 28, 2026"
+      },
+      "ends": "2027-02-09"
+    },
+    {
+      "id": "set73_new_years_eve_bosingak",
+      "no": 52,
+      "series": "TRABBIT WEEKLY",
+      "title": "Midnight bell, 2am trains",
+      "summary": "How to see the Bosingak bell on 31 December and still get home.",
+      "published": "2026-12-28",
+      "footer": "Source: Seoul City, 27 Dec 2026 · Photos: KTO",
+      "cards": [
+        {
+          "file": "set73_new_years_eve_bosingak/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 163546,
+          "alt": "Midnight bell, 2am trains"
+        },
+        {
+          "file": "set73_new_years_eve_bosingak/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 179934,
+          "alt": "33 strikes at midnight"
+        },
+        {
+          "file": "set73_new_years_eve_bosingak/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 91644,
+          "alt": "Trains skip Jonggak"
+        },
+        {
+          "file": "set73_new_years_eve_bosingak/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 83048,
+          "alt": "Trains until about 2am"
+        },
+        {
+          "file": "set73_new_years_eve_bosingak/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 107228,
+          "alt": "No cars from 6pm"
+        },
+        {
+          "file": "set73_new_years_eve_bosingak/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 60926,
+          "alt": "Dress warm, leave early"
+        }
+      ],
+      "bytes_total": 686326,
+      "weekly": {
+        "no": 16,
+        "week": "Week of December 28, 2026"
+      },
+      "ends": "2026-12-31"
+    },
+    {
+      "id": "set72_january_ice_festivals",
+      "no": 51,
+      "series": "TRABBIT WEEKLY",
+      "title": "Korea's January ice festivals",
+      "summary": "Two trout-fishing festivals and a snow festival, all in Gangwon.",
+      "published": "2026-12-28",
+      "footer": "Sources: festival sites · KTO · Photos: KTO",
+      "cards": [
+        {
+          "file": "set72_january_ice_festivals/card1.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 140624,
+          "alt": "Korea's January ice festivals"
+        },
+        {
+          "file": "set72_january_ice_festivals/card2.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 111398,
+          "alt": "KTX gets you there"
+        },
+        {
+          "file": "set72_january_ice_festivals/card3.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 131532,
+          "alt": "₩20,000 for visitors"
+        },
+        {
+          "file": "set72_january_ice_festivals/card4.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 75526,
+          "alt": "Snow art from 29 Jan"
+        },
+        {
+          "file": "set72_january_ice_festivals/card5.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 137838,
+          "alt": "Rod and chair are extra"
+        },
+        {
+          "file": "set72_january_ice_festivals/card6.webp",
+          "w": 1080,
+          "h": 1350,
+          "bytes": 63412,
+          "alt": "Check the ice before you leave"
+        }
+      ],
+      "bytes_total": 660330,
+      "weekly": {
+        "no": 16,
+        "week": "Week of December 28, 2026"
+      },
+      "ends": "2027-01-31"
+    },
     {
       "id": "set71_winter_cold",
       "no": 50,
@@ -111,65 +288,6 @@
         "week": "Week of December 21, 2026"
       },
       "ends": "2027-01-10"
-    },
-    {
-      "id": "set69_hangang_christmas",
-      "no": 48,
-      "series": "TRABBIT WEEKLY",
-      "title": "Christmas week on the Han River",
-      "summary": "Hangang Festival Winter, 19–27 December: a free Christmas market, sledding and yacht rides along the river.",
-      "published": "2026-12-21",
-      "footer": "Source: Seoul Hangang Festival winter leaflet · Photos: KTO",
-      "cards": [
-        {
-          "file": "set69_hangang_christmas/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 142908,
-          "alt": "Christmas week on the Han River"
-        },
-        {
-          "file": "set69_hangang_christmas/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 111192,
-          "alt": "A warm stop by the river"
-        },
-        {
-          "file": "set69_hangang_christmas/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 106618,
-          "alt": "A Christmas market under the bridge"
-        },
-        {
-          "file": "set69_hangang_christmas/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 100348,
-          "alt": "Sledding for 6,000 won"
-        },
-        {
-          "file": "set69_hangang_christmas/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 100242,
-          "alt": "A Rudolph yacht from Sebitseom"
-        },
-        {
-          "file": "set69_hangang_christmas/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 65020,
-          "alt": "Wrap up warm, it's windy by the river"
-        }
-      ],
-      "bytes_total": 626328,
-      "weekly": {
-        "no": 15,
-        "week": "Week of December 21, 2026"
-      },
-      "ends": "2026-12-27"
     },
     {
       "id": "set66_late_night_food",
@@ -463,123 +581,6 @@
         "week": "Week of December 7, 2026"
       },
       "ends": "2027-01-31"
-    },
-    {
-      "id": "set57_driving_licence",
-      "no": 41,
-      "series": "TRABBIT WEEKLY",
-      "title": "Driving in Korea: bring both licences",
-      "summary": "A permit on its own can get you turned away.",
-      "published": "2026-11-30",
-      "footer": "Sources: Road Traffic Act · KoROAD · Lotte · SK Rent-a-Car · Visit Jeju",
-      "cards": [
-        {
-          "file": "set57_driving_licence/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 68150,
-          "alt": "Driving in Korea: bring both licences"
-        },
-        {
-          "file": "set57_driving_licence/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 151100,
-          "alt": "Which permit counts"
-        },
-        {
-          "file": "set57_driving_licence/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 97620,
-          "alt": "Permit plus home licence"
-        },
-        {
-          "file": "set57_driving_licence/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 170018,
-          "alt": "Age 21, a year driving"
-        },
-        {
-          "file": "set57_driving_licence/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 103178,
-          "alt": "Jeju by car, Seoul by subway"
-        },
-        {
-          "file": "set57_driving_licence/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 62896,
-          "alt": "Sort the licence before you fly"
-        }
-      ],
-      "bytes_total": 652962,
-      "weekly": {
-        "no": 12,
-        "week": "Week of November 30, 2026"
-      }
-    },
-    {
-      "id": "set55_year_end_holidays",
-      "no": 39,
-      "series": "TRABBIT WEEKLY",
-      "title": "Year-end in Korea: two long weekends",
-      "summary": "What closes, what gets busy, and when Seollal falls.",
-      "published": "2026-11-30",
-      "footer": "Sources: KASA · KASI · Royal Palaces · Seoul Metropolitan Govt.",
-      "cards": [
-        {
-          "file": "set55_year_end_holidays/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 132506,
-          "alt": "Year-end in Korea: two long weekends"
-        },
-        {
-          "file": "set55_year_end_holidays/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 262220,
-          "alt": "Two long weekends"
-        },
-        {
-          "file": "set55_year_end_holidays/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 127042,
-          "alt": "Banks close, palaces open"
-        },
-        {
-          "file": "set55_year_end_holidays/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 177622,
-          "alt": "The Bosingak bell"
-        },
-        {
-          "file": "set55_year_end_holidays/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 119794,
-          "alt": "Seollal: 6–9 Feb 2027"
-        },
-        {
-          "file": "set55_year_end_holidays/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 59542,
-          "alt": "Plan around the holidays"
-        }
-      ],
-      "bytes_total": 878726,
-      "weekly": {
-        "no": 12,
-        "week": "Week of November 30, 2026"
-      },
-      "ends": "2026-12-31"
     }
   ]
 }
