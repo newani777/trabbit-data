@@ -2,6 +2,51 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-28_january_ice_festivals",
+      "no": 11,
+      "kind": "seasonal",
+      "published": "2026-12-28",
+      "week": "2026-12-28",
+      "fresh_until": "2027-01-31",
+      "issue_id": "set72_january_ice_festivals",
+      "hero": {
+        "file": "hero.webp",
+        "w": 1080,
+        "h": 720
+      },
+      "title": {
+        "ko": "1월에 가는 얼음·눈 축제 3곳 — 화천은 외국 여권이 있으면 2만 원",
+        "en": "3 ice and snow festivals to visit in January — ₩20,000 at Hwacheon with a foreign passport",
+        "ja": "1月に行きたい氷と雪の祭り3選、華川は外国のパスポートがあれば2万ウォン",
+        "de": "3 Eis- und Schneefestivals im Januar – in Hwacheon mit ausländischem Pass 20.000 Won",
+        "es": "3 festivales de hielo y nieve en enero: en Hwacheon, 20.000 won con pasaporte extranjero",
+        "fr": "3 festivals de glace et de neige en janvier : à Hwacheon, 20 000 won avec un passeport étranger",
+        "id": "3 festival es dan salju untuk dikunjungi pada Januari — di Hwacheon 20.000 won dengan paspor asing",
+        "pt_br": "3 festivais de gelo e neve para ir em janeiro — em Hwacheon, 20.000 won com passaporte estrangeiro",
+        "ru": "3 фестиваля льда и снега в январе — в Хвачхоне с иностранным паспортом 20 000 вон",
+        "th": "3 เทศกาลน้ำแข็งและหิมะที่น่าไปในเดือนมกราคม — ที่ฮวาชอน มีพาสปอร์ตต่างชาติจ่ายเพียง 20,000 วอน",
+        "vi": "3 lễ hội băng tuyết nên đến trong tháng 1 — tại Hwacheon, có hộ chiếu nước ngoài chỉ 20.000 won",
+        "zh_cn": "1月值得去的3个冰雪庆典，持外国护照在华川只要2万韩元",
+        "zh_tw": "1月值得去的3個冰雪節慶，帶外國護照到華川只要2萬韓元"
+      },
+      "summary": {
+        "ko": "얼음에 구멍을 내고 물고기를 낚는 축제 두 곳과 커다란 눈 조각을 보는 축제 한 곳이에요. 날짜와 요금, 서울에서 가는 길을 정리했어요.",
+        "en": "Two festivals where you fish through a hole in the ice, and one with giant snow sculptures. Here are the dates, prices and how to get there from Seoul.",
+        "ja": "氷に穴を開けて魚を釣る祭りが2つと、大きな雪像を楽しむ祭りが1つです。日程と料金、ソウルからの行き方をまとめました。",
+        "de": "Zwei Festivals, bei denen man durch ein Loch im Eis angelt, und eines mit riesigen Schneeskulpturen. Hier finden Sie Termine, Preise und die Anreise ab Seoul.",
+        "es": "Dos festivales en los que se pesca a través de un agujero en el hielo y uno con enormes esculturas de nieve. Aquí tiene las fechas, los precios y cómo llegar desde Seúl.",
+        "fr": "Deux festivals où l'on pêche à travers un trou dans la glace et un festival aux immenses sculptures de neige. Voici les dates, les tarifs et les accès depuis Séoul.",
+        "id": "Ada dua festival tempat Anda melubangi es untuk memancing ikan, dan satu festival untuk melihat patung salju raksasa. Kami merangkum tanggal, harga, dan cara ke sana dari Seoul.",
+        "pt_br": "São dois festivais em que você abre um buraco no gelo para pescar e um para ver enormes esculturas de neve. Reunimos as datas, os preços e como chegar saindo de Seul.",
+        "ru": "Два фестиваля, где ловят рыбу через лунку во льду, и один, где смотрят на огромные снежные скульптуры. Мы собрали даты, цены и способы добраться из Сеула.",
+        "th": "สองเทศกาลที่ให้เจาะรูบนน้ำแข็งตกปลา และอีกหนึ่งเทศกาลสำหรับชมประติมากรรมหิมะขนาดใหญ่ เราสรุปวันจัดงาน ค่าเข้าร่วม และการเดินทางจากโซลไว้ให้แล้ว",
+        "vi": "Hai lễ hội đục lỗ trên băng để câu cá và một lễ hội ngắm những tác phẩm điêu khắc tuyết khổng lồ. Dưới đây là ngày tổ chức, giá vé và cách đi từ Seoul.",
+        "zh_cn": "两个是在冰面上凿洞钓鱼的庆典，一个是观赏大型雪雕的庆典。这里整理了日期、费用和从首尔出发的交通方式。",
+        "zh_tw": "兩個是在冰上鑿洞釣魚的節慶，一個是欣賞巨型雪雕的節慶。日期、費用和從首爾出發的交通方式，一次幫您整理好。"
+      },
+      "bytes": 347795
+    },
+    {
       "id": "2026-12-21_hangang_christmas",
       "no": 10,
       "kind": "seasonal",
@@ -452,5 +497,5 @@
       "bytes": 928745
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }

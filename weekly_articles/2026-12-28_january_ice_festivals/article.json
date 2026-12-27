@@ -1,0 +1,1322 @@
+{
+  "id": "2026-12-28_january_ice_festivals",
+  "no": 11,
+  "kind": "seasonal",
+  "published": "2026-12-28",
+  "week": "2026-12-28",
+  "fresh_until": "2027-01-31",
+  "issue_id": "set72_january_ice_festivals",
+  "photos": {
+    "hero": {
+      "file": "hero.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "trout": {
+      "file": "trout.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "hwacheon": {
+      "file": "hwacheon.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "snow": {
+      "file": "snow.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    },
+    "tips": {
+      "file": "tips.webp",
+      "w": 1080,
+      "h": 720,
+      "credit": "kto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://festival700.or.kr/user/pg_ice_fishing",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.narafestival.com/01_icenara/?wr_id=14&lang=ko",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://www.snowfestival.net/intro",
+      "date": "2026-12-27"
+    },
+    {
+      "url": "https://korean.visitkorea.or.kr",
+      "date": "2026-12-27"
+    }
+  ],
+  "langs": {
+    "ko": {
+      "title": "1월에 가는 얼음·눈 축제 3곳 — 화천은 외국 여권이 있으면 2만 원",
+      "summary": "얼음에 구멍을 내고 물고기를 낚는 축제 두 곳과 커다란 눈 조각을 보는 축제 한 곳이에요. 날짜와 요금, 서울에서 가는 길을 정리했어요.",
+      "hero_caption": "화천 읍내의 물고기 등불",
+      "lead": [
+        "한국의 1월은 강이 어는 계절이에요. 강원도에서는 꽁꽁 언 강 위에 사람들이 모여 앉아 얼음낚시를 해요.",
+        "2027년에는 1월 8일 평창송어축제를 시작으로 화천산천어축제, 대관령눈꽃축제가 차례로 열려요. 세 곳 모두 서울에서 대중교통으로 갈 수 있어요."
+      ],
+      "sections": [
+        {
+          "h": "KTX로 가기 좋은 곳 — 평창송어축제",
+          "p": [
+            "평창송어축제는 1월 8일부터 2월 9일까지 평창군 진부면 오대천에서 열려요. 낚시터는 아침 9시부터 오후 5시까지 열고, 마지막 날인 2월 9일은 오후 2시에 끝나요.",
+            "얼음낚시는 어른 25,000원, 초등학생 20,000원이에요. 표를 사면 얼음 구멍 하나를 쓸 수 있고, 잡은 송어는 한 사람이 하루 2마리까지 가져갈 수 있어요. 잡은 자리에서 가까운 먹거리촌에 맡기면 회나 구이로 손질해 줘요. 손질 비용은 따로 내요.",
+            "서울역에서 KTX를 타면 진부역까지 1시간 40분쯤 걸려요. 청량리역에서는 1시간 20분쯤이에요."
+          ],
+          "photo": "trout",
+          "caption": "얼음낚시 구멍과 찌"
+        },
+        {
+          "h": "여권을 꼭 챙기세요 — 화천산천어축제",
+          "p": [
+            "화천산천어축제는 1월 9일부터 31일까지 화천천에서 열려요. 산천어는 맑고 찬 물에 사는 물고기예요.",
+            "얼음낚시는 25,000원인데, 외국 여권을 보여 주면 20,000원이에요. 표를 사면 화천에서 쓸 수 있는 상품권과 농특산물 교환권을 15,000원어치 돌려줘요. 화천 읍내 식당에서 점심값으로 쓰기 좋아요. 산천어는 한 사람이 4마리까지 가져갈 수 있어요.",
+            "동서울터미널에서 화천으로 가는 버스는 아침 6시 45분부터 오후 6시 10분까지 있어요. 요금은 14,400원이고 3시간 가까이 걸려요."
+          ],
+          "photo": "hwacheon",
+          "caption": "화천산천어축제의 얼음낚시터"
+        },
+        {
+          "h": "낚시 대신 눈 구경 — 대관령눈꽃축제",
+          "p": [
+            "대관령눈꽃축제는 1월 29일부터 2월 9일까지 평창군 대관령면에서 열려요. 커다란 눈 조각과 얼음 조각 사이를 걷고, 눈썰매도 탈 수 있어요.",
+            "횡계시외버스터미널에서 걸어서 10분이면 축제장이에요. 2월 6일부터 9일까지는 설 연휴와 겹치니, 이때 간다면 기차표와 숙소를 일찍 잡아 두세요."
+          ],
+          "photo": "snow",
+          "caption": "대관령눈꽃축제의 눈 조각"
+        },
+        {
+          "h": "낚싯대와 의자는 따로 준비하세요",
+          "p": [
+            "두 낚시 축제 모두 표에 낚싯대와 의자가 들어 있지 않아요. 직접 가져가거나 축제장 가게에서 사면 돼요. 지렁이 같은 생미끼는 두 곳 모두 쓸 수 없어요.",
+            "얼음 위에서는 손이 가장 먼저 시려요. 장갑을 꼭 챙기세요.",
+            "날이 따뜻하면 얼음이 얇아져 축제가 미뤄지거나 쉬기도 해요. 떠나는 날 아침에 축제 누리집을 한 번 더 확인하세요."
+          ],
+          "photo": "tips",
+          "caption": "얼음판 위의 눈사람 인형"
+        }
+      ],
+      "box": [
+        {
+          "k": "가는 법",
+          "v": [
+            "평창송어축제: 서울역에서 KTX로 진부역까지 약 1시간 40분",
+            "화천산천어축제: 동서울터미널에서 화천행 버스로 약 2시간 55분",
+            "대관령눈꽃축제: 횡계시외버스터미널에서 걸어서 10분"
+          ]
+        },
+        {
+          "k": "언제",
+          "v": [
+            "평창송어축제 2027년 1월 8일~2월 9일",
+            "화천산천어축제 2027년 1월 9일~31일",
+            "대관령눈꽃축제 2027년 1월 29일~2월 9일"
+          ]
+        },
+        {
+          "k": "요금",
+          "v": [
+            "평창 얼음낚시 25,000원, 초등학생 20,000원",
+            "화천 얼음낚시 25,000원, 외국 여권 소지자 20,000원(상품권 등 15,000원 상당 제공)",
+            "대관령눈꽃축제는 유료, 요금은 누리집에서 확인"
+          ]
+        },
+        {
+          "k": "시간",
+          "v": [
+            "평창 낚시터 09:00~17:00(2월 9일은 14:00까지)",
+            "화천 예약 낚시터 평일 09:00~18:00, 주말 08:30~18:00(접수는 17:00까지)"
+          ]
+        },
+        {
+          "k": "트래빗에서",
+          "v": [
+            "「겨울 한국 여행」 안내에 스케이트장, 눈썰매장, 스키장 정보도 있어요. 무료예요."
+          ]
+        }
+      ],
+      "outro": "얼음은 날씨가 정해요. 1월에 한국에 온다면 하루쯤은 비워 두고, 얼음이 단단한 날에 다녀오세요.",
+      "sources": [
+        "평창송어축제 누리집",
+        "화천산천어축제 누리집",
+        "대관령눈꽃축제 누리집",
+        "한국관광공사"
+      ],
+      "credit": "사진: 한국관광공사"
+    },
+    "en": {
+      "title": "3 ice and snow festivals to visit in January — ₩20,000 at Hwacheon with a foreign passport",
+      "summary": "Two festivals where you fish through a hole in the ice, and one with giant snow sculptures. Here are the dates, prices and how to get there from Seoul.",
+      "hero_caption": "Fish lanterns in the town of Hwacheon",
+      "lead": [
+        "January is when Korea's rivers freeze. In Gangwon, people settle down on the frozen river and fish through the ice.",
+        "In 2027 the Pyeongchang Trout Festival opens first, on 8 January, followed by the Hwacheon Sancheoneo Festival and the Daegwallyeong Snow Festival. You can reach all three from Seoul by public transport."
+      ],
+      "sections": [
+        {
+          "h": "Easy by KTX — Pyeongchang Trout Festival",
+          "p": [
+            "The Pyeongchang Trout Festival runs from 8 January to 9 February on the Odaecheon stream in Jinbu-myeon, Pyeongchang. The fishing area is open from 9 am to 5 pm, and closes at 2 pm on the last day, 9 February.",
+            "Ice fishing costs ₩25,000 for adults and ₩20,000 for elementary school children. A ticket gives you one hole in the ice, and each person can take home up to 2 trout a day. The food area nearby will prepare your catch raw or grilled for an extra fee.",
+            "The KTX from Seoul Station to Jinbu Station takes about 1 hour 40 minutes. From Cheongnyangni Station it's about 1 hour 20 minutes."
+          ],
+          "photo": "trout",
+          "caption": "An ice-fishing hole and float"
+        },
+        {
+          "h": "Bring your passport — Hwacheon Sancheoneo Festival",
+          "p": [
+            "The Hwacheon Sancheoneo Festival runs from 9 to 31 January on the Hwacheoncheon stream. Sancheoneo is a trout that lives in clear, cold water.",
+            "Ice fishing costs ₩25,000, or ₩20,000 if you show a foreign passport. With your ticket you get ₩15,000 worth of local gift certificates and farm-produce vouchers to use in Hwacheon, handy for lunch in town. Each person can take home up to 4 fish.",
+            "Buses to Hwacheon leave Dong Seoul Bus Terminal between 6:45 am and 6:10 pm. The fare is ₩14,400 and the ride takes close to 3 hours."
+          ],
+          "photo": "hwacheon",
+          "caption": "The ice-fishing area at the Hwacheon Sancheoneo Festival"
+        },
+        {
+          "h": "Snow instead of fishing — Daegwallyeong Snow Festival",
+          "p": [
+            "The Daegwallyeong Snow Festival runs from 29 January to 9 February in Daegwallyeong-myeon, Pyeongchang. You can walk among large snow and ice sculptures and go sledding.",
+            "It's a 10-minute walk from Hoenggye Intercity Bus Terminal. 6 to 9 February is the Seollal (Lunar New Year) holiday, so if you go then, book trains and a place to stay early."
+          ],
+          "photo": "snow",
+          "caption": "A snow sculpture at the Daegwallyeong Snow Festival"
+        },
+        {
+          "h": "Rods and chairs are not included",
+          "p": [
+            "At both fishing festivals, the ticket does not include a rod or a chair. Bring your own or buy them at the shops on site. Live bait such as worms is not allowed at either festival.",
+            "On the ice, your hands get cold first. Don't forget gloves.",
+            "In warm spells the ice gets thin, and festivals can be delayed or paused. Check the festival website again on the morning you leave."
+          ],
+          "photo": "tips",
+          "caption": "Snowman figures on the ice"
+        }
+      ],
+      "box": [
+        {
+          "k": "Getting there",
+          "v": [
+            "Pyeongchang Trout Festival: about 1 hour 40 minutes by KTX from Seoul Station to Jinbu Station",
+            "Hwacheon Sancheoneo Festival: about 2 hours 55 minutes by bus from Dong Seoul Bus Terminal to Hwacheon",
+            "Daegwallyeong Snow Festival: 10 minutes on foot from Hoenggye Intercity Bus Terminal"
+          ]
+        },
+        {
+          "k": "When",
+          "v": [
+            "Pyeongchang Trout Festival: 8 January – 9 February 2027",
+            "Hwacheon Sancheoneo Festival: 9 – 31 January 2027",
+            "Daegwallyeong Snow Festival: 29 January – 9 February 2027"
+          ]
+        },
+        {
+          "k": "Cost",
+          "v": [
+            "Pyeongchang ice fishing: ₩25,000, elementary school children ₩20,000",
+            "Hwacheon ice fishing: ₩25,000, foreign passport holders ₩20,000 (includes ₩15,000 worth of local vouchers)",
+            "Daegwallyeong Snow Festival: paid entry; see the festival website for prices"
+          ]
+        },
+        {
+          "k": "Hours",
+          "v": [
+            "Pyeongchang fishing area 09:00–17:00 (until 14:00 on 9 February)",
+            "Hwacheon reserved fishing area: weekdays 09:00–18:00, weekends 08:30–18:00 (check-in until 17:00)"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "The free \"Winter in Korea\" guide also covers ice rinks, sledding hills and ski resorts."
+          ]
+        }
+      ],
+      "outro": "The weather decides the ice. If you're in Korea in January, keep one day open and go when the ice is solid.",
+      "sources": [
+        "Pyeongchang Trout Festival website",
+        "Hwacheon Sancheoneo Festival website",
+        "Daegwallyeong Snow Festival website",
+        "Korea Tourism Organization"
+      ],
+      "credit": "Photos: Korea Tourism Organization"
+    },
+    "ja": {
+      "title": "1月に行きたい氷と雪の祭り3選、華川は外国のパスポートがあれば2万ウォン",
+      "summary": "氷に穴を開けて魚を釣る祭りが2つと、大きな雪像を楽しむ祭りが1つです。日程と料金、ソウルからの行き方をまとめました。",
+      "hero_caption": "華川の街なかに飾られた魚の灯籠",
+      "lead": [
+        "韓国の1月は、川が凍る季節です。江原道（カンウォンド）では、かちかちに凍った川の上に人々が集まって座り、氷上釣りを楽しみます。",
+        "2027年は1月8日に始まる平昌（ピョンチャン）マス祭りを皮切りに、華川（ファチョン）ヤマメ祭り、大関嶺（テグァルリョン）雪花祭りが順に開かれます。3か所ともソウルから公共交通機関で行けます。"
+      ],
+      "sections": [
+        {
+          "h": "KTXで行きやすい、平昌マス祭り",
+          "p": [
+            "平昌マス祭りは、1月8日から2月9日まで平昌郡珍富面（チンブミョン）の五台川（オデチョン）で開かれます。釣り場の営業は午前9時から午後5時までで、最終日の2月9日は午後2時に終了します。",
+            "氷上釣りは大人25,000ウォン、小学生20,000ウォンです。チケットを買うと氷の穴を1つ使うことができ、釣ったマスは1人1日2匹まで持ち帰れます。釣り場の近くのグルメ村に預ければ、刺身や焼き魚に調理してもらえます。調理代は別途かかります。",
+            "ソウル駅からKTXに乗ると、珍富（チンブ）駅まで約1時間40分です。清涼里（チョンニャンニ）駅からは約1時間20分です。"
+          ],
+          "photo": "trout",
+          "caption": "氷上釣りの穴とウキ"
+        },
+        {
+          "h": "パスポートをお忘れなく、華川ヤマメ祭り",
+          "p": [
+            "華川ヤマメ祭りは、1月9日から31日まで華川川（ファチョンチョン）で開かれます。ヤマメは、澄んだ冷たい水にすむ魚です。",
+            "氷上釣りは25,000ウォンですが、外国のパスポートを提示すると20,000ウォンになります。チケットを買うと、華川で使える商品券と農特産物の引換券が15,000ウォン分戻ってきます。華川の街の食堂で昼食代に使うのに便利です。ヤマメは1人4匹まで持ち帰れます。",
+            "東ソウル総合ターミナルから華川行きのバスは、午前6時45分から午後6時10分まで運行しています。運賃は14,400ウォンで、所要時間は3時間近くです。"
+          ],
+          "photo": "hwacheon",
+          "caption": "華川ヤマメ祭りの氷上釣り場"
+        },
+        {
+          "h": "釣りの代わりに雪景色、大関嶺雪花祭り",
+          "p": [
+            "大関嶺雪花祭りは、1月29日から2月9日まで平昌郡大関嶺面で開かれます。大きな雪像や氷の彫刻の間を散策でき、雪そりも楽しめます。",
+            "横渓（フェンゲ）市外バスターミナルから会場までは歩いて10分です。2月6日から9日まではソルラル（旧正月）連休と重なるため、この時期に行くなら列車の切符と宿は早めに押さえておきましょう。"
+          ],
+          "photo": "snow",
+          "caption": "大関嶺雪花祭りの雪像"
+        },
+        {
+          "h": "釣り竿と椅子は別に用意を",
+          "p": [
+            "2つの釣り祭りはどちらも、チケットに釣り竿と椅子は含まれていません。持参するか、会場の店で購入してください。ミミズなどの生き餌は、どちらの会場でも使えません。",
+            "氷の上では、まず手が冷えてきます。手袋を忘れずにお持ちください。",
+            "暖かい日が続くと氷が薄くなり、祭りが延期されたり休みになったりすることもあります。出発する日の朝に、祭りの公式サイトをもう一度確認してください。"
+          ],
+          "photo": "tips",
+          "caption": "氷の上の雪だるまの人形"
+        }
+      ],
+      "box": [
+        {
+          "k": "行き方",
+          "v": [
+            "平昌マス祭り：ソウル駅からKTXで珍富駅まで約1時間40分",
+            "華川ヤマメ祭り：東ソウル総合ターミナルから華川行きのバスで約2時間55分",
+            "大関嶺雪花祭り：横渓市外バスターミナルから歩いて10分"
+          ]
+        },
+        {
+          "k": "いつ",
+          "v": [
+            "平昌マス祭り 2027年1月8日~2月9日",
+            "華川ヤマメ祭り 2027年1月9日~31日",
+            "大関嶺雪花祭り 2027年1月29日~2月9日"
+          ]
+        },
+        {
+          "k": "料金",
+          "v": [
+            "平昌の氷上釣り 25,000ウォン、小学生 20,000ウォン",
+            "華川の氷上釣り 25,000ウォン、外国のパスポート所持者 20,000ウォン（商品券など15,000ウォン分を進呈）",
+            "大関嶺雪花祭りは有料、料金は公式サイトで確認"
+          ]
+        },
+        {
+          "k": "時間",
+          "v": [
+            "平昌の釣り場 09:00~17:00（2月9日は14:00まで）",
+            "華川の予約釣り場 平日 09:00~18:00、週末 08:30~18:00（受付は17:00まで）"
+          ]
+        },
+        {
+          "k": "トラビットでは",
+          "v": [
+            "「冬の韓国旅行」の案内には、スケート場、雪そり場、スキー場の情報もあります。無料です。"
+          ]
+        }
+      ],
+      "outro": "氷の状態は天気しだいです。1月に韓国へ来るなら、1日ほど予定を空けておいて、氷がしっかり張った日に出かけてみてください。",
+      "sources": [
+        "平昌マス祭り公式サイト",
+        "華川ヤマメ祭り公式サイト",
+        "大関嶺雪花祭り公式サイト",
+        "韓国観光公社"
+      ],
+      "credit": "写真：韓国観光公社"
+    },
+    "de": {
+      "title": "3 Eis- und Schneefestivals im Januar – in Hwacheon mit ausländischem Pass 20.000 Won",
+      "summary": "Zwei Festivals, bei denen man durch ein Loch im Eis angelt, und eines mit riesigen Schneeskulpturen. Hier finden Sie Termine, Preise und die Anreise ab Seoul.",
+      "hero_caption": "Fischlaternen im Ortszentrum von Hwacheon",
+      "lead": [
+        "Im Januar frieren in Korea die Flüsse zu. In der Provinz Gangwon sitzen die Menschen dann auf der dicken Eisdecke und angeln durch das Eis.",
+        "2027 macht am 8. Januar das Pyeongchang-Forellenfestival den Anfang, danach folgen nacheinander das Hwacheon-Sancheoneo-Festival und das Daegwallyeong-Schneefestival. Alle drei erreichen Sie von Seoul aus mit öffentlichen Verkehrsmitteln."
+      ],
+      "sections": [
+        {
+          "h": "Bequem mit dem KTX: das Pyeongchang-Forellenfestival",
+          "p": [
+            "Das Pyeongchang-Forellenfestival findet vom 8. Januar bis 9. Februar am Fluss Odaecheon in Jinbu-myeon im Landkreis Pyeongchang statt. Die Angelplätze sind von 09:00 bis 17:00 Uhr geöffnet, am letzten Tag, dem 9. Februar, ist um 14:00 Uhr Schluss.",
+            "Das Eisangeln kostet 25.000 Won für Erwachsene und 20.000 Won für Grundschulkinder. Mit der Eintrittskarte dürfen Sie ein Eisloch nutzen und pro Person und Tag bis zu 2 gefangene Forellen mitnehmen. Geben Sie den Fang im nahen Food-Bereich ab, wird er dort als Sashimi oder vom Grill zubereitet. Die Zubereitung bezahlen Sie extra.",
+            "Mit dem KTX dauert die Fahrt vom Bahnhof Seoul bis zum Bahnhof Jinbu etwa 1 Stunde 40 Minuten, vom Bahnhof Cheongnyangni etwa 1 Stunde 20 Minuten."
+          ],
+          "photo": "trout",
+          "caption": "Eisloch und Angelpose"
+        },
+        {
+          "h": "Pass nicht vergessen: das Hwacheon-Sancheoneo-Festival",
+          "p": [
+            "Das Hwacheon-Sancheoneo-Festival findet vom 9. bis 31. Januar am Fluss Hwacheoncheon statt. Der Sancheoneo ist eine Forelle, die in klarem, kaltem Wasser lebt.",
+            "Das Eisangeln kostet 25.000 Won, mit ausländischem Pass 20.000 Won. Zu jeder Karte erhalten Sie Geschenkgutscheine für Hwacheon und Gutscheine für regionale Agrarprodukte im Wert von 15.000 Won zurück. Damit lässt sich gut das Mittagessen in einem Restaurant im Ort bezahlen. Pro Person dürfen Sie bis zu 4 Sancheoneo mitnehmen.",
+            "Vom Dong Seoul Bus Terminal fahren Busse nach Hwacheon von 06:45 bis 18:10 Uhr. Die Fahrt kostet 14.400 Won und dauert knapp 3 Stunden."
+          ],
+          "photo": "hwacheon",
+          "caption": "Eisangelplatz beim Hwacheon-Sancheoneo-Festival"
+        },
+        {
+          "h": "Schnee statt Angel: das Daegwallyeong-Schneefestival",
+          "p": [
+            "Das Daegwallyeong-Schneefestival findet vom 29. Januar bis 9. Februar in Daegwallyeong-myeon im Landkreis Pyeongchang statt. Sie spazieren zwischen riesigen Schnee- und Eisskulpturen und können auch Schneeschlitten fahren.",
+            "Vom Überlandbusbahnhof Hoenggye sind es 10 Minuten zu Fuß bis zum Festivalgelände. Vom 6. bis 9. Februar fällt das Festival mit den Feiertagen zum koreanischen Neujahr (Seollal) zusammen. Wenn Sie dann fahren, buchen Sie Zugticket und Unterkunft frühzeitig."
+          ],
+          "photo": "snow",
+          "caption": "Schneeskulptur beim Daegwallyeong-Schneefestival"
+        },
+        {
+          "h": "Angelrute und Stuhl brauchen Sie extra",
+          "p": [
+            "Bei beiden Angelfestivals sind Angelrute und Stuhl nicht im Eintritt enthalten. Bringen Sie beides selbst mit oder kaufen Sie es in den Läden auf dem Festivalgelände. Lebendköder wie Würmer sind bei beiden verboten.",
+            "Auf dem Eis werden zuerst die Hände kalt. Nehmen Sie unbedingt Handschuhe mit.",
+            "Bei mildem Wetter wird das Eis dünn, dann wird ein Festival manchmal verschoben oder pausiert. Sehen Sie am Morgen Ihrer Abreise noch einmal auf der Website des Festivals nach."
+          ],
+          "photo": "tips",
+          "caption": "Schneemannfigur auf der Eisfläche"
+        }
+      ],
+      "box": [
+        {
+          "k": "Anfahrt",
+          "v": [
+            "Pyeongchang-Forellenfestival: mit dem KTX vom Bahnhof Seoul zum Bahnhof Jinbu, etwa 1 Stunde 40 Minuten",
+            "Hwacheon-Sancheoneo-Festival: mit dem Bus vom Dong Seoul Bus Terminal nach Hwacheon, etwa 2 Stunden 55 Minuten",
+            "Daegwallyeong-Schneefestival: 10 Minuten zu Fuß vom Überlandbusbahnhof Hoenggye"
+          ]
+        },
+        {
+          "k": "Wann",
+          "v": [
+            "Pyeongchang-Forellenfestival: 8. Januar–9. Februar 2027",
+            "Hwacheon-Sancheoneo-Festival: 9.–31. Januar 2027",
+            "Daegwallyeong-Schneefestival: 29. Januar–9. Februar 2027"
+          ]
+        },
+        {
+          "k": "Preis",
+          "v": [
+            "Eisangeln in Pyeongchang 25.000 Won, Grundschulkinder 20.000 Won",
+            "Eisangeln in Hwacheon 25.000 Won, mit ausländischem Pass 20.000 Won (inklusive Gutscheinen im Wert von 15.000 Won)",
+            "Daegwallyeong-Schneefestival kostenpflichtig, Preise auf der Website"
+          ]
+        },
+        {
+          "k": "Zeiten",
+          "v": [
+            "Angelplätze Pyeongchang 09:00–17:00 (am 9. Februar bis 14:00)",
+            "Reservierungs-Angelplatz Hwacheon: wochentags 09:00–18:00, am Wochenende 08:30–18:00 (Anmeldung bis 17:00)"
+          ]
+        },
+        {
+          "k": "In Trabbit",
+          "v": [
+            "Der Guide „Korea im Winter“ informiert auch über Eislaufbahnen, Schlittenhügel und Skigebiete. Er ist kostenlos."
+          ]
+        }
+      ],
+      "outro": "Über das Eis entscheidet das Wetter. Wenn Sie im Januar nach Korea kommen, halten Sie sich einen Tag frei und fahren Sie, wenn das Eis fest ist.",
+      "sources": [
+        "Website des Pyeongchang-Forellenfestivals",
+        "Website des Hwacheon-Sancheoneo-Festivals",
+        "Website des Daegwallyeong-Schneefestivals",
+        "Korea Tourism Organization"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "es": {
+      "title": "3 festivales de hielo y nieve en enero: en Hwacheon, 20.000 won con pasaporte extranjero",
+      "summary": "Dos festivales en los que se pesca a través de un agujero en el hielo y uno con enormes esculturas de nieve. Aquí tiene las fechas, los precios y cómo llegar desde Seúl.",
+      "hero_caption": "Farolillos con forma de pez en el centro de Hwacheon",
+      "lead": [
+        "En Corea, enero es la época en que los ríos se congelan. En la provincia de Gangwon, la gente se sienta sobre el río helado a pescar en el hielo.",
+        "En 2027, el Festival de la Trucha de Pyeongchang abre la temporada el 8 de enero, y le siguen el Festival Sancheoneo de Hwacheon y el Festival de Nieve de Daegwallyeong. A los tres se puede llegar desde Seúl en transporte público."
+      ],
+      "sections": [
+        {
+          "h": "Cómodo en KTX: el Festival de la Trucha de Pyeongchang",
+          "p": [
+            "El Festival de la Trucha de Pyeongchang se celebra del 8 de enero al 9 de febrero en el río Odaecheon, en Jinbu-myeon, condado de Pyeongchang. Las zonas de pesca abren de 09:00 a 17:00, y el último día, el 9 de febrero, cierran a las 14:00.",
+            "La pesca en hielo cuesta 25.000 won para adultos y 20.000 won para alumnos de primaria. Con la entrada puede usar un agujero en el hielo, y cada persona puede llevarse hasta 2 truchas pescadas al día. Si las entrega en la zona de comidas cercana, se las preparan en sashimi o a la parrilla. La preparación se paga aparte.",
+            "En KTX se tarda alrededor de 1 hora y 40 minutos desde la estación de Seúl hasta la estación de Jinbu, y alrededor de 1 hora y 20 minutos desde la estación de Cheongnyangni."
+          ],
+          "photo": "trout",
+          "caption": "Agujero de pesca en el hielo y flotador"
+        },
+        {
+          "h": "No olvide el pasaporte: el Festival Sancheoneo de Hwacheon",
+          "p": [
+            "El Festival Sancheoneo de Hwacheon se celebra del 9 al 31 de enero en el río Hwacheoncheon. El sancheoneo es una trucha que vive en aguas limpias y frías.",
+            "La pesca en hielo cuesta 25.000 won, pero 20.000 won si muestra un pasaporte extranjero. Con la entrada le devuelven, por un total de 15.000 won, vales de compra para usar en Hwacheon y vales canjeables por productos agrícolas locales. Vienen muy bien para pagar el almuerzo en un restaurante del pueblo. Cada persona puede llevarse hasta 4 sancheoneo.",
+            "Desde el Dong Seoul Bus Terminal hay autobuses a Hwacheon de 06:45 a 18:10. El billete cuesta 14.400 won y el viaje dura casi 3 horas."
+          ],
+          "photo": "hwacheon",
+          "caption": "Zona de pesca en hielo del Festival Sancheoneo de Hwacheon"
+        },
+        {
+          "h": "Nieve en lugar de pesca: el Festival de Nieve de Daegwallyeong",
+          "p": [
+            "El Festival de Nieve de Daegwallyeong se celebra del 29 de enero al 9 de febrero en Daegwallyeong-myeon, condado de Pyeongchang. Se puede pasear entre enormes esculturas de nieve y de hielo, y también montar en trineo.",
+            "El recinto está a 10 minutos a pie de la terminal de autobuses interurbanos de Hoenggye. Del 6 al 9 de febrero coincide con las vacaciones de Seollal, el Año Nuevo coreano, así que, si va en esas fechas, reserve con antelación el billete de tren y el alojamiento."
+          ],
+          "photo": "snow",
+          "caption": "Escultura de nieve del Festival de Nieve de Daegwallyeong"
+        },
+        {
+          "h": "La caña y el asiento van aparte",
+          "p": [
+            "En ninguno de los dos festivales de pesca la entrada incluye caña ni asiento. Puede llevar los suyos o comprarlos en las tiendas del recinto. En los dos está prohibido usar cebo vivo, como lombrices.",
+            "Sobre el hielo, lo primero que se enfría son las manos. No olvide los guantes.",
+            "Si suben las temperaturas, el hielo se vuelve más fino y a veces el festival se aplaza o se suspende. La mañana de la salida, vuelva a consultar la web del festival."
+          ],
+          "photo": "tips",
+          "caption": "Muñequitos de nieve sobre el hielo"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cómo llegar",
+          "v": [
+            "Festival de la Trucha de Pyeongchang: alrededor de 1 hora y 40 minutos en KTX desde la estación de Seúl hasta la estación de Jinbu",
+            "Festival Sancheoneo de Hwacheon: unas 2 horas y 55 minutos en autobús desde el Dong Seoul Bus Terminal hasta Hwacheon",
+            "Festival de Nieve de Daegwallyeong: 10 minutos a pie desde la terminal de autobuses interurbanos de Hoenggye"
+          ]
+        },
+        {
+          "k": "Cuándo",
+          "v": [
+            "Festival de la Trucha de Pyeongchang: 8 de enero–9 de febrero de 2027",
+            "Festival Sancheoneo de Hwacheon: 9–31 de enero de 2027",
+            "Festival de Nieve de Daegwallyeong: 29 de enero–9 de febrero de 2027"
+          ]
+        },
+        {
+          "k": "Precio",
+          "v": [
+            "Pesca en hielo en Pyeongchang 25.000 won, alumnos de primaria 20.000 won",
+            "Pesca en hielo en Hwacheon 25.000 won, 20.000 won con pasaporte extranjero (incluye vales por valor de 15.000 won)",
+            "El Festival de Nieve de Daegwallyeong es de pago; consulte el precio en la web"
+          ]
+        },
+        {
+          "k": "Horarios",
+          "v": [
+            "Zonas de pesca de Pyeongchang 09:00–17:00 (el 9 de febrero, hasta las 14:00)",
+            "Zona de pesca con reserva de Hwacheon: entre semana 09:00–18:00, fines de semana 08:30–18:00 (inscripción hasta las 17:00)"
+          ]
+        },
+        {
+          "k": "En Trabbit",
+          "v": [
+            "La guía «Corea en invierno» también informa sobre pistas de patinaje, pistas de trineo y estaciones de esquí. Es gratis."
+          ]
+        }
+      ],
+      "outro": "El hielo depende del tiempo. Si viene a Corea en enero, deje un día libre y vaya cuando el hielo esté firme.",
+      "sources": [
+        "Web del Festival de la Trucha de Pyeongchang",
+        "Web del Festival Sancheoneo de Hwacheon",
+        "Web del Festival de Nieve de Daegwallyeong",
+        "Korea Tourism Organization"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "fr": {
+      "title": "3 festivals de glace et de neige en janvier : à Hwacheon, 20 000 won avec un passeport étranger",
+      "summary": "Deux festivals où l'on pêche à travers un trou dans la glace et un festival aux immenses sculptures de neige. Voici les dates, les tarifs et les accès depuis Séoul.",
+      "hero_caption": "Des lanternes en forme de poisson dans le bourg de Hwacheon",
+      "lead": [
+        "En Corée, janvier est la saison où les rivières gèlent. Dans la province de Gangwon, on s'installe sur la glace bien prise pour pêcher.",
+        "En 2027, le Festival de la truite de Pyeongchang ouvre le bal le 8 janvier, suivi du Festival Sancheoneo de Hwacheon puis du Festival de la neige de Daegwallyeong. Les trois sont accessibles en transports en commun depuis Séoul."
+      ],
+      "sections": [
+        {
+          "h": "Facile d'accès en KTX : le Festival de la truite de Pyeongchang",
+          "p": [
+            "Le Festival de la truite de Pyeongchang se tient du 8 janvier au 9 février sur la rivière Odaecheon, à Jinbu-myeon, dans le comté de Pyeongchang. Les zones de pêche sont ouvertes de 9 h à 17 h ; le dernier jour, le 9 février, elles ferment à 14 h.",
+            "La pêche sur glace coûte 25 000 won pour les adultes et 20 000 won pour les élèves du primaire. Le billet donne droit à un trou dans la glace, et chaque personne peut emporter jusqu'à 2 truites pêchées par jour. Confiez vos prises à l'espace restauration tout proche : elles y sont préparées en sashimi ou grillées. La préparation est à payer en plus.",
+            "En KTX, il faut environ 1 h 40 de la gare de Séoul à la gare de Jinbu, et environ 1 h 20 depuis la gare de Cheongnyangni."
+          ],
+          "photo": "trout",
+          "caption": "Un trou de pêche et son flotteur"
+        },
+        {
+          "h": "N'oubliez pas votre passeport : le Festival Sancheoneo de Hwacheon",
+          "p": [
+            "Le Festival Sancheoneo de Hwacheon se tient du 9 au 31 janvier sur la rivière Hwacheoncheon. Le sancheoneo est une truite qui vit dans des eaux claires et froides.",
+            "La pêche sur glace coûte 25 000 won, mais 20 000 won sur présentation d'un passeport étranger. Avec chaque billet, vous recevez en retour 15 000 won de bons d'achat utilisables à Hwacheon et de bons pour des produits agricoles locaux. Ils sont bien pratiques pour payer le déjeuner dans un restaurant du bourg. Chaque personne peut emporter jusqu'à 4 sancheoneo.",
+            "Au Dong Seoul Bus Terminal, les bus pour Hwacheon circulent de 6 h 45 à 18 h 10. Le billet coûte 14 400 won et le trajet dure près de 3 heures."
+          ],
+          "photo": "hwacheon",
+          "caption": "La zone de pêche sur glace du Festival Sancheoneo de Hwacheon"
+        },
+        {
+          "h": "De la neige plutôt que la pêche : le Festival de la neige de Daegwallyeong",
+          "p": [
+            "Le Festival de la neige de Daegwallyeong se tient du 29 janvier au 9 février à Daegwallyeong-myeon, dans le comté de Pyeongchang. On s'y promène entre d'immenses sculptures de neige et de glace, et l'on peut aussi faire de la luge.",
+            "Le site du festival est à 10 minutes à pied de la gare routière interurbaine de Hoenggye. Du 6 au 9 février, le festival coïncide avec les congés de Seollal, le Nouvel An coréen : si vous y allez à ces dates, réservez tôt vos billets de train et votre hébergement."
+          ],
+          "photo": "snow",
+          "caption": "Une sculpture de neige au Festival de la neige de Daegwallyeong"
+        },
+        {
+          "h": "Canne et siège : à prévoir à part",
+          "p": [
+            "Dans les deux festivals de pêche, le billet ne comprend ni canne ni siège. Apportez les vôtres ou achetez-les dans les boutiques du site. Les appâts vivants, comme les vers, sont interdits dans les deux.",
+            "Sur la glace, ce sont les mains qui ont froid en premier. N'oubliez surtout pas vos gants.",
+            "Quand il fait doux, la glace s'amincit et il arrive qu'un festival soit reporté ou suspendu. Le matin du départ, consultez encore une fois le site du festival."
+          ],
+          "photo": "tips",
+          "caption": "Des figurines de bonhommes de neige sur la glace"
+        }
+      ],
+      "box": [
+        {
+          "k": "Comment y aller",
+          "v": [
+            "Festival de la truite de Pyeongchang : environ 1 h 40 en KTX de la gare de Séoul à la gare de Jinbu",
+            "Festival Sancheoneo de Hwacheon : environ 2 h 55 en bus du Dong Seoul Bus Terminal à Hwacheon",
+            "Festival de la neige de Daegwallyeong : 10 minutes à pied de la gare routière interurbaine de Hoenggye"
+          ]
+        },
+        {
+          "k": "Quand",
+          "v": [
+            "Festival de la truite de Pyeongchang : 8 janvier–9 février 2027",
+            "Festival Sancheoneo de Hwacheon : 9–31 janvier 2027",
+            "Festival de la neige de Daegwallyeong : 29 janvier–9 février 2027"
+          ]
+        },
+        {
+          "k": "Tarif",
+          "v": [
+            "Pêche sur glace à Pyeongchang 25 000 won, élèves du primaire 20 000 won",
+            "Pêche sur glace à Hwacheon 25 000 won, 20 000 won avec un passeport étranger (15 000 won de bons offerts)",
+            "Festival de la neige de Daegwallyeong payant, tarifs sur le site officiel"
+          ]
+        },
+        {
+          "k": "Horaires",
+          "v": [
+            "Zones de pêche de Pyeongchang 9 h–17 h (jusqu'à 14 h le 9 février)",
+            "Zone de pêche sur réservation de Hwacheon : en semaine 9 h–18 h, le week-end 8 h 30–18 h (accueil jusqu'à 17 h)"
+          ]
+        },
+        {
+          "k": "Dans Trabbit",
+          "v": [
+            "Le guide « La Corée en hiver » présente aussi les patinoires, les pistes de luge et les stations de ski. Il est gratuit."
+          ]
+        }
+      ],
+      "outro": "C'est la météo qui décide de la glace. Si vous venez en Corée en janvier, gardez une journée libre et partez quand la glace est bien solide.",
+      "sources": [
+        "Site officiel du Festival de la truite de Pyeongchang",
+        "Site officiel du Festival Sancheoneo de Hwacheon",
+        "Site officiel du Festival de la neige de Daegwallyeong",
+        "Korea Tourism Organization"
+      ],
+      "credit": "Photos : Korea Tourism Organization"
+    },
+    "id": {
+      "title": "3 festival es dan salju untuk dikunjungi pada Januari — di Hwacheon 20.000 won dengan paspor asing",
+      "summary": "Ada dua festival tempat Anda melubangi es untuk memancing ikan, dan satu festival untuk melihat patung salju raksasa. Kami merangkum tanggal, harga, dan cara ke sana dari Seoul.",
+      "hero_caption": "Lampion ikan di pusat kota Hwacheon",
+      "lead": [
+        "Januari di Korea adalah musim ketika sungai membeku. Di Provinsi Gangwon, orang-orang duduk di atas sungai yang membeku keras dan memancing di es.",
+        "Pada 2027, Festival Ikan Trout Pyeongchang dibuka lebih dulu pada 8 Januari, disusul Festival Sancheoneo Hwacheon dan Festival Salju Daegwallyeong. Ketiganya dapat dicapai dari Seoul dengan transportasi umum."
+      ],
+      "sections": [
+        {
+          "h": "Mudah dicapai dengan KTX — Festival Ikan Trout Pyeongchang",
+          "p": [
+            "Festival Ikan Trout Pyeongchang berlangsung dari 8 Januari sampai 9 Februari di Sungai Odaecheon, Jinbu, Kabupaten Pyeongchang. Arena pancing buka pukul 09:00–17:00, dan pada hari terakhir, 9 Februari, tutup pukul 14:00.",
+            "Memancing di es bertarif 25.000 won untuk dewasa dan 20.000 won untuk siswa sekolah dasar. Dengan tiket, Anda mendapat satu lubang es, dan setiap orang boleh membawa pulang hingga 2 ekor trout per hari. Jika ikan dititipkan di area kuliner dekat tempat memancing, ikan akan diolah menjadi sashimi atau dibakar. Biaya pengolahan dibayar terpisah.",
+            "Dengan KTX, perjalanan dari Stasiun Seoul ke Stasiun Jinbu memakan waktu sekitar 1 jam 40 menit. Dari Stasiun Cheongnyangni sekitar 1 jam 20 menit."
+          ],
+          "photo": "trout",
+          "caption": "Lubang pancing di es dan pelampung"
+        },
+        {
+          "h": "Jangan lupa paspor — Festival Sancheoneo Hwacheon",
+          "p": [
+            "Festival Sancheoneo Hwacheon berlangsung dari 9 sampai 31 Januari di Sungai Hwacheoncheon. Sancheoneo adalah sejenis ikan trout yang hidup di air jernih dan dingin.",
+            "Memancing di es bertarif 25.000 won, tetapi menjadi 20.000 won jika Anda menunjukkan paspor asing. Dengan tiket, Anda mendapat kembali voucer belanja dan voucer produk pertanian senilai 15.000 won yang dapat dipakai di Hwacheon. Voucer ini pas untuk membayar makan siang di restoran di pusat kota. Setiap orang boleh membawa pulang hingga 4 ekor ikan.",
+            "Bus ke Hwacheon berangkat dari Dong Seoul Bus Terminal mulai pukul 06:45 sampai 18:10. Tarifnya 14.400 won dan perjalanannya hampir 3 jam."
+          ],
+          "photo": "hwacheon",
+          "caption": "Arena memancing di es Festival Sancheoneo Hwacheon"
+        },
+        {
+          "h": "Menikmati salju, bukan memancing — Festival Salju Daegwallyeong",
+          "p": [
+            "Festival Salju Daegwallyeong berlangsung dari 29 Januari sampai 9 Februari di Daegwallyeong, Kabupaten Pyeongchang. Anda bisa berjalan di antara patung salju dan patung es raksasa, juga naik kereta luncur salju.",
+            "Lokasi festival dapat dicapai dengan berjalan kaki 10 menit dari Terminal Bus Antarkota Hoenggye. Tanggal 6 sampai 9 Februari bertepatan dengan libur Seollal (Tahun Baru Imlek), jadi jika berkunjung saat itu, pesanlah tiket kereta dan penginapan lebih awal."
+          ],
+          "photo": "snow",
+          "caption": "Patung salju di Festival Salju Daegwallyeong"
+        },
+        {
+          "h": "Siapkan sendiri joran dan kursi",
+          "p": [
+            "Di kedua festival memancing, tiket tidak termasuk joran dan kursi. Anda bisa membawanya sendiri atau membelinya di toko di lokasi festival. Umpan hidup seperti cacing tidak boleh digunakan di kedua tempat.",
+            "Di atas es, tanganlah yang pertama terasa dingin. Jangan lupa membawa sarung tangan.",
+            "Jika cuaca hangat, es menipis sehingga festival bisa diundur atau diliburkan. Pada pagi hari keberangkatan, periksa sekali lagi situs web festival."
+          ],
+          "photo": "tips",
+          "caption": "Boneka salju di atas es"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cara ke sana",
+          "v": [
+            "Festival Ikan Trout Pyeongchang: sekitar 1 jam 40 menit dengan KTX dari Stasiun Seoul ke Stasiun Jinbu",
+            "Festival Sancheoneo Hwacheon: sekitar 2 jam 55 menit dengan bus dari Dong Seoul Bus Terminal ke Hwacheon",
+            "Festival Salju Daegwallyeong: 10 menit berjalan kaki dari Terminal Bus Antarkota Hoenggye"
+          ]
+        },
+        {
+          "k": "Kapan",
+          "v": [
+            "Festival Ikan Trout Pyeongchang: 8 Januari–9 Februari 2027",
+            "Festival Sancheoneo Hwacheon: 9–31 Januari 2027",
+            "Festival Salju Daegwallyeong: 29 Januari–9 Februari 2027"
+          ]
+        },
+        {
+          "k": "Biaya",
+          "v": [
+            "Memancing di es Pyeongchang 25.000 won, siswa sekolah dasar 20.000 won",
+            "Memancing di es Hwacheon 25.000 won, pemegang paspor asing 20.000 won (mendapat voucer belanja dan lainnya senilai 15.000 won)",
+            "Festival Salju Daegwallyeong berbayar; cek harganya di situs web"
+          ]
+        },
+        {
+          "k": "Jam",
+          "v": [
+            "Arena pancing Pyeongchang 09:00–17:00 (9 Februari sampai 14:00)",
+            "Arena pancing reservasi Hwacheon: hari kerja 09:00–18:00, akhir pekan 08:30–18:00 (pendaftaran sampai 17:00)"
+          ]
+        },
+        {
+          "k": "Di Trabbit",
+          "v": [
+            "Panduan “Musim dingin di Korea” juga memuat informasi arena seluncur es, arena kereta luncur, dan resor ski. Gratis."
+          ]
+        }
+      ],
+      "outro": "Cuacalah yang menentukan es. Jika Anda datang ke Korea pada Januari, sisakan satu hari luang dan pergilah saat es sudah tebal dan keras.",
+      "sources": [
+        "Situs web Festival Ikan Trout Pyeongchang",
+        "Situs web Festival Sancheoneo Hwacheon",
+        "Situs web Festival Salju Daegwallyeong",
+        "Organisasi Pariwisata Korea"
+      ],
+      "credit": "Foto: Organisasi Pariwisata Korea"
+    },
+    "pt_br": {
+      "title": "3 festivais de gelo e neve para ir em janeiro — em Hwacheon, 20.000 won com passaporte estrangeiro",
+      "summary": "São dois festivais em que você abre um buraco no gelo para pescar e um para ver enormes esculturas de neve. Reunimos as datas, os preços e como chegar saindo de Seul.",
+      "hero_caption": "Lanternas em forma de peixe no centro de Hwacheon",
+      "lead": [
+        "Janeiro, na Coreia, é a época em que os rios congelam. Na província de Gangwon, as pessoas se sentam sobre os rios bem congelados e pescam no gelo.",
+        "Em 2027, o Festival da Truta de Pyeongchang abre a temporada em 8 de janeiro, seguido do Festival Hwacheon Sancheoneo e do Festival da Neve de Daegwallyeong. Dá para chegar aos três saindo de Seul de transporte público."
+      ],
+      "sections": [
+        {
+          "h": "Fácil de ir de KTX — Festival da Truta de Pyeongchang",
+          "p": [
+            "O Festival da Truta de Pyeongchang acontece de 8 de janeiro a 9 de fevereiro no rio Odaecheon, em Jinbu, no condado de Pyeongchang. A área de pesca funciona das 09:00 às 17:00 e, no último dia, 9 de fevereiro, fecha às 14:00.",
+            "A pesca no gelo custa 25.000 won para adultos e 20.000 won para alunos do ensino fundamental I. O ingresso dá direito a um buraco no gelo, e cada pessoa pode levar para casa até 2 trutas por dia. Se você entregar o peixe na área de alimentação perto do local da pesca, eles o preparam como sashimi ou grelhado. O preparo é pago à parte.",
+            "De KTX, a viagem da Estação de Seul até a Estação Jinbu leva cerca de 1 hora e 40 minutos. Saindo da Estação Cheongnyangni, leva cerca de 1 hora e 20 minutos."
+          ],
+          "photo": "trout",
+          "caption": "Buraco de pesca no gelo e boia"
+        },
+        {
+          "h": "Não esqueça o passaporte — Festival Hwacheon Sancheoneo",
+          "p": [
+            "O Festival Hwacheon Sancheoneo acontece de 9 a 31 de janeiro no riacho Hwacheoncheon. O sancheoneo é um tipo de truta que vive em águas limpas e frias.",
+            "A pesca no gelo custa 25.000 won, mas sai por 20.000 won se você mostrar um passaporte estrangeiro. Com o ingresso, você recebe de volta 15.000 won em vales-presente e vales de produtos agrícolas para usar em Hwacheon. São ótimos para pagar o almoço nos restaurantes do centro. Cada pessoa pode levar até 4 peixes.",
+            "Os ônibus para Hwacheon saem do Dong Seoul Bus Terminal das 06:45 às 18:10. A passagem custa 14.400 won e a viagem leva quase 3 horas."
+          ],
+          "photo": "hwacheon",
+          "caption": "Área de pesca no gelo do Festival Hwacheon Sancheoneo"
+        },
+        {
+          "h": "Neve em vez de pesca — Festival da Neve de Daegwallyeong",
+          "p": [
+            "O Festival da Neve de Daegwallyeong acontece de 29 de janeiro a 9 de fevereiro em Daegwallyeong, no condado de Pyeongchang. Você pode caminhar entre enormes esculturas de neve e de gelo e também andar de trenó.",
+            "O local do festival fica a 10 minutos a pé do terminal de ônibus intermunicipais de Hoenggye. De 6 a 9 de fevereiro, o evento coincide com o feriado do Seollal (Ano-Novo Lunar), então, se for nesses dias, reserve cedo a passagem de trem e a hospedagem."
+          ],
+          "photo": "snow",
+          "caption": "Escultura de neve no Festival da Neve de Daegwallyeong"
+        },
+        {
+          "h": "Vara e cadeira são por sua conta",
+          "p": [
+            "Nos dois festivais de pesca, o ingresso não inclui vara nem cadeira. Você pode levar as suas ou comprar nas lojas do local. Iscas vivas, como minhocas, não são permitidas em nenhum dos dois.",
+            "No gelo, as mãos são as primeiras a sentir o frio. Não deixe de levar luvas.",
+            "Se o tempo esquentar, o gelo fica fino e o festival pode ser adiado ou suspenso. Na manhã do passeio, confira mais uma vez o site do festival."
+          ],
+          "photo": "tips",
+          "caption": "Bonecos de neve sobre o gelo"
+        }
+      ],
+      "box": [
+        {
+          "k": "Como chegar",
+          "v": [
+            "Festival da Truta de Pyeongchang: cerca de 1 hora e 40 minutos de KTX da Estação de Seul até a Estação Jinbu",
+            "Festival Hwacheon Sancheoneo: cerca de 2 horas e 55 minutos de ônibus do Dong Seoul Bus Terminal até Hwacheon",
+            "Festival da Neve de Daegwallyeong: 10 minutos a pé do terminal de ônibus intermunicipais de Hoenggye"
+          ]
+        },
+        {
+          "k": "Quando",
+          "v": [
+            "Festival da Truta de Pyeongchang: 8 de janeiro–9 de fevereiro de 2027",
+            "Festival Hwacheon Sancheoneo: 9–31 de janeiro de 2027",
+            "Festival da Neve de Daegwallyeong: 29 de janeiro–9 de fevereiro de 2027"
+          ]
+        },
+        {
+          "k": "Preço",
+          "v": [
+            "Pesca no gelo em Pyeongchang: 25.000 won; alunos do ensino fundamental I, 20.000 won",
+            "Pesca no gelo em Hwacheon: 25.000 won; com passaporte estrangeiro, 20.000 won (inclui 15.000 won em vales-presente e outros vales)",
+            "O Festival da Neve de Daegwallyeong é pago; confira o preço no site"
+          ]
+        },
+        {
+          "k": "Horários",
+          "v": [
+            "Área de pesca de Pyeongchang 09:00–17:00 (até 14:00 em 9 de fevereiro)",
+            "Área de pesca com reserva em Hwacheon: dias úteis 09:00–18:00, fins de semana 08:30–18:00 (inscrições até 17:00)"
+          ]
+        },
+        {
+          "k": "No Trabbit",
+          "v": [
+            "O guia «Inverno na Coreia» também traz informações sobre pistas de patinação, pistas de trenó e estações de esqui. É gratuito."
+          ]
+        }
+      ],
+      "outro": "Quem decide sobre o gelo é o tempo. Se você vier à Coreia em janeiro, deixe um dia livre e vá quando o gelo estiver firme.",
+      "sources": [
+        "Site do Festival da Truta de Pyeongchang",
+        "Site do Festival Hwacheon Sancheoneo",
+        "Site do Festival da Neve de Daegwallyeong",
+        "Korea Tourism Organization"
+      ],
+      "credit": "Fotos: Korea Tourism Organization"
+    },
+    "ru": {
+      "title": "3 фестиваля льда и снега в январе — в Хвачхоне с иностранным паспортом 20 000 вон",
+      "summary": "Два фестиваля, где ловят рыбу через лунку во льду, и один, где смотрят на огромные снежные скульптуры. Мы собрали даты, цены и способы добраться из Сеула.",
+      "hero_caption": "Фонари в виде рыб в центре Хвачхона",
+      "lead": [
+        "Январь в Корее — время, когда замерзают реки. В провинции Канвондо люди усаживаются на крепко замёрзшей реке и ловят рыбу со льда.",
+        "В 2027 году первым, 8 января, открывается фестиваль форели в Пхёнчхане, за ним следуют фестиваль санчхоно в Хвачхоне и снежный фестиваль в Тэгваллёне. До всех трёх можно доехать из Сеула общественным транспортом."
+      ],
+      "sections": [
+        {
+          "h": "Удобно добираться на KTX — фестиваль форели в Пхёнчхане",
+          "p": [
+            "Фестиваль форели в Пхёнчхане проходит с 8 января по 9 февраля на реке Одэчхон в Чинбу, уезд Пхёнчхан. Место для рыбалки открыто с 09:00 до 17:00, а в последний день, 9 февраля, закрывается в 14:00.",
+            "Подлёдная рыбалка стоит 25 000 вон для взрослых и 20 000 вон для учеников начальной школы. По билету вы получаете одну лунку, а домой каждый может забрать до 2 форелей в день. Если отдать улов в ресторанный городок рядом с местом рыбалки, из него приготовят сырую нарезку (хве) или поджарят на гриле. Разделка и готовка оплачиваются отдельно.",
+            "На KTX от Сеульского вокзала до станции Чинбу ехать около 1 часа 40 минут. От вокзала Чхоннянни — около 1 часа 20 минут."
+          ],
+          "photo": "trout",
+          "caption": "Лунка для подлёдной рыбалки и поплавок"
+        },
+        {
+          "h": "Не забудьте паспорт — фестиваль санчхоно в Хвачхоне",
+          "p": [
+            "Фестиваль санчхоно в Хвачхоне проходит с 9 по 31 января на реке Хвачхончхон. Санчхоно — это форель, которая живёт в чистой холодной воде.",
+            "Подлёдная рыбалка стоит 25 000 вон, но если показать иностранный паспорт — 20 000 вон. По билету вам возвращают 15 000 вон в виде подарочных сертификатов и купонов на сельхозпродукцию, которые можно использовать в Хвачхоне. Ими удобно расплатиться за обед в ресторане в центре города. Каждый может забрать до 4 рыб.",
+            "Автобусы в Хвачхон отправляются с автовокзала Дон-Сеул с 06:45 до 18:10. Проезд стоит 14 400 вон, дорога занимает почти 3 часа."
+          ],
+          "photo": "hwacheon",
+          "caption": "Место для подлёдной рыбалки на фестивале санчхоно в Хвачхоне"
+        },
+        {
+          "h": "Снег вместо рыбалки — снежный фестиваль в Тэгваллёне",
+          "p": [
+            "Снежный фестиваль в Тэгваллёне проходит с 29 января по 9 февраля в Тэгваллёне, уезд Пхёнчхан. Можно гулять среди огромных снежных и ледяных скульптур и кататься на санках.",
+            "От междугороднего автовокзала Хвенге до площадки фестиваля 10 минут пешком. С 6 по 9 февраля фестиваль совпадает с праздником Соллаль (Новый год по лунному календарю), так что, если поедете в эти дни, заранее купите билеты на поезд и забронируйте жильё."
+          ],
+          "photo": "snow",
+          "caption": "Снежная скульптура на снежном фестивале в Тэгваллёне"
+        },
+        {
+          "h": "Удочку и стул берите отдельно",
+          "p": [
+            "На обоих рыболовных фестивалях удочка и стул не входят в билет. Их можно взять с собой или купить в магазинах на площадке. Живую наживку, например червей, нельзя использовать ни там, ни там.",
+            "На льду первыми замерзают руки. Обязательно возьмите перчатки.",
+            "В тёплую погоду лёд становится тонким, и фестиваль могут перенести или приостановить. Утром в день поездки ещё раз загляните на сайт фестиваля."
+          ],
+          "photo": "tips",
+          "caption": "Фигурки снеговиков на льду"
+        }
+      ],
+      "box": [
+        {
+          "k": "Как добраться",
+          "v": [
+            "Фестиваль форели в Пхёнчхане: около 1 часа 40 минут на KTX от Сеульского вокзала до станции Чинбу",
+            "Фестиваль санчхоно в Хвачхоне: около 2 часов 55 минут на автобусе от автовокзала Дон-Сеул до Хвачхона",
+            "Снежный фестиваль в Тэгваллёне: 10 минут пешком от междугороднего автовокзала Хвенге"
+          ]
+        },
+        {
+          "k": "Когда",
+          "v": [
+            "Фестиваль форели в Пхёнчхане: 8 января–9 февраля 2027 года",
+            "Фестиваль санчхоно в Хвачхоне: 9–31 января 2027 года",
+            "Снежный фестиваль в Тэгваллёне: 29 января–9 февраля 2027 года"
+          ]
+        },
+        {
+          "k": "Стоимость",
+          "v": [
+            "Подлёдная рыбалка в Пхёнчхане 25 000 вон, ученики начальной школы 20 000 вон",
+            "Подлёдная рыбалка в Хвачхоне 25 000 вон, с иностранным паспортом 20 000 вон (выдаются сертификаты и купоны на 15 000 вон)",
+            "Снежный фестиваль в Тэгваллёне платный, цену уточняйте на сайте"
+          ]
+        },
+        {
+          "k": "Часы работы",
+          "v": [
+            "Место для рыбалки в Пхёнчхане 09:00–17:00 (9 февраля до 14:00)",
+            "Рыбалка по брони в Хвачхоне: будни 09:00–18:00, выходные 08:30–18:00 (регистрация до 17:00)"
+          ]
+        },
+        {
+          "k": "В Trabbit",
+          "v": [
+            "В гиде «Зима в Корее» есть также сведения о катках, горках для санок и горнолыжных курортах. Он бесплатный."
+          ]
+        }
+      ],
+      "outro": "Всё решает погода. Если приедете в Корею в январе, оставьте один день свободным и отправляйтесь, когда лёд крепкий.",
+      "sources": [
+        "Сайт фестиваля форели в Пхёнчхане",
+        "Сайт фестиваля санчхоно в Хвачхоне",
+        "Сайт снежного фестиваля в Тэгваллёне",
+        "Корейская туристическая организация"
+      ],
+      "credit": "Фото: Корейская туристическая организация"
+    },
+    "th": {
+      "title": "3 เทศกาลน้ำแข็งและหิมะที่น่าไปในเดือนมกราคม — ที่ฮวาชอน มีพาสปอร์ตต่างชาติจ่ายเพียง 20,000 วอน",
+      "summary": "สองเทศกาลที่ให้เจาะรูบนน้ำแข็งตกปลา และอีกหนึ่งเทศกาลสำหรับชมประติมากรรมหิมะขนาดใหญ่ เราสรุปวันจัดงาน ค่าเข้าร่วม และการเดินทางจากโซลไว้ให้แล้ว",
+      "hero_caption": "โคมไฟรูปปลาในตัวเมืองฮวาชอน",
+      "lead": [
+        "เดือนมกราคมของเกาหลีเป็นช่วงที่แม่น้ำกลายเป็นน้ำแข็ง ที่จังหวัดคังวอน ผู้คนจะออกมานั่งตกปลาน้ำแข็งกันบนแม่น้ำที่แข็งตัวแน่น",
+        "ในปี 2027 เทศกาลปลาเทราต์พย็องชัง (Pyeongchang) จะเปิดก่อนในวันที่ 8 มกราคม ตามด้วยเทศกาลปลาซันชอนอฮวาชอน (Hwacheon Sancheoneo) และเทศกาลหิมะแทกวัลลยอง (Daegwallyeong) ตามลำดับ ทั้งสามแห่งเดินทางจากโซลด้วยขนส่งสาธารณะได้"
+      ],
+      "sections": [
+        {
+          "h": "ไปสะดวกด้วย KTX — เทศกาลปลาเทราต์พย็องชัง",
+          "p": [
+            "เทศกาลปลาเทราต์พย็องชังจัดที่ลำธารโอแดชอน (Odaecheon) ตำบลจินบู (Jinbu) อำเภอพย็องชัง ตั้งแต่วันที่ 8 มกราคมถึง 9 กุมภาพันธ์ ลานตกปลาเปิดตั้งแต่ 9 โมงเช้าถึง 5 โมงเย็น ส่วนวันสุดท้าย 9 กุมภาพันธ์ จะปิดเวลาบ่าย 2 โมง",
+            "ค่าตกปลาน้ำแข็งสำหรับผู้ใหญ่ 25,000 วอน นักเรียนประถม 20,000 วอน บัตรหนึ่งใบใช้รูน้ำแข็งได้หนึ่งรู และนำปลาเทราต์ที่ตกได้กลับไปได้คนละไม่เกิน 2 ตัวต่อวัน หากนำไปฝากที่โซนร้านอาหารใกล้ ๆ จุดตกปลา ทางร้านจะแล่เป็นปลาดิบหรือย่างให้ โดยคิดค่าปรุงแยกต่างหาก",
+            "นั่ง KTX จากสถานีโซลไปสถานีจินบูใช้เวลาประมาณ 1 ชั่วโมง 40 นาที หากขึ้นจากสถานีชองนยังนี (Cheongnyangni) จะใช้เวลาประมาณ 1 ชั่วโมง 20 นาที"
+          ],
+          "photo": "trout",
+          "caption": "รูตกปลาน้ำแข็งกับทุ่นตกปลา"
+        },
+        {
+          "h": "อย่าลืมพกพาสปอร์ต — เทศกาลปลาซันชอนอฮวาชอน",
+          "p": [
+            "เทศกาลปลาซันชอนอฮวาชอนจัดที่ลำธารฮวาชอนชอน ตั้งแต่วันที่ 9 ถึง 31 มกราคม ปลาซันชอนอเป็นปลาที่อาศัยอยู่ในน้ำใสและเย็น",
+            "ค่าตกปลาน้ำแข็ง 25,000 วอน แต่ถ้าแสดงพาสปอร์ตต่างชาติจะเหลือ 20,000 วอน เมื่อซื้อบัตรจะได้รับคูปองแทนเงินสดที่ใช้ในฮวาชอนและคูปองแลกสินค้าเกษตรท้องถิ่นคืนมามูลค่า 15,000 วอน นำไปจ่ายค่าอาหารกลางวันตามร้านในตัวเมืองฮวาชอนได้สะดวก ปลาซันชอนอนำกลับไปได้คนละไม่เกิน 4 ตัว",
+            "รถบัสจากสถานีขนส่งทงโซล (Dong Seoul Bus Terminal) ไปฮวาชอนมีตั้งแต่ 6:45 น. ถึง 18:10 น. ค่าโดยสาร 14,400 วอน ใช้เวลาเกือบ 3 ชั่วโมง"
+          ],
+          "photo": "hwacheon",
+          "caption": "ลานตกปลาน้ำแข็งของเทศกาลปลาซันชอนอฮวาชอน"
+        },
+        {
+          "h": "ไม่ตกปลาก็ไปชมหิมะได้ — เทศกาลหิมะแทกวัลลยอง",
+          "p": [
+            "เทศกาลหิมะแทกวัลลยองจัดที่ตำบลแทกวัลลยอง อำเภอพย็องชัง ตั้งแต่วันที่ 29 มกราคมถึง 9 กุมภาพันธ์ คุณจะได้เดินชมประติมากรรมหิมะและน้ำแข็งขนาดใหญ่ และเล่นเลื่อนหิมะได้ด้วย",
+            "จากสถานีขนส่งระหว่างเมืองฮเวงกเย (Hoenggye) เดินเพียง 10 นาทีก็ถึงบริเวณงาน วันที่ 6 ถึง 9 กุมภาพันธ์ตรงกับวันหยุดเทศกาลซอลลัล (ตรุษเกาหลี) หากจะไปช่วงนี้ ควรจองตั๋วรถไฟและที่พักไว้แต่เนิ่น ๆ"
+          ],
+          "photo": "snow",
+          "caption": "ประติมากรรมหิมะในเทศกาลหิมะแทกวัลลยอง"
+        },
+        {
+          "h": "เตรียมคันเบ็ดและเก้าอี้ไปต่างหาก",
+          "p": [
+            "บัตรของเทศกาลตกปลาทั้งสองแห่งไม่รวมคันเบ็ดและเก้าอี้ คุณนำไปเองหรือซื้อจากร้านในบริเวณงานก็ได้ และทั้งสองแห่งห้ามใช้เหยื่อสด เช่น ไส้เดือน",
+            "เวลาอยู่บนน้ำแข็ง มือจะเย็นก่อนส่วนอื่น อย่าลืมพกถุงมือไปด้วย",
+            "ถ้าอากาศอุ่น น้ำแข็งจะบางลง เทศกาลอาจเลื่อนหรือหยุดจัดชั่วคราว เช้าวันออกเดินทางควรเช็กเว็บไซต์ของเทศกาลอีกครั้ง"
+          ],
+          "photo": "tips",
+          "caption": "ตุ๊กตาหิมะบนลานน้ำแข็ง"
+        }
+      ],
+      "box": [
+        {
+          "k": "การเดินทาง",
+          "v": [
+            "เทศกาลปลาเทราต์พย็องชัง: นั่ง KTX จากสถานีโซลไปสถานีจินบู ประมาณ 1 ชั่วโมง 40 นาที",
+            "เทศกาลปลาซันชอนอฮวาชอน: นั่งรถบัสไปฮวาชอนจากสถานีขนส่งทงโซล ประมาณ 2 ชั่วโมง 55 นาที",
+            "เทศกาลหิมะแทกวัลลยอง: เดิน 10 นาทีจากสถานีขนส่งระหว่างเมืองฮเวงกเย"
+          ]
+        },
+        {
+          "k": "เมื่อไร",
+          "v": [
+            "เทศกาลปลาเทราต์พย็องชัง 8 มกราคม~9 กุมภาพันธ์ 2027",
+            "เทศกาลปลาซันชอนอฮวาชอน 9~31 มกราคม 2027",
+            "เทศกาลหิมะแทกวัลลยอง 29 มกราคม~9 กุมภาพันธ์ 2027"
+          ]
+        },
+        {
+          "k": "ค่าใช้จ่าย",
+          "v": [
+            "ตกปลาน้ำแข็งพย็องชัง 25,000 วอน นักเรียนประถม 20,000 วอน",
+            "ตกปลาน้ำแข็งฮวาชอน 25,000 วอน ผู้ถือพาสปอร์ตต่างชาติ 20,000 วอน (ได้รับคูปองแทนเงินสดและคูปองอื่น ๆ มูลค่า 15,000 วอน)",
+            "เทศกาลหิมะแทกวัลลยองมีค่าเข้า ตรวจสอบราคาได้ที่เว็บไซต์"
+          ]
+        },
+        {
+          "k": "เวลา",
+          "v": [
+            "ลานตกปลาพย็องชัง 09:00~17:00 (วันที่ 9 กุมภาพันธ์ ถึง 14:00)",
+            "ลานตกปลาแบบจองล่วงหน้าฮวาชอน วันธรรมดา 09:00~18:00 วันหยุดสุดสัปดาห์ 08:30~18:00 (รับลงทะเบียนถึง 17:00)"
+          ]
+        },
+        {
+          "k": "ใน Trabbit",
+          "v": [
+            "ในคู่มือ “เที่ยวเกาหลีหน้าหนาว” มีข้อมูลลานสเก็ต ลานเลื่อนหิมะ และลานสกีด้วย อ่านได้ฟรี"
+          ]
+        }
+      ],
+      "outro": "น้ำแข็งจะเป็นอย่างไรขึ้นอยู่กับสภาพอากาศ ถ้ามาเกาหลีในเดือนมกราคม ลองเผื่อวันว่างไว้สักวัน แล้วออกไปในวันที่น้ำแข็งหนาและแข็งตัวดี",
+      "sources": [
+        "เว็บไซต์เทศกาลปลาเทราต์พย็องชัง",
+        "เว็บไซต์เทศกาลปลาซันชอนอฮวาชอน",
+        "เว็บไซต์เทศกาลหิมะแทกวัลลยอง",
+        "องค์การการท่องเที่ยวแห่งเกาหลี"
+      ],
+      "credit": "ภาพถ่าย: องค์การการท่องเที่ยวแห่งเกาหลี"
+    },
+    "vi": {
+      "title": "3 lễ hội băng tuyết nên đến trong tháng 1 — tại Hwacheon, có hộ chiếu nước ngoài chỉ 20.000 won",
+      "summary": "Hai lễ hội đục lỗ trên băng để câu cá và một lễ hội ngắm những tác phẩm điêu khắc tuyết khổng lồ. Dưới đây là ngày tổ chức, giá vé và cách đi từ Seoul.",
+      "hero_caption": "Đèn lồng hình cá ở trung tâm huyện Hwacheon",
+      "lead": [
+        "Tháng 1 ở Hàn Quốc là mùa sông đóng băng. Tại tỉnh Gangwon, người ta rủ nhau ngồi trên mặt sông đóng băng cứng để câu cá.",
+        "Năm 2027, mở đầu là Lễ hội cá hồi Pyeongchang vào ngày 8 tháng 1, tiếp đến là Lễ hội cá Hwacheon Sancheoneo và Lễ hội tuyết Daegwallyeong. Cả ba nơi đều có thể đến từ Seoul bằng phương tiện công cộng."
+      ],
+      "sections": [
+        {
+          "h": "Đi KTX rất tiện — Lễ hội cá hồi Pyeongchang",
+          "p": [
+            "Lễ hội cá hồi Pyeongchang diễn ra từ ngày 8 tháng 1 đến ngày 9 tháng 2 trên suối Odaecheon, xã Jinbu, huyện Pyeongchang. Khu câu cá mở cửa từ 9 giờ sáng đến 5 giờ chiều, riêng ngày cuối 9 tháng 2 kết thúc lúc 2 giờ chiều.",
+            "Giá câu cá trên băng là 25.000 won cho người lớn và 20.000 won cho học sinh tiểu học. Mỗi vé được dùng một lỗ băng, và mỗi người được mang về tối đa 2 con cá hồi một ngày. Bạn có thể gửi cá ở khu ẩm thực gần chỗ câu để được làm gỏi sống hoặc nướng. Phí chế biến trả riêng.",
+            "Đi KTX từ ga Seoul đến ga Jinbu mất khoảng 1 giờ 40 phút. Từ ga Cheongnyangni mất khoảng 1 giờ 20 phút."
+          ],
+          "photo": "trout",
+          "caption": "Lỗ câu cá trên băng và phao câu"
+        },
+        {
+          "h": "Nhớ mang theo hộ chiếu — Lễ hội cá Hwacheon Sancheoneo",
+          "p": [
+            "Lễ hội cá Hwacheon Sancheoneo diễn ra từ ngày 9 đến ngày 31 tháng 1 trên suối Hwacheoncheon. Sancheoneo là loài cá sống ở vùng nước trong và lạnh.",
+            "Giá câu cá trên băng là 25.000 won, nhưng nếu xuất trình hộ chiếu nước ngoài thì còn 20.000 won. Mua vé, bạn được tặng lại phiếu mua hàng dùng tại Hwacheon và phiếu đổi nông đặc sản trị giá 15.000 won. Số phiếu này rất tiện để trả tiền bữa trưa ở các quán trong trung tâm Hwacheon. Mỗi người được mang về tối đa 4 con cá sancheoneo.",
+            "Xe buýt từ bến xe Dong Seoul (Dong Seoul Bus Terminal) đi Hwacheon chạy từ 6:45 sáng đến 6:10 chiều. Giá vé 14.400 won, đi mất gần 3 tiếng."
+          ],
+          "photo": "hwacheon",
+          "caption": "Khu câu cá trên băng của Lễ hội cá Hwacheon Sancheoneo"
+        },
+        {
+          "h": "Không câu cá thì đi ngắm tuyết — Lễ hội tuyết Daegwallyeong",
+          "p": [
+            "Lễ hội tuyết Daegwallyeong diễn ra từ ngày 29 tháng 1 đến ngày 9 tháng 2 tại xã Daegwallyeong, huyện Pyeongchang. Bạn có thể dạo giữa những tác phẩm điêu khắc tuyết và băng khổng lồ, và chơi cả xe trượt tuyết.",
+            "Từ bến xe liên tỉnh Hoenggye, đi bộ 10 phút là đến khu lễ hội. Từ ngày 6 đến ngày 9 tháng 2 trùng với kỳ nghỉ Tết Seollal, nên nếu đi vào dịp này, bạn hãy đặt sớm vé tàu và chỗ ở."
+          ],
+          "photo": "snow",
+          "caption": "Tác phẩm điêu khắc tuyết tại Lễ hội tuyết Daegwallyeong"
+        },
+        {
+          "h": "Cần câu và ghế phải chuẩn bị riêng",
+          "p": [
+            "Ở cả hai lễ hội câu cá, vé đều không bao gồm cần câu và ghế. Bạn có thể tự mang theo hoặc mua ở cửa hàng trong khu lễ hội. Cả hai nơi đều không cho dùng mồi sống như giun đất.",
+            "Đứng trên băng, đôi tay là nơi lạnh cóng trước tiên. Nhớ mang theo găng tay.",
+            "Khi trời ấm, băng mỏng đi nên lễ hội có thể bị hoãn hoặc tạm nghỉ. Sáng ngày khởi hành, hãy kiểm tra lại trang web của lễ hội một lần nữa."
+          ],
+          "photo": "tips",
+          "caption": "Búp bê người tuyết trên mặt băng"
+        }
+      ],
+      "box": [
+        {
+          "k": "Cách đến",
+          "v": [
+            "Lễ hội cá hồi Pyeongchang: đi KTX từ ga Seoul đến ga Jinbu, khoảng 1 giờ 40 phút",
+            "Lễ hội cá Hwacheon Sancheoneo: đi xe buýt từ bến xe Dong Seoul đến Hwacheon, khoảng 2 giờ 55 phút",
+            "Lễ hội tuyết Daegwallyeong: đi bộ 10 phút từ bến xe liên tỉnh Hoenggye"
+          ]
+        },
+        {
+          "k": "Khi nào",
+          "v": [
+            "Lễ hội cá hồi Pyeongchang: 8 tháng 1 – 9 tháng 2 năm 2027",
+            "Lễ hội cá Hwacheon Sancheoneo: 9 – 31 tháng 1 năm 2027",
+            "Lễ hội tuyết Daegwallyeong: 29 tháng 1 – 9 tháng 2 năm 2027"
+          ]
+        },
+        {
+          "k": "Giá vé",
+          "v": [
+            "Câu cá trên băng ở Pyeongchang 25.000 won, học sinh tiểu học 20.000 won",
+            "Câu cá trên băng ở Hwacheon 25.000 won, người có hộ chiếu nước ngoài 20.000 won (được tặng phiếu mua hàng và phiếu khác trị giá 15.000 won)",
+            "Lễ hội tuyết Daegwallyeong có thu phí, xem giá trên trang web"
+          ]
+        },
+        {
+          "k": "Giờ mở cửa",
+          "v": [
+            "Khu câu cá Pyeongchang 09:00–17:00 (ngày 9 tháng 2 đến 14:00)",
+            "Khu câu cá đặt trước ở Hwacheon: ngày thường 09:00–18:00, cuối tuần 08:30–18:00 (nhận đăng ký đến 17:00)"
+          ]
+        },
+        {
+          "k": "Trong Trabbit",
+          "v": [
+            "Mục hướng dẫn “Mùa đông ở Hàn Quốc” còn có thông tin về sân trượt băng, bãi xe trượt tuyết và khu trượt tuyết. Xem miễn phí."
+          ]
+        }
+      ],
+      "outro": "Băng ra sao là do thời tiết quyết định. Nếu đến Hàn Quốc vào tháng 1, hãy để trống một ngày và đi vào hôm băng đã đông chắc.",
+      "sources": [
+        "Trang web Lễ hội cá hồi Pyeongchang",
+        "Trang web Lễ hội cá Hwacheon Sancheoneo",
+        "Trang web Lễ hội tuyết Daegwallyeong",
+        "Tổng cục Du lịch Hàn Quốc"
+      ],
+      "credit": "Ảnh: Tổng cục Du lịch Hàn Quốc"
+    },
+    "zh_cn": {
+      "title": "1月值得去的3个冰雪庆典，持外国护照在华川只要2万韩元",
+      "summary": "两个是在冰面上凿洞钓鱼的庆典，一个是观赏大型雪雕的庆典。这里整理了日期、费用和从首尔出发的交通方式。",
+      "hero_caption": "华川镇上的鱼形彩灯",
+      "lead": [
+        "韩国的1月是江河封冻的季节。在江原道，人们会聚坐在冻得结结实实的江面上冰钓。",
+        "2027年，1月8日开幕的平昌鳟鱼庆典打头阵，随后华川山鳟鱼庆典、大关岭雪花庆典陆续登场。三个地方都可以从首尔搭乘公共交通前往。"
+      ],
+      "sections": [
+        {
+          "h": "坐KTX去很方便，平昌鳟鱼庆典",
+          "p": [
+            "平昌鳟鱼庆典于1月8日至2月9日在平昌郡珍富面的五台川举行。钓场上午9点开放到下午5点，最后一天2月9日下午2点结束。",
+            "冰钓费用为成人25,000韩元、小学生20,000韩元。买票后可使用一个冰洞，钓到的鳟鱼每人每天最多可带走2条。把鱼交给钓场附近的美食村，可以帮您做成生鱼片或烤鱼，加工费另付。",
+            "从首尔站乘KTX到珍富站约需1小时40分钟，从清凉里站出发约需1小时20分钟。"
+          ],
+          "photo": "trout",
+          "caption": "冰钓的冰洞和浮漂"
+        },
+        {
+          "h": "一定要带护照，华川山鳟鱼庆典",
+          "p": [
+            "华川山鳟鱼庆典于1月9日至31日在华川川举行。山鳟鱼是生活在清澈冷水中的鱼。",
+            "冰钓费用为25,000韩元，出示外国护照则为20,000韩元。买票后会返还价值15,000韩元、可在华川使用的商品券和农特产品兑换券，拿到华川镇上的餐馆付午饭钱正合适。山鳟鱼每人最多可带走4条。",
+            "从东首尔客运站开往华川的巴士，运营时间为早上6点45分至下午6点10分。车费14,400韩元，车程将近3小时。"
+          ],
+          "photo": "hwacheon",
+          "caption": "华川山鳟鱼庆典的冰钓场"
+        },
+        {
+          "h": "不钓鱼，去赏雪，大关岭雪花庆典",
+          "p": [
+            "大关岭雪花庆典于1月29日至2月9日在平昌郡大关岭面举行。您可以漫步在大型雪雕和冰雕之间，还能玩雪橇。",
+            "从横溪市外巴士客运站步行10分钟即到庆典会场。2月6日至9日正逢春节假期，如果这时前往，请提早订好火车票和住宿。"
+          ],
+          "photo": "snow",
+          "caption": "大关岭雪花庆典的雪雕"
+        },
+        {
+          "h": "钓竿和椅子需另外准备",
+          "p": [
+            "两个钓鱼庆典的门票都不含钓竿和椅子。可以自带，也可以在会场的商店购买。蚯蚓之类的活饵，两处都禁止使用。",
+            "在冰面上，最先冻得受不了的是手。请务必带好手套。",
+            "天气偏暖时冰层会变薄，庆典可能延期或暂停。出发当天早上，请再到庆典官网确认一次。"
+          ],
+          "photo": "tips",
+          "caption": "冰面上的雪人玩偶"
+        }
+      ],
+      "box": [
+        {
+          "k": "交通",
+          "v": [
+            "平昌鳟鱼庆典：从首尔站乘KTX到珍富站约1小时40分钟",
+            "华川山鳟鱼庆典：从东首尔客运站乘开往华川的巴士约2小时55分钟",
+            "大关岭雪花庆典：从横溪市外巴士客运站步行10分钟"
+          ]
+        },
+        {
+          "k": "时间",
+          "v": [
+            "平昌鳟鱼庆典 2027年1月8日~2月9日",
+            "华川山鳟鱼庆典 2027年1月9日~31日",
+            "大关岭雪花庆典 2027年1月29日~2月9日"
+          ]
+        },
+        {
+          "k": "费用",
+          "v": [
+            "平昌冰钓 25,000韩元，小学生 20,000韩元",
+            "华川冰钓 25,000韩元，持外国护照者 20,000韩元（赠送价值15,000韩元的商品券等）",
+            "大关岭雪花庆典收费，票价请查看官网"
+          ]
+        },
+        {
+          "k": "时段",
+          "v": [
+            "平昌钓场 09:00~17:00（2月9日开放至14:00）",
+            "华川预约钓场 平日 09:00~18:00，周末 08:30~18:00（受理至17:00）"
+          ]
+        },
+        {
+          "k": "在Trabbit里",
+          "v": [
+            "“韩国冬季旅行”指南里还有滑冰场、雪橇场和滑雪场的信息，免费查看。"
+          ]
+        }
+      ],
+      "outro": "结不结冰，要看天气。如果1月来韩国，不妨空出一天左右，挑个冰面结实的日子去走一趟。",
+      "sources": [
+        "平昌鳟鱼庆典官方网站",
+        "华川山鳟鱼庆典官方网站",
+        "大关岭雪花庆典官方网站",
+        "韩国旅游发展局"
+      ],
+      "credit": "照片：韩国旅游发展局"
+    },
+    "zh_tw": {
+      "title": "1月值得去的3個冰雪節慶，帶外國護照到華川只要2萬韓元",
+      "summary": "兩個是在冰上鑿洞釣魚的節慶，一個是欣賞巨型雪雕的節慶。日期、費用和從首爾出發的交通方式，一次幫您整理好。",
+      "hero_caption": "華川市區的魚造型燈籠",
+      "lead": [
+        "韓國的1月是河川結冰的季節。在江原道，人們會圍坐在凍得硬邦邦的河面上冰釣。",
+        "2027年由1月8日開幕的平昌鱒魚慶典打頭陣，接著華川山鱒魚慶典、大關嶺雪花節陸續登場。三個地方都能從首爾搭大眾運輸前往。"
+      ],
+      "sections": [
+        {
+          "h": "搭KTX去最方便，平昌鱒魚慶典",
+          "p": [
+            "平昌鱒魚慶典從1月8日到2月9日，在平昌郡珍富面的五臺川舉行。釣場開放時間是上午9點到下午5點，最後一天2月9日只到下午2點。",
+            "冰釣費用是大人25,000韓元、國小學生20,000韓元。買票後可以使用一個冰洞，釣到的鱒魚每人每天最多可帶走2條。把魚交給釣場附近的美食村，就能幫您做成生魚片或烤魚，代客料理費另計。",
+            "從首爾站搭KTX到珍富站大約1小時40分鐘，從清涼里站出發大約1小時20分鐘。"
+          ],
+          "photo": "trout",
+          "caption": "冰釣的冰洞和浮標"
+        },
+        {
+          "h": "護照千萬要帶，華川山鱒魚慶典",
+          "p": [
+            "華川山鱒魚慶典從1月9日到31日在華川川舉行。山鱒魚是棲息在清澈冰涼水域的魚。",
+            "冰釣費用是25,000韓元，出示外國護照只要20,000韓元。買票後會回饋價值15,000韓元、可在華川使用的商品券和農特產兌換券，拿到華川市區的餐廳付午餐錢剛剛好。山鱒魚每人最多可帶走4條。",
+            "從東首爾客運站往華川的巴士，班次從早上6點45分到下午6點10分。車資14,400韓元，車程將近3小時。"
+          ],
+          "photo": "hwacheon",
+          "caption": "華川山鱒魚慶典的冰釣場"
+        },
+        {
+          "h": "不釣魚，改賞雪，大關嶺雪花節",
+          "p": [
+            "大關嶺雪花節從1月29日到2月9日在平昌郡大關嶺面舉行。可以漫步在巨型雪雕和冰雕之間，還能玩雪橇。",
+            "從橫溪市外巴士客運站走路10分鐘就到會場。2月6日到9日正好碰上春節連假，這段期間要去的話，火車票和住宿請早點訂好。"
+          ],
+          "photo": "snow",
+          "caption": "大關嶺雪花節的雪雕"
+        },
+        {
+          "h": "釣竿和椅子要另外準備",
+          "p": [
+            "兩個釣魚節慶的門票都不含釣竿和椅子。可以自己帶，也可以在會場的商店買。蚯蚓之類的活餌，兩邊都不能使用。",
+            "在冰上，最先凍僵的是手。手套一定要帶。",
+            "天氣偏暖時冰層會變薄，節慶可能延後或暫停。出發當天早上，請再上節慶官網確認一次。"
+          ],
+          "photo": "tips",
+          "caption": "冰面上的雪人玩偶"
+        }
+      ],
+      "box": [
+        {
+          "k": "交通",
+          "v": [
+            "平昌鱒魚慶典：從首爾站搭KTX到珍富站約1小時40分鐘",
+            "華川山鱒魚慶典：從東首爾客運站搭往華川的巴士約2小時55分鐘",
+            "大關嶺雪花節：從橫溪市外巴士客運站步行10分鐘"
+          ]
+        },
+        {
+          "k": "時間",
+          "v": [
+            "平昌鱒魚慶典 2027年1月8日~2月9日",
+            "華川山鱒魚慶典 2027年1月9日~31日",
+            "大關嶺雪花節 2027年1月29日~2月9日"
+          ]
+        },
+        {
+          "k": "費用",
+          "v": [
+            "平昌冰釣 25,000韓元，國小學生 20,000韓元",
+            "華川冰釣 25,000韓元，持外國護照者 20,000韓元（贈送價值15,000韓元的商品券等）",
+            "大關嶺雪花節需購票，票價請查官網"
+          ]
+        },
+        {
+          "k": "時段",
+          "v": [
+            "平昌釣場 09:00~17:00（2月9日到14:00）",
+            "華川預約釣場 平日 09:00~18:00，週末 08:30~18:00（受理到17:00）"
+          ]
+        },
+        {
+          "k": "在Trabbit裡",
+          "v": [
+            "「韓國冬季旅行」指南裡還有溜冰場、雪橇場和滑雪場的資訊，免費查看。"
+          ]
+        }
+      ],
+      "outro": "冰結得如何，全看天氣。如果1月來韓國，不妨空出一天左右，挑冰層紮實的日子走一趟。",
+      "sources": [
+        "平昌鱒魚慶典官方網站",
+        "華川山鱒魚慶典官方網站",
+        "大關嶺雪花節官方網站",
+        "韓國觀光公社"
+      ],
+      "credit": "照片：韓國觀光公社"
+    }
+  }
+}
