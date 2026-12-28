@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261228",
+  "fetched": "20261229",
   "source": "KOPIS",
   "shows": [
     {
@@ -854,7 +854,7 @@
       "from": "2026.12.29",
       "to": "2026.12.29",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307880_261201_103832.jpeg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 2036,
       "book": [
         {
@@ -875,7 +875,7 @@
       "from": "2026.12.29",
       "to": "2026.12.29",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306246_261112_134809.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 3022,
       "book": [
         {
@@ -1371,6 +1371,23 @@
       ]
     },
     {
+      "id": "PF309666",
+      "name": "KC 2st Concert: KOLLECTIVE",
+      "venue": "올림픽공원",
+      "venue_en": "Olympic Park",
+      "from": "2027.01.22",
+      "to": "2027.01.24",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309666_261228_142635.png",
+      "state": "공연예정",
+      "seats": 15000,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214529"
+        }
+      ]
+    },
+    {
       "id": "PF302528",
       "name": "에픽하이 콘서트",
       "venue": "올림픽공원",
@@ -1384,23 +1401,6 @@
         {
           "n": "멜론티켓",
           "u": "https://ticket.melon.com/performance/index.htm?prodId=213943"
-        }
-      ]
-    },
-    {
-      "id": "PF309419",
-      "name": "KC 2st Concert: KOLLECTIVE",
-      "venue": "올림픽공원",
-      "venue_en": "Olympic Park",
-      "from": "2027.01.23",
-      "to": "2027.01.24",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309419_261222_112827.jpg",
-      "state": "공연예정",
-      "seats": 15000,
-      "book": [
-        {
-          "n": "멜론티켓",
-          "u": "https://ticket.melon.com/performance/index.htm?prodId=214529"
         }
       ]
     },
@@ -1558,6 +1558,23 @@
         {
           "n": "멜론티켓",
           "u": "https://ticket.melon.com/performance/index.htm?prodId=214368"
+        }
+      ]
+    },
+    {
+      "id": "PF309699",
+      "name": "3D LIVE ALIEN STAGE Museum in 2372 WORLD TOUR",
+      "venue": "이화여자대학교 대강당",
+      "venue_en": "",
+      "from": "2027.01.30",
+      "to": "2027.01.31",
+      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309699_261228_155127.jpg",
+      "state": "공연예정",
+      "seats": 2900,
+      "book": [
+        {
+          "n": "멜론티켓",
+          "u": "https://ticket.melon.com/performance/index.htm?prodId=214547"
         }
       ]
     },
