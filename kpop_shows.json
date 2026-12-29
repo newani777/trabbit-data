@@ -4,7 +4,7 @@
     "202612",
     "202701"
   ],
-  "fetched": "20261229",
+  "fetched": "20261230",
   "source": "KOPIS",
   "shows": [
     {
@@ -830,23 +830,6 @@
       ]
     },
     {
-      "id": "PF306065",
-      "name": "Tiffany Young: Edge of Calm Tour",
-      "venue": "이화여자대학교 대강당",
-      "venue_en": "",
-      "from": "2026.12.27",
-      "to": "2026.12.27",
-      "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306065_261111_130214.png",
-      "state": "공연완료",
-      "seats": 2900,
-      "book": [
-        {
-          "n": "NHN티켓링크",
-          "u": "http://www.ticketlink.co.kr/product/66778"
-        }
-      ]
-    },
-    {
       "id": "PF307880",
       "name": "SERIES.L, 적재: Resonance",
       "venue": "롯데콘서트홀",
@@ -854,7 +837,7 @@
       "from": "2026.12.29",
       "to": "2026.12.29",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307880_261201_103832.jpeg",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 2036,
       "book": [
         {
@@ -875,7 +858,7 @@
       "from": "2026.12.29",
       "to": "2026.12.29",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306246_261112_134809.png",
-      "state": "공연중",
+      "state": "공연완료",
       "seats": 3022,
       "book": [
         {
@@ -896,7 +879,7 @@
       "from": "2026.12.30",
       "to": "2026.12.31",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307901_261201_113205.png",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 2222,
       "book": [
         {
@@ -913,7 +896,7 @@
       "from": "2026.12.30",
       "to": "2026.12.31",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306800_261118_130753.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 1641,
       "book": [
         {
@@ -930,7 +913,7 @@
       "from": "2026.12.30",
       "to": "2026.12.30",
       "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306258_261112_140643.jpg",
-      "state": "공연예정",
+      "state": "공연중",
       "seats": 3022,
       "book": [
         {
