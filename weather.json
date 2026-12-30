@@ -1,28 +1,18 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "city": "Seoul",
-  "tmin": -5,
-  "tmax": 3,
-  "sky": "clear",
+  "tmin": -3,
+  "tmax": 4,
+  "sky": "overcast",
   "rain": "none",
-  "pop": 0,
+  "pop": 30,
   "source": "KMA",
   "days": [
     {
-      "date": "2026-12-29",
-      "city": "Seoul",
-      "tmin": -5,
-      "tmax": 3,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0,
-      "source": "KMA"
-    },
-    {
       "date": "2026-12-30",
       "city": "Seoul",
-      "tmin": -4,
-      "tmax": 5,
+      "tmin": -3,
+      "tmax": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30,
@@ -31,186 +21,42 @@
     {
       "date": "2026-12-31",
       "city": "Seoul",
-      "tmin": -1,
+      "tmin": -3,
       "tmax": 3,
       "sky": "overcast",
       "rain": "rain",
       "pop": 60,
       "source": "KMA"
+    },
+    {
+      "date": "2027-01-01",
+      "city": "Seoul",
+      "tmin": -13,
+      "tmax": -7,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0,
+      "source": "KMA"
     }
   ],
   "hourly": [
     {
-      "t": "2026-12-29T12:00",
-      "tmp": 1,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T13:00",
-      "tmp": 2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T14:00",
-      "tmp": 2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T15:00",
-      "tmp": 2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T16:00",
-      "tmp": 2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T17:00",
-      "tmp": 1,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T18:00",
-      "tmp": 0,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T19:00",
-      "tmp": 0,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T20:00",
-      "tmp": 0,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T21:00",
-      "tmp": -1,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T22:00",
-      "tmp": -1,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-29T23:00",
-      "tmp": -1,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T00:00",
-      "tmp": -2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T01:00",
-      "tmp": -2,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T02:00",
-      "tmp": -3,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T03:00",
-      "tmp": -3,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T04:00",
-      "tmp": -4,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T05:00",
-      "tmp": -4,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T06:00",
-      "tmp": -4,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T07:00",
-      "tmp": -4,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T08:00",
-      "tmp": -4,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
-      "t": "2026-12-30T09:00",
-      "tmp": -3,
-      "sky": "clear",
-      "rain": "none",
-      "pop": 0
-    },
-    {
       "t": "2026-12-30T10:00",
-      "tmp": -1,
+      "tmp": 0,
       "sky": "clear",
       "rain": "none",
       "pop": 0
     },
     {
       "t": "2026-12-30T11:00",
-      "tmp": 1,
+      "tmp": 2,
       "sky": "clear",
       "rain": "none",
       "pop": 0
     },
     {
       "t": "2026-12-30T12:00",
-      "tmp": 2,
+      "tmp": 3,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
@@ -231,28 +77,28 @@
     },
     {
       "t": "2026-12-30T15:00",
-      "tmp": 5,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-30T16:00",
-      "tmp": 5,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-30T17:00",
-      "tmp": 3,
+      "tmp": 4,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-30T18:00",
-      "tmp": 2,
+      "tmp": 3,
       "sky": "cloudy",
       "rain": "none",
       "pop": 20
@@ -266,14 +112,14 @@
     },
     {
       "t": "2026-12-30T20:00",
-      "tmp": 1,
+      "tmp": 2,
       "sky": "clear",
       "rain": "none",
       "pop": 0
     },
     {
       "t": "2026-12-30T21:00",
-      "tmp": 1,
+      "tmp": 2,
       "sky": "clear",
       "rain": "none",
       "pop": 0
@@ -287,34 +133,188 @@
     },
     {
       "t": "2026-12-30T23:00",
-      "tmp": 0,
+      "tmp": 1,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
     },
     {
       "t": "2026-12-31T00:00",
+      "tmp": 1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T01:00",
       "tmp": 0,
       "sky": "overcast",
       "rain": "none",
       "pop": 30
+    },
+    {
+      "t": "2026-12-31T02:00",
+      "tmp": 0,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T03:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T04:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T05:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T06:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T07:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T08:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T09:00",
+      "tmp": 0,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T10:00",
+      "tmp": 1,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T11:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T12:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T13:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "none",
+      "pop": 30
+    },
+    {
+      "t": "2026-12-31T14:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T15:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T16:00",
+      "tmp": 3,
+      "sky": "overcast",
+      "rain": "rain",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T17:00",
+      "tmp": 1,
+      "sky": "overcast",
+      "rain": "snow",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T18:00",
+      "tmp": 1,
+      "sky": "overcast",
+      "rain": "snow",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T19:00",
+      "tmp": -1,
+      "sky": "overcast",
+      "rain": "snow",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T20:00",
+      "tmp": -2,
+      "sky": "overcast",
+      "rain": "snow",
+      "pop": 60
+    },
+    {
+      "t": "2026-12-31T21:00",
+      "tmp": -3,
+      "sky": "cloudy",
+      "rain": "none",
+      "pop": 20
+    },
+    {
+      "t": "2026-12-31T22:00",
+      "tmp": -5,
+      "sky": "clear",
+      "rain": "none",
+      "pop": 0
     }
   ],
-  "hourly_base": "202612291100",
+  "hourly_base": "202612300800",
   "air": {
     "source": "AirKorea",
     "days": [
       {
-        "date": "2026-12-29",
-        "pm10": "good",
+        "date": "2026-12-30",
+        "pm10": "moderate",
         "pm25": "moderate"
       },
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "pm10": "moderate",
         "pm25": "moderate"
       }
     ]
   },
-  "fetched_at": "2026-12-29T12:18"
+  "fetched_at": "2026-12-30T10:43"
 }
