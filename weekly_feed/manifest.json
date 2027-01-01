@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "issues": [
     {
       "id": "set74_seoul_winter_closures",
@@ -60,65 +60,6 @@
         "week": "Week of December 28, 2026"
       },
       "ends": "2027-02-09"
-    },
-    {
-      "id": "set73_new_years_eve_bosingak",
-      "no": 52,
-      "series": "TRABBIT WEEKLY",
-      "title": "Midnight bell, 2am trains",
-      "summary": "How to see the Bosingak bell on 31 December and still get home.",
-      "published": "2026-12-28",
-      "footer": "Source: Seoul City, 27 Dec 2026 · Photos: KTO",
-      "cards": [
-        {
-          "file": "set73_new_years_eve_bosingak/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 163546,
-          "alt": "Midnight bell, 2am trains"
-        },
-        {
-          "file": "set73_new_years_eve_bosingak/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 179934,
-          "alt": "33 strikes at midnight"
-        },
-        {
-          "file": "set73_new_years_eve_bosingak/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 91644,
-          "alt": "Trains skip Jonggak"
-        },
-        {
-          "file": "set73_new_years_eve_bosingak/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 83048,
-          "alt": "Trains until about 2am"
-        },
-        {
-          "file": "set73_new_years_eve_bosingak/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 107228,
-          "alt": "No cars from 6pm"
-        },
-        {
-          "file": "set73_new_years_eve_bosingak/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 60926,
-          "alt": "Dress warm, leave early"
-        }
-      ],
-      "bytes_total": 686326,
-      "weekly": {
-        "no": 16,
-        "week": "Week of December 28, 2026"
-      },
-      "ends": "2026-12-31"
     },
     {
       "id": "set72_january_ice_festivals",
@@ -346,65 +287,6 @@
         "no": 14,
         "week": "Week of December 14, 2026"
       }
-    },
-    {
-      "id": "set65_seoul_light_ddp",
-      "no": 46,
-      "series": "TRABBIT WEEKLY",
-      "title": "DDP's 222-metre wall lights up on December 17",
-      "summary": "Seoul Light DDP Winter, free, every evening to 31 December.",
-      "published": "2026-12-14",
-      "footer": "Sources: Seoul City · Seoul Culture Portal · DDP · Photos: KTO",
-      "cards": [
-        {
-          "file": "set65_seoul_light_ddp/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 157732,
-          "alt": "DDP's 222-metre wall lights up on December 17"
-        },
-        {
-          "file": "set65_seoul_light_ddp/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 202168,
-          "alt": "From 6pm, and free"
-        },
-        {
-          "file": "set65_seoul_light_ddp/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 103864,
-          "alt": "Short films on the whole wall"
-        },
-        {
-          "file": "set65_seoul_light_ddp/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 249190,
-          "alt": "Christmas films, then a countdown"
-        },
-        {
-          "file": "set65_seoul_light_ddp/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 88630,
-          "alt": "Exit 1, Dongdaemun History & Culture Park"
-        },
-        {
-          "file": "set65_seoul_light_ddp/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 65492,
-          "alt": "Go after dark, dress for the cold"
-        }
-      ],
-      "bytes_total": 867076,
-      "weekly": {
-        "no": 14,
-        "week": "Week of December 14, 2026"
-      },
-      "ends": "2026-12-31"
     },
     {
       "id": "set64_first_sunrise_2027",
