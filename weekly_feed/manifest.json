@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "issues": [
     {
       "id": "set74_seoul_winter_closures",
@@ -287,65 +287,6 @@
         "no": 14,
         "week": "Week of December 14, 2026"
       }
-    },
-    {
-      "id": "set64_first_sunrise_2027",
-      "no": 45,
-      "series": "TRABBIT WEEKLY",
-      "title": "Where to watch the first sunrise of 2027",
-      "summary": "East-coast events run through the night of 31 December.",
-      "published": "2026-12-14",
-      "footer": "Sources: Gangneung City · KTO · MOLIT · Photos: KTO",
-      "cards": [
-        {
-          "file": "set64_first_sunrise_2027/card1.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 111180,
-          "alt": "Where to watch the first sunrise of 2027"
-        },
-        {
-          "file": "set64_first_sunrise_2027/card2.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 78498,
-          "alt": "Three beaches, one sunrise"
-        },
-        {
-          "file": "set64_first_sunrise_2027/card3.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 85298,
-          "alt": "Drones and fireworks at midnight"
-        },
-        {
-          "file": "set64_first_sunrise_2027/card4.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 87622,
-          "alt": "An all-night wait by the sea"
-        },
-        {
-          "file": "set64_first_sunrise_2027/card5.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 177712,
-          "alt": "Check train seats now"
-        },
-        {
-          "file": "set64_first_sunrise_2027/card6.webp",
-          "w": 1080,
-          "h": 1350,
-          "bytes": 62628,
-          "alt": "Dress for a night by the sea"
-        }
-      ],
-      "bytes_total": 602938,
-      "weekly": {
-        "no": 14,
-        "week": "Week of December 14, 2026"
-      },
-      "ends": "2027-01-01"
     },
     {
       "id": "set60_airport_lost_items",
